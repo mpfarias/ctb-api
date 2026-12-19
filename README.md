@@ -136,6 +136,10 @@ This project is an independent software initiative intended for educational and 
 
 It is not an official government service. Traffic violation information should be verified against current official legislation before being used for legal or administrative decisions.
 
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
 ## Author
 
 **Marcelo Farias**
