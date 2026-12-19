@@ -1,12 +1,14 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
     "https://diario.uberlandia.mg.gov.br/documento/view/55118/edital-de-notificacao-de-autuacao-por-infracao-de-transito-n-071-a2026",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file"
   ],
   "summary": {
     "article_mismatch": 11,
@@ -17,7 +19,24 @@
     "duplicate_codes": 9,
     "records_changed": 53,
     "historical_code_proposals_requiring_confirmation": 11,
-    "duplicate_codes_after_verified_changes": 9
+    "duplicate_codes_after_verified_changes": 1,
+    "additional_single_code_corrections": 134,
+    "additional_articles_with_verified_split_codes": 3,
+    "remaining_scalar_duplicate_groups": [
+      {
+        "codigo": "707-00",
+        "registros": [
+          {
+            "artigo": 225,
+            "inciso": "I"
+          },
+          {
+            "artigo": 249,
+            "inciso": null
+          }
+        ]
+      }
+    ]
   },
   "records": [
     {
@@ -183,6 +202,25 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "516-91",
+            "descricao": "Álcool",
+            "vigencia_ficha_desde": "2026-10-17",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+            "pagina_pdf": 12
+          },
+          {
+            "codigo": "516-92",
+            "descricao": "Outra substância psicoativa",
+            "vigencia_ficha_desde": "2026-10-17",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+            "pagina_pdf": 15
+          }
+        ]
       }
     },
     {
@@ -201,6 +239,25 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "757-91",
+            "descricao": "Recusa de procedimento para verificar influência de álcool",
+            "vigencia_ficha_desde": "2026-10-17",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+            "pagina_pdf": 17
+          },
+          {
+            "codigo": "757-92",
+            "descricao": "Recusa de procedimento para verificar influência de outra substância psicoativa",
+            "vigencia_ficha_desde": "2026-10-17",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+            "pagina_pdf": 19
+          }
+        ]
       }
     },
     {
@@ -215,42 +272,78 @@
         "765-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "779-00",
+            "descricao": "Exame toxicológico previsto no caput do art. 148-A",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf"
+          },
+          {
+            "codigo": "780-30",
+            "descricao": "Exame toxicológico previsto no § 2º do art. 148-A",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf"
+          }
+        ]
+      }
     },
     {
       "artigo": "165-C",
       "inciso": null,
       "codigo_original": "516-22",
-      "codigo_apos_correcao": "516-22",
+      "codigo_apos_correcao": "781-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "516-22",
+        "atual": "781-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf",
+        "pagina_pdf": null,
+        "amparo": "Art. 165-C"
+      }
     },
     {
       "artigo": "165-D",
       "inciso": null,
       "codigo_original": "516-23",
-      "codigo_apos_correcao": "516-23",
+      "codigo_apos_correcao": "782-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "516-23",
+        "atual": "782-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf",
+        "pagina_pdf": null,
+        "amparo": "Art. 165-D"
+      }
     },
     {
       "artigo": 166,
       "inciso": null,
       "codigo_original": "517-00",
-      "codigo_apos_correcao": "517-00",
+      "codigo_apos_correcao": "517-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "517-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "517-00",
+        "atual": "517-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 116,
+        "amparo": "Art. 166."
+      }
     },
     {
       "artigo": 167,
@@ -270,14 +363,21 @@
       "artigo": 168,
       "inciso": null,
       "codigo_original": "518-10",
-      "codigo_apos_correcao": "518-10",
+      "codigo_apos_correcao": "519-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "519-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "518-10",
+        "atual": "519-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 134,
+        "amparo": "Art. 168."
+      }
     },
     {
       "artigo": 169,
@@ -356,7 +456,7 @@
       "artigo": 173,
       "inciso": null,
       "codigo_original": "516-40",
-      "codigo_apos_correcao": "516-40",
+      "codigo_apos_correcao": "524-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -368,6 +468,13 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "516-40",
+        "atual": "524-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 148,
+        "amparo": "Art. 173."
       }
     },
     {
@@ -416,7 +523,7 @@
       "artigo": 176,
       "inciso": "I",
       "codigo_original": "516-51",
-      "codigo_apos_correcao": "516-51",
+      "codigo_apos_correcao": "528-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -428,13 +535,20 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "516-51",
+        "atual": "528-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 163,
+        "amparo": "Art. 176, I."
       }
     },
     {
       "artigo": 176,
       "inciso": "II",
       "codigo_original": "516-52",
-      "codigo_apos_correcao": "516-52",
+      "codigo_apos_correcao": "529-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -446,13 +560,20 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "516-52",
+        "atual": "529-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 165,
+        "amparo": "Art. 176, II."
       }
     },
     {
       "artigo": 176,
       "inciso": "III",
       "codigo_original": "516-53",
-      "codigo_apos_correcao": "516-53",
+      "codigo_apos_correcao": "530-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -464,13 +585,20 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "516-53",
+        "atual": "530-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 167,
+        "amparo": "Art. 176, III."
       }
     },
     {
       "artigo": 176,
       "inciso": "IV",
       "codigo_original": "516-54",
-      "codigo_apos_correcao": "516-54",
+      "codigo_apos_correcao": "531-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -482,13 +610,20 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "516-54",
+        "atual": "531-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 169,
+        "amparo": "Art. 176, IV."
       }
     },
     {
       "artigo": 176,
       "inciso": "V",
       "codigo_original": "516-55",
-      "codigo_apos_correcao": "516-55",
+      "codigo_apos_correcao": "532-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -500,13 +635,20 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "516-55",
+        "atual": "532-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 171,
+        "amparo": "Art. 176, V."
       }
     },
     {
       "artigo": 177,
       "inciso": null,
       "codigo_original": "518-61",
-      "codigo_apos_correcao": "518-61",
+      "codigo_apos_correcao": "533-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -517,66 +659,101 @@
       "proposta_codigo_tabela_2022": {
         "old": "518-61",
         "new": "533-90",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "518-61",
+        "atual": "533-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 173,
+        "amparo": "Art. 177."
       }
     },
     {
       "artigo": 178,
       "inciso": null,
       "codigo_original": "519-31",
-      "codigo_apos_correcao": "519-31",
+      "codigo_apos_correcao": "534-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "534-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "519-31",
+        "atual": "534-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 175,
+        "amparo": "Art. 178."
+      }
     },
     {
       "artigo": 179,
       "inciso": "I",
       "codigo_original": "518-51",
-      "codigo_apos_correcao": "518-51",
+      "codigo_apos_correcao": "535-50",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "167",
       "candidatos_2022": [
         "535-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "518-51",
+        "atual": "535-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 177,
+        "amparo": "Art. 179, I."
+      }
     },
     {
       "artigo": 179,
       "inciso": "II",
       "codigo_original": "518-52",
-      "codigo_apos_correcao": "518-52",
+      "codigo_apos_correcao": "536-30",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "167",
       "candidatos_2022": [
         "536-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "518-52",
+        "atual": "536-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 179,
+        "amparo": "Art. 179, II"
+      }
     },
     {
       "artigo": 180,
       "inciso": null,
       "codigo_original": "518-60",
-      "codigo_apos_correcao": "518-60",
+      "codigo_apos_correcao": "537-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "537-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "518-60",
+        "atual": "537-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 181,
+        "amparo": "Art. 180."
+      }
     },
     {
       "artigo": 181,
       "inciso": "I",
       "codigo_original": "554-91",
-      "codigo_apos_correcao": "554-91",
+      "codigo_apos_correcao": "538-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -587,47 +764,75 @@
       "proposta_codigo_tabela_2022": {
         "old": "554-91",
         "new": "538-00",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "554-91",
+        "atual": "538-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 183,
+        "amparo": "Art. 181, I."
       }
     },
     {
       "artigo": 181,
       "inciso": "II",
       "codigo_original": "555-71",
-      "codigo_apos_correcao": "555-71",
+      "codigo_apos_correcao": "539-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "539-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "555-71",
+        "atual": "539-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 184,
+        "amparo": "Art. 181, II"
+      }
     },
     {
       "artigo": 181,
       "inciso": "III",
       "codigo_original": "556-52",
-      "codigo_apos_correcao": "556-52",
+      "codigo_apos_correcao": "540-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "540-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "556-52",
+        "atual": "540-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 186,
+        "amparo": "Art. 181, III."
+      }
     },
     {
       "artigo": 181,
       "inciso": "IV",
       "codigo_original": "557-32",
-      "codigo_apos_correcao": "557-32",
+      "codigo_apos_correcao": "541-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "541-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "557-32",
+        "atual": "541-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 188,
+        "amparo": "Art. 181, IV."
+      }
     },
     {
       "artigo": 181,
@@ -649,27 +854,41 @@
       "artigo": 181,
       "inciso": "VI",
       "codigo_original": "559-95",
-      "codigo_apos_correcao": "559-95",
+      "codigo_apos_correcao": "543-60",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "543-60"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "559-95",
+        "atual": "543-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 200,
+        "amparo": "Art. 181, VI."
+      }
     },
     {
       "artigo": 181,
       "inciso": "VII",
       "codigo_original": "560-16",
-      "codigo_apos_correcao": "560-16",
+      "codigo_apos_correcao": "544-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "544-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "560-16",
+        "atual": "544-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 202,
+        "amparo": "Art. 181, VII."
+      }
     },
     {
       "artigo": 181,
@@ -694,66 +913,101 @@
       "artigo": 181,
       "inciso": "IX",
       "codigo_original": "562-78",
-      "codigo_apos_correcao": "562-78",
+      "codigo_apos_correcao": "546-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "546-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "562-78",
+        "atual": "546-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 213,
+        "amparo": "Art. 181, IX."
+      }
     },
     {
       "artigo": 181,
       "inciso": "X",
       "codigo_original": "563-59",
-      "codigo_apos_correcao": "563-59",
+      "codigo_apos_correcao": "547-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "547-90"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "563-59",
+        "atual": "547-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 214,
+        "amparo": "Art. 181, X."
+      }
     },
     {
       "artigo": 181,
       "inciso": "XI",
       "codigo_original": "554-21",
-      "codigo_apos_correcao": "554-21",
+      "codigo_apos_correcao": "548-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "548-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "554-21",
+        "atual": "548-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 216,
+        "amparo": "Art. 181, XI."
+      }
     },
     {
       "artigo": 181,
       "inciso": "XII",
       "codigo_original": "555-01",
-      "codigo_apos_correcao": "555-01",
+      "codigo_apos_correcao": "549-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "549-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "555-01",
+        "atual": "549-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 217,
+        "amparo": "Art. 181, XII."
+      }
     },
     {
       "artigo": 181,
       "inciso": "XIII",
       "codigo_original": "556-90",
-      "codigo_apos_correcao": "556-90",
+      "codigo_apos_correcao": "550-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "550-90"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "556-90",
+        "atual": "550-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 219,
+        "amparo": "Art. 181, XIII."
+      }
     },
     {
       "artigo": 181,
@@ -774,27 +1028,41 @@
       "artigo": 181,
       "inciso": "XV",
       "codigo_original": "558-51",
-      "codigo_apos_correcao": "558-51",
+      "codigo_apos_correcao": "552-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "552-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "558-51",
+        "atual": "552-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 223,
+        "amparo": "Art. 181, XV."
+      }
     },
     {
       "artigo": 181,
       "inciso": "XVI",
       "codigo_original": "559-32",
-      "codigo_apos_correcao": "559-32",
+      "codigo_apos_correcao": "553-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "553-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "559-32",
+        "atual": "553-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 224,
+        "amparo": "Art. 181, XVI."
+      }
     },
     {
       "artigo": 181,
@@ -817,27 +1085,41 @@
       "artigo": 181,
       "inciso": "XVIII",
       "codigo_original": "561-80",
-      "codigo_apos_correcao": "561-80",
+      "codigo_apos_correcao": "555-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "555-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "561-80",
+        "atual": "555-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 237,
+        "amparo": "Art. 181, XVIII."
+      }
     },
     {
       "artigo": 181,
       "inciso": "XIX",
       "codigo_original": "562-61",
-      "codigo_apos_correcao": "562-61",
+      "codigo_apos_correcao": "556-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "556-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "562-61",
+        "atual": "556-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 239,
+        "amparo": "Art. 181, XIX."
+      }
     },
     {
       "artigo": 181,
@@ -857,53 +1139,81 @@
       "artigo": 182,
       "inciso": "I",
       "codigo_original": "563-41",
-      "codigo_apos_correcao": "563-41",
+      "codigo_apos_correcao": "557-60",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "557-60"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "563-41",
+        "atual": "557-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 246,
+        "amparo": "Art. 182, I."
+      }
     },
     {
       "artigo": 182,
       "inciso": "II",
       "codigo_original": "564-21",
-      "codigo_apos_correcao": "564-21",
+      "codigo_apos_correcao": "558-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "558-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "564-21",
+        "atual": "558-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 247,
+        "amparo": "Art. 182, II."
+      }
     },
     {
       "artigo": 182,
       "inciso": "III",
       "codigo_original": "565-01",
-      "codigo_apos_correcao": "565-01",
+      "codigo_apos_correcao": "559-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "559-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "565-01",
+        "atual": "559-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 249,
+        "amparo": "Art. 182, III."
+      }
     },
     {
       "artigo": 182,
       "inciso": "IV",
       "codigo_original": "566-90",
-      "codigo_apos_correcao": "566-90",
+      "codigo_apos_correcao": "560-60",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "560-60"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "566-90",
+        "atual": "560-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 251,
+        "amparo": "Art. 182, IV."
+      }
     },
     {
       "artigo": 182,
@@ -942,14 +1252,21 @@
       "artigo": 182,
       "inciso": "VII",
       "codigo_original": "569-32",
-      "codigo_apos_correcao": "569-32",
+      "codigo_apos_correcao": "563-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "563-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "569-32",
+        "atual": "563-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 266,
+        "amparo": "Art. 182, VII."
+      }
     },
     {
       "artigo": 182,
@@ -970,40 +1287,61 @@
       "artigo": 182,
       "inciso": "IX",
       "codigo_original": "571-80",
-      "codigo_apos_correcao": "571-80",
+      "codigo_apos_correcao": "565-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "565-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "571-80",
+        "atual": "565-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 272,
+        "amparo": "Art. 182, IX."
+      }
     },
     {
       "artigo": 182,
       "inciso": "X",
       "codigo_original": "572-61",
-      "codigo_apos_correcao": "572-61",
+      "codigo_apos_correcao": "566-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "566-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "572-61",
+        "atual": "566-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 273,
+        "amparo": "Art. 182, X."
+      }
     },
     {
       "artigo": 182,
       "inciso": "XI",
       "codigo_original": "570-90",
-      "codigo_apos_correcao": "570-90",
+      "codigo_apos_correcao": "767-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "767-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "570-90",
+        "atual": "767-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 274,
+        "amparo": "Art. 182, XI."
+      }
     },
     {
       "artigo": 183,
@@ -1023,92 +1361,141 @@
       "artigo": 184,
       "inciso": "I",
       "codigo_original": "574-11",
-      "codigo_apos_correcao": "574-11",
+      "codigo_apos_correcao": "568-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "568-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "574-11",
+        "atual": "568-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 278,
+        "amparo": "Art. 184, I."
+      }
     },
     {
       "artigo": 184,
       "inciso": "II",
       "codigo_original": "574-21",
-      "codigo_apos_correcao": "574-21",
+      "codigo_apos_correcao": "569-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "569-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "574-21",
+        "atual": "569-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 280,
+        "amparo": "Art. 184, II."
+      }
     },
     {
       "artigo": 184,
       "inciso": "III",
       "codigo_original": "574-31",
-      "codigo_apos_correcao": "574-31",
+      "codigo_apos_correcao": "758-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "758-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "574-31",
+        "atual": "758-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 282,
+        "amparo": "Art. 184, III."
+      }
     },
     {
       "artigo": 185,
       "inciso": "I",
       "codigo_original": "575-00",
-      "codigo_apos_correcao": "575-00",
+      "codigo_apos_correcao": "570-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "570-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "575-00",
+        "atual": "570-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 286,
+        "amparo": "Art. 185, I."
+      }
     },
     {
       "artigo": 185,
       "inciso": "II",
       "codigo_original": "575-10",
-      "codigo_apos_correcao": "575-10",
+      "codigo_apos_correcao": "571-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "571-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "575-10",
+        "atual": "571-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 289,
+        "amparo": "Art. 185, II."
+      }
     },
     {
       "artigo": 186,
       "inciso": "I",
       "codigo_original": "576-00",
-      "codigo_apos_correcao": "576-00",
+      "codigo_apos_correcao": "572-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "572-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "576-00",
+        "atual": "572-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 291,
+        "amparo": "Art. 186, I."
+      }
     },
     {
       "artigo": 186,
       "inciso": "II",
       "codigo_original": "576-10",
-      "codigo_apos_correcao": "576-10",
+      "codigo_apos_correcao": "573-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "573-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "576-10",
+        "atual": "573-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 293,
+        "amparo": "Art. 186, II."
+      }
     },
     {
       "artigo": 187,
@@ -1129,14 +1516,21 @@
       "artigo": 188,
       "inciso": null,
       "codigo_original": "578-00",
-      "codigo_apos_correcao": "578-00",
+      "codigo_apos_correcao": "576-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "576-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "578-00",
+        "atual": "576-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 300,
+        "amparo": "Art. 188."
+      }
     },
     {
       "artigo": 189,
@@ -1159,14 +1553,21 @@
       "artigo": 190,
       "inciso": null,
       "codigo_original": "580-00",
-      "codigo_apos_correcao": "580-00",
+      "codigo_apos_correcao": "578-90",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "192",
       "candidatos_2022": [
         "578-90"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "580-00",
+        "atual": "578-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 310,
+        "amparo": "Art. 190."
+      }
     },
     {
       "artigo": 191,
@@ -1210,14 +1611,21 @@
       "artigo": 192,
       "inciso": null,
       "codigo_original": "581-20",
-      "codigo_apos_correcao": "581-20",
+      "codigo_apos_correcao": "580-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "580-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "581-20",
+        "atual": "580-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 313,
+        "amparo": "Art. 192."
+      }
     },
     {
       "artigo": 193,
@@ -1243,27 +1651,41 @@
       "artigo": 194,
       "inciso": null,
       "codigo_original": "545-50",
-      "codigo_apos_correcao": "545-50",
+      "codigo_apos_correcao": "582-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "582-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "545-50",
+        "atual": "582-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 326,
+        "amparo": "Art. 194."
+      }
     },
     {
       "artigo": 195,
       "inciso": null,
       "codigo_original": "545-61",
-      "codigo_apos_correcao": "545-61",
+      "codigo_apos_correcao": "583-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "583-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "545-61",
+        "atual": "583-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 327,
+        "amparo": "Art. 195."
+      }
     },
     {
       "artigo": 196,
@@ -1299,66 +1721,101 @@
       "artigo": 198,
       "inciso": null,
       "codigo_original": "546-40",
-      "codigo_apos_correcao": "546-40",
+      "codigo_apos_correcao": "586-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "586-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-40",
+        "atual": "586-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 341,
+        "amparo": "Art. 198."
+      }
     },
     {
       "artigo": 199,
       "inciso": null,
       "codigo_original": "546-51",
-      "codigo_apos_correcao": "546-51",
+      "codigo_apos_correcao": "587-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "587-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-51",
+        "atual": "587-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 342,
+        "amparo": "Art. 199."
+      }
     },
     {
       "artigo": 200,
       "inciso": null,
       "codigo_original": "546-52",
-      "codigo_apos_correcao": "546-52",
+      "codigo_apos_correcao": "588-60",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "588-60"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-52",
+        "atual": "588-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 345,
+        "amparo": "Art. 200."
+      }
     },
     {
       "artigo": 201,
       "inciso": null,
       "codigo_original": "546-61",
-      "codigo_apos_correcao": "546-61",
+      "codigo_apos_correcao": "589-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "589-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-61",
+        "atual": "589-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 346,
+        "amparo": "Art. 201."
+      }
     },
     {
       "artigo": 202,
       "inciso": "I",
       "codigo_original": "546-62",
-      "codigo_apos_correcao": "546-62",
+      "codigo_apos_correcao": "590-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "590-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-62",
+        "atual": "590-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 347,
+        "amparo": "Art. 202, I."
+      }
     },
     {
       "artigo": 202,
@@ -1392,14 +1849,21 @@
       "artigo": 203,
       "inciso": "II",
       "codigo_original": "546-65",
-      "codigo_apos_correcao": "546-65",
+      "codigo_apos_correcao": "593-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "593-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-65",
+        "atual": "593-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 358,
+        "amparo": "Art. 203, II."
+      }
     },
     {
       "artigo": 203,
@@ -1436,53 +1900,81 @@
       "artigo": 203,
       "inciso": "V",
       "codigo_original": "546-68",
-      "codigo_apos_correcao": "546-68",
+      "codigo_apos_correcao": "596-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "596-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "546-68",
+        "atual": "596-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 374,
+        "amparo": "Art. 203, V."
+      }
     },
     {
       "artigo": 204,
       "inciso": null,
       "codigo_original": "548-81",
-      "codigo_apos_correcao": "548-81",
+      "codigo_apos_correcao": "597-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "597-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "548-81",
+        "atual": "597-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 376,
+        "amparo": "Art. 204."
+      }
     },
     {
       "artigo": 205,
       "inciso": null,
       "codigo_original": "549-61",
-      "codigo_apos_correcao": "549-61",
+      "codigo_apos_correcao": "598-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "598-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "549-61",
+        "atual": "598-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 378,
+        "amparo": "Art. 205."
+      }
     },
     {
       "artigo": 206,
       "inciso": "I",
       "codigo_original": "556-11",
-      "codigo_apos_correcao": "556-11",
+      "codigo_apos_correcao": "599-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "599-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "556-11",
+        "atual": "599-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 380,
+        "amparo": "Art. 206, I."
+      }
     },
     {
       "artigo": 206,
@@ -1523,27 +2015,41 @@
       "artigo": 206,
       "inciso": "IV",
       "codigo_original": "556-41",
-      "codigo_apos_correcao": "556-41",
+      "codigo_apos_correcao": "602-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "602-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "556-41",
+        "atual": "602-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 399,
+        "amparo": "Art. 206, IV."
+      }
     },
     {
       "artigo": 206,
       "inciso": "V",
       "codigo_original": "556-51",
-      "codigo_apos_correcao": "556-51",
+      "codigo_apos_correcao": "603-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "603-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "556-51",
+        "atual": "603-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 400,
+        "amparo": "Art. 206, V."
+      }
     },
     {
       "artigo": 207,
@@ -1606,7 +2112,7 @@
       "artigo": 210,
       "inciso": null,
       "codigo_original": "561-40",
-      "codigo_apos_correcao": "561-40",
+      "codigo_apos_correcao": "607-60",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -1618,6 +2124,13 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "561-40",
+        "atual": "607-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 419,
+        "amparo": "Art. 210."
       }
     },
     {
@@ -1640,105 +2153,161 @@
       "artigo": 212,
       "inciso": null,
       "codigo_original": "562-00",
-      "codigo_apos_correcao": "562-00",
+      "codigo_apos_correcao": "609-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "609-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "562-00",
+        "atual": "609-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 431,
+        "amparo": "Art. 212."
+      }
     },
     {
       "artigo": 213,
       "inciso": "I",
       "codigo_original": "563-00",
-      "codigo_apos_correcao": "563-00",
+      "codigo_apos_correcao": "610-60",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "182, VII",
       "candidatos_2022": [
         "610-60"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "563-00",
+        "atual": "610-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 432,
+        "amparo": "Art. 213, I."
+      }
     },
     {
       "artigo": 213,
       "inciso": "II",
       "codigo_original": "564-00",
-      "codigo_apos_correcao": "564-00",
+      "codigo_apos_correcao": "611-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "611-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "564-00",
+        "atual": "611-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 433,
+        "amparo": "Art. 213, II."
+      }
     },
     {
       "artigo": 214,
       "inciso": "I",
       "codigo_original": "565-00",
-      "codigo_apos_correcao": "565-00",
+      "codigo_apos_correcao": "612-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "612-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "565-00",
+        "atual": "612-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 434,
+        "amparo": "Art. 214, I."
+      }
     },
     {
       "artigo": 214,
       "inciso": "II",
       "codigo_original": "566-00",
-      "codigo_apos_correcao": "566-00",
+      "codigo_apos_correcao": "613-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "613-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "566-00",
+        "atual": "613-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 436,
+        "amparo": "Art. 214, II."
+      }
     },
     {
       "artigo": 214,
       "inciso": "III",
       "codigo_original": "567-00",
-      "codigo_apos_correcao": "567-00",
+      "codigo_apos_correcao": "614-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "614-90"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "567-00",
+        "atual": "614-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 438,
+        "amparo": "Art. 214, III."
+      }
     },
     {
       "artigo": 214,
       "inciso": "IV",
       "codigo_original": "568-00",
-      "codigo_apos_correcao": "568-00",
+      "codigo_apos_correcao": "615-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "615-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "568-00",
+        "atual": "615-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 440,
+        "amparo": "Art. 214, IV."
+      }
     },
     {
       "artigo": 214,
       "inciso": "V",
       "codigo_original": "569-00",
-      "codigo_apos_correcao": "569-00",
+      "codigo_apos_correcao": "616-50",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "184, II",
       "candidatos_2022": [
         "616-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "569-00",
+        "atual": "616-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 442,
+        "amparo": "Art. 214, V."
+      }
     },
     {
       "artigo": 215,
@@ -1766,66 +2335,101 @@
       "artigo": 215,
       "inciso": "II",
       "codigo_original": "572-00",
-      "codigo_apos_correcao": "572-00",
+      "codigo_apos_correcao": "618-10",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "186, I",
       "candidatos_2022": [
         "618-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "572-00",
+        "atual": "618-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 447,
+        "amparo": "Art. 215, II."
+      }
     },
     {
       "artigo": 216,
       "inciso": null,
       "codigo_original": "573-00",
-      "codigo_apos_correcao": "573-00",
+      "codigo_apos_correcao": "619-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "619-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "573-00",
+        "atual": "619-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 448,
+        "amparo": "Art. 216."
+      }
     },
     {
       "artigo": 217,
       "inciso": null,
       "codigo_original": "574-00",
-      "codigo_apos_correcao": "574-00",
+      "codigo_apos_correcao": "620-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "620-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "574-00",
+        "atual": "620-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 449,
+        "amparo": "Art. 217."
+      }
     },
     {
       "artigo": 218,
       "inciso": "I",
       "codigo_original": "745-00",
-      "codigo_apos_correcao": "745-00",
+      "codigo_apos_correcao": "745-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "745-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "745-00",
+        "atual": "745-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 450,
+        "amparo": "Art. 218, I"
+      }
     },
     {
       "artigo": 218,
       "inciso": "II",
       "codigo_original": "746-10",
-      "codigo_apos_correcao": "746-10",
+      "codigo_apos_correcao": "746-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "746-30"
       ],
       "codigo_original_duplicado": true,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "746-10",
+        "atual": "746-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 452,
+        "amparo": "Art. 218, II."
+      }
     },
     {
       "artigo": 218,
@@ -1870,20 +2474,27 @@
       "artigo": 220,
       "inciso": "I",
       "codigo_original": "745-10",
-      "codigo_apos_correcao": "745-10",
+      "codigo_apos_correcao": "626-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "626-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "745-10",
+        "atual": "626-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 457,
+        "amparo": "Art. 220, I."
+      }
     },
     {
       "artigo": 220,
       "inciso": "II",
       "codigo_original": "745-20",
-      "codigo_apos_correcao": "745-20",
+      "codigo_apos_correcao": "627-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -1903,6 +2514,13 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-20",
+        "atual": "627-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 459,
+        "amparo": "Art. 220, II."
       }
     },
     {
@@ -1936,7 +2554,7 @@
       "artigo": 220,
       "inciso": "IV",
       "codigo_original": "745-40",
-      "codigo_apos_correcao": "745-40",
+      "codigo_apos_correcao": "629-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -1956,13 +2574,20 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-40",
+        "atual": "629-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 466,
+        "amparo": "Art. 220, IV."
       }
     },
     {
       "artigo": 220,
       "inciso": "V",
       "codigo_original": "745-50",
-      "codigo_apos_correcao": "745-50",
+      "codigo_apos_correcao": "630-00",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "218, I",
       "candidatos_2022": [
@@ -1986,14 +2611,21 @@
       "proposta_codigo_tabela_2022": {
         "old": "745-50",
         "new": "630-00",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-50",
+        "atual": "630-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 468,
+        "amparo": "Art. 220, V."
       }
     },
     {
       "artigo": 220,
       "inciso": "VI",
       "codigo_original": "745-60",
-      "codigo_apos_correcao": "745-60",
+      "codigo_apos_correcao": "631-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2013,13 +2645,20 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-60",
+        "atual": "631-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 470,
+        "amparo": "Art. 220, VI."
       }
     },
     {
       "artigo": 220,
       "inciso": "VII",
       "codigo_original": "745-70",
-      "codigo_apos_correcao": "745-70",
+      "codigo_apos_correcao": "632-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2039,13 +2678,20 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-70",
+        "atual": "632-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 472,
+        "amparo": "Art. 220, VII."
       }
     },
     {
       "artigo": 220,
       "inciso": "VIII",
       "codigo_original": "745-80",
-      "codigo_apos_correcao": "745-80",
+      "codigo_apos_correcao": "633-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2065,13 +2711,20 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-80",
+        "atual": "633-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 474,
+        "amparo": "Art. 220, VIII."
       }
     },
     {
       "artigo": 220,
       "inciso": "IX",
       "codigo_original": "745-90",
-      "codigo_apos_correcao": "745-90",
+      "codigo_apos_correcao": "634-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2091,13 +2744,20 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "745-90",
+        "atual": "634-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 476,
+        "amparo": "Art. 220, IX."
       }
     },
     {
       "artigo": 220,
       "inciso": "X",
       "codigo_original": "746-00",
-      "codigo_apos_correcao": "746-00",
+      "codigo_apos_correcao": "635-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2117,13 +2777,20 @@
           "old": 7,
           "new": 5
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "746-00",
+        "atual": "635-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 478,
+        "amparo": "Art. 220, X."
       }
     },
     {
       "artigo": 220,
       "inciso": "XI",
       "codigo_original": "746-10",
-      "codigo_apos_correcao": "746-10",
+      "codigo_apos_correcao": "636-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2147,27 +2814,41 @@
       "proposta_codigo_tabela_2022": {
         "old": "746-10",
         "new": "636-00",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "746-10",
+        "atual": "636-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 480,
+        "amparo": "Art. 220, XI."
       }
     },
     {
       "artigo": 220,
       "inciso": "XII",
       "codigo_original": "746-20",
-      "codigo_apos_correcao": "746-20",
+      "codigo_apos_correcao": "637-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "637-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "746-20",
+        "atual": "637-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 482,
+        "amparo": "Art. 220, XII."
+      }
     },
     {
       "artigo": 220,
       "inciso": "XIII",
       "codigo_original": "746-30",
-      "codigo_apos_correcao": "746-30",
+      "codigo_apos_correcao": "638-60",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "218, II",
       "candidatos_2022": [
@@ -2178,7 +2859,14 @@
       "proposta_codigo_tabela_2022": {
         "old": "746-30",
         "new": "638-60",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "746-30",
+        "atual": "638-60",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 484,
+        "amparo": "Art. 220, XIII."
       }
     },
     {
@@ -2201,7 +2889,7 @@
       "artigo": 221,
       "inciso": null,
       "codigo_original": "703-91",
-      "codigo_apos_correcao": "703-91",
+      "codigo_apos_correcao": "640-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2226,21 +2914,35 @@
       "proposta_codigo_tabela_2022": {
         "old": "703-91",
         "new": "640-80",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "703-91",
+        "atual": "640-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 492,
+        "amparo": "Art. 221."
       }
     },
     {
       "artigo": 222,
       "inciso": null,
       "codigo_original": "704-61",
-      "codigo_apos_correcao": "704-61",
+      "codigo_apos_correcao": "642-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "642-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "704-61",
+        "atual": "642-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 497,
+        "amparo": "Art. 222."
+      }
     },
     {
       "artigo": 223,
@@ -2260,7 +2962,7 @@
       "artigo": 224,
       "inciso": null,
       "codigo_original": "706-00",
-      "codigo_apos_correcao": "706-00",
+      "codigo_apos_correcao": "644-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2271,7 +2973,14 @@
       "proposta_codigo_tabela_2022": {
         "old": "706-00",
         "new": "644-00",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "706-00",
+        "atual": "644-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 503,
+        "amparo": "Art. 224."
       }
     },
     {
@@ -2292,20 +3001,27 @@
       "artigo": 225,
       "inciso": "II",
       "codigo_original": "707-01",
-      "codigo_apos_correcao": "707-01",
+      "codigo_apos_correcao": "646-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "646-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "707-01",
+        "atual": "646-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 509,
+        "amparo": "Art. 225, II."
+      }
     },
     {
       "artigo": 226,
       "inciso": null,
       "codigo_original": "708-00",
-      "codigo_apos_correcao": "708-00",
+      "codigo_apos_correcao": "647-50",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "244, VI",
       "candidatos_2022": [
@@ -2316,14 +3032,21 @@
       "proposta_codigo_tabela_2022": {
         "old": "708-00",
         "new": "647-50",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "708-00",
+        "atual": "647-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 511,
+        "amparo": "Art. 226."
       }
     },
     {
       "artigo": 227,
       "inciso": "I",
       "codigo_original": "709-00",
-      "codigo_apos_correcao": "709-00",
+      "codigo_apos_correcao": "648-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2334,86 +3057,135 @@
       "proposta_codigo_tabela_2022": {
         "old": "709-00",
         "new": "648-30",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "709-00",
+        "atual": "648-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 512,
+        "amparo": "Art. 227, I."
       }
     },
     {
       "artigo": 227,
       "inciso": "II",
       "codigo_original": "710-00",
-      "codigo_apos_correcao": "710-00",
+      "codigo_apos_correcao": "649-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "649-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "710-00",
+        "atual": "649-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 514,
+        "amparo": "Art. 227, II."
+      }
     },
     {
       "artigo": 227,
       "inciso": "III",
       "codigo_original": "711-00",
-      "codigo_apos_correcao": "711-00",
+      "codigo_apos_correcao": "650-50",
       "comparacao_2022": "article_mismatch",
       "amparo_codigo_2022": "244, § 1º, a",
       "candidatos_2022": [
         "650-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "711-00",
+        "atual": "650-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 516,
+        "amparo": "Art. 227, III."
+      }
     },
     {
       "artigo": 227,
       "inciso": "IV",
       "codigo_original": "712-00",
-      "codigo_apos_correcao": "712-00",
+      "codigo_apos_correcao": "651-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "651-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "712-00",
+        "atual": "651-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 518,
+        "amparo": "Art. 227, IV."
+      }
     },
     {
       "artigo": 227,
       "inciso": "V",
       "codigo_original": "713-00",
-      "codigo_apos_correcao": "713-00",
+      "codigo_apos_correcao": "652-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "652-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "713-00",
+        "atual": "652-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 520,
+        "amparo": "Art. 227, V."
+      }
     },
     {
       "artigo": 228,
       "inciso": null,
       "codigo_original": "714-00",
-      "codigo_apos_correcao": "714-00",
+      "codigo_apos_correcao": "653-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "653-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "714-00",
+        "atual": "653-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 522,
+        "amparo": "Art. 228."
+      }
     },
     {
       "artigo": 229,
       "inciso": null,
       "codigo_original": "715-00",
-      "codigo_apos_correcao": "715-00",
+      "codigo_apos_correcao": "654-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "654-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "715-00",
+        "atual": "654-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 523,
+        "amparo": "Art. 229."
+      }
     },
     {
       "artigo": 230,
@@ -2436,27 +3208,41 @@
       "artigo": 230,
       "inciso": "II",
       "codigo_original": "667-10",
-      "codigo_apos_correcao": "667-10",
+      "codigo_apos_correcao": "656-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "656-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "667-10",
+        "atual": "656-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 534,
+        "amparo": "Art. 230, II."
+      }
     },
     {
       "artigo": 230,
       "inciso": "III",
       "codigo_original": "667-20",
-      "codigo_apos_correcao": "667-20",
+      "codigo_apos_correcao": "657-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "657-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "667-20",
+        "atual": "657-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 535,
+        "amparo": "Art. 230, III."
+      }
     },
     {
       "artigo": 230,
@@ -2489,14 +3275,21 @@
       "artigo": 230,
       "inciso": "VI",
       "codigo_original": "667-50",
-      "codigo_apos_correcao": "667-50",
+      "codigo_apos_correcao": "660-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "660-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "667-50",
+        "atual": "660-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 545,
+        "amparo": "Art. 230, VI."
+      }
     },
     {
       "artigo": 230,
@@ -2537,7 +3330,7 @@
       "artigo": 230,
       "inciso": "VIII",
       "codigo_original": "667-70",
-      "codigo_apos_correcao": "667-70",
+      "codigo_apos_correcao": "662-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2565,6 +3358,13 @@
           "old": "remoção do veículo",
           "new": "retenção do veículo para regularização"
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "667-70",
+        "atual": "662-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 553,
+        "amparo": "Art. 230, VIII."
       }
     },
     {
@@ -2606,7 +3406,7 @@
       "artigo": 230,
       "inciso": "X",
       "codigo_original": "667-90",
-      "codigo_apos_correcao": "667-90",
+      "codigo_apos_correcao": "664-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2634,6 +3434,13 @@
           "old": "remoção do veículo",
           "new": "retenção do veículo para regularização"
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "667-90",
+        "atual": "664-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 564,
+        "amparo": "Art. 230, X."
       }
     },
     {
@@ -2743,7 +3550,7 @@
       "artigo": 230,
       "inciso": "XIV",
       "codigo_original": "668-30",
-      "codigo_apos_correcao": "668-30",
+      "codigo_apos_correcao": "668-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2771,6 +3578,13 @@
           "old": "remoção do veículo",
           "new": "retenção do veículo para regularização"
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "668-30",
+        "atual": "668-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 584,
+        "amparo": "Art. 230, XIV."
       }
     },
     {
@@ -2812,7 +3626,7 @@
       "artigo": 230,
       "inciso": "XVI",
       "codigo_original": "668-50",
-      "codigo_apos_correcao": "668-50",
+      "codigo_apos_correcao": "670-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2840,13 +3654,20 @@
           "old": "remoção do veículo",
           "new": "retenção do veículo para regularização"
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "668-50",
+        "atual": "670-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 593,
+        "amparo": "Art. 230, XVI."
       }
     },
     {
       "artigo": 230,
       "inciso": "XVII",
       "codigo_original": "668-60",
-      "codigo_apos_correcao": "668-60",
+      "codigo_apos_correcao": "671-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2874,6 +3695,13 @@
           "old": "remoção do veículo",
           "new": "retenção do veículo para regularização"
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "668-60",
+        "atual": "671-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 597,
+        "amparo": "Art. 230, XVII."
       }
     },
     {
@@ -2916,33 +3744,47 @@
       "artigo": 230,
       "inciso": "XIX",
       "codigo_original": "668-80",
-      "codigo_apos_correcao": "668-80",
+      "codigo_apos_correcao": "673-40",
       "comparacao_2022": "subdivision_mismatch_or_unresolved",
       "amparo_codigo_2022": "230, XIV",
       "candidatos_2022": [
         "673-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "668-80",
+        "atual": "673-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 604,
+        "amparo": "Art. 230, XIX."
+      }
     },
     {
       "artigo": 230,
       "inciso": "XX",
       "codigo_original": "668-90",
-      "codigo_apos_correcao": "668-90",
+      "codigo_apos_correcao": "674-20",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "674-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "668-90",
+        "atual": "674-20",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 605,
+        "amparo": "Art. 230, XX."
+      }
     },
     {
       "artigo": 230,
       "inciso": "XXI",
       "codigo_original": "669-00",
-      "codigo_apos_correcao": "669-00",
+      "codigo_apos_correcao": "675-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -2954,46 +3796,74 @@
           "old": 4,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "669-00",
+        "atual": "675-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 607,
+        "amparo": "Art. 230, XXI."
       }
     },
     {
       "artigo": 230,
       "inciso": "XXII",
       "codigo_original": "669-10",
-      "codigo_apos_correcao": "669-10",
+      "codigo_apos_correcao": "676-90",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "676-90"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "669-10",
+        "atual": "676-90",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 613,
+        "amparo": "Art. 230, XXII."
+      }
     },
     {
       "artigo": 230,
       "inciso": "XXIII",
       "codigo_original": "669-20",
-      "codigo_apos_correcao": "669-20",
+      "codigo_apos_correcao": "756-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "756-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "669-20",
+        "atual": "756-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 614,
+        "amparo": "Art. 230, XXIII."
+      }
     },
     {
       "artigo": 231,
       "inciso": "I",
       "codigo_original": "673-91",
-      "codigo_apos_correcao": "673-91",
+      "codigo_apos_correcao": "677-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "677-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "673-91",
+        "atual": "677-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 619,
+        "amparo": "Art. 231, I."
+      }
     },
     {
       "artigo": 231,
@@ -3016,14 +3886,21 @@
       "artigo": 231,
       "inciso": "III",
       "codigo_original": "675-53",
-      "codigo_apos_correcao": "675-53",
+      "codigo_apos_correcao": "681-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "681-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "675-53",
+        "atual": "681-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 625,
+        "amparo": "Art. 231, III."
+      }
     },
     {
       "artigo": 231,
@@ -3072,14 +3949,21 @@
       "artigo": 231,
       "inciso": "VII",
       "codigo_original": "679-80",
-      "codigo_apos_correcao": "679-80",
+      "codigo_apos_correcao": "685-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "685-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "679-80",
+        "atual": "685-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 650,
+        "amparo": "Art. 231, VII."
+      }
     },
     {
       "artigo": 231,
@@ -3196,59 +4080,87 @@
       "artigo": 236,
       "inciso": null,
       "codigo_original": "526-06",
-      "codigo_apos_correcao": "526-06",
+      "codigo_apos_correcao": "695-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "695-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "526-06",
+        "atual": "695-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 687,
+        "amparo": "Art. 236."
+      }
     },
     {
       "artigo": 237,
       "inciso": null,
       "codigo_original": "526-07",
-      "codigo_apos_correcao": "526-07",
+      "codigo_apos_correcao": "696-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "696-30"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "526-07",
+        "atual": "696-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 688,
+        "amparo": "Art. 237."
+      }
     },
     {
       "artigo": 238,
       "inciso": null,
       "codigo_original": "526-08",
-      "codigo_apos_correcao": "526-08",
+      "codigo_apos_correcao": "697-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "697-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "526-08",
+        "atual": "697-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 694,
+        "amparo": "Art. 238."
+      }
     },
     {
       "artigo": 239,
       "inciso": null,
       "codigo_original": "526-09",
-      "codigo_apos_correcao": "526-09",
+      "codigo_apos_correcao": "698-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "698-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "526-09",
+        "atual": "698-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 696,
+        "amparo": "Art. 239."
+      }
     },
     {
       "artigo": 240,
       "inciso": null,
       "codigo_original": "526-10",
-      "codigo_apos_correcao": "526-10",
+      "codigo_apos_correcao": "699-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -3260,6 +4172,13 @@
           "old": 5,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "526-10",
+        "atual": "699-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 697,
+        "amparo": "Art. 240."
       }
     },
     {
@@ -3299,14 +4218,21 @@
       "artigo": 243,
       "inciso": null,
       "codigo_original": "526-13",
-      "codigo_apos_correcao": "526-13",
+      "codigo_apos_correcao": "702-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "702-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "526-13",
+        "atual": "702-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 703,
+        "amparo": "Art. 243."
+      }
     },
     {
       "artigo": 244,
@@ -3388,7 +4314,7 @@
       "artigo": 244,
       "inciso": "VI",
       "codigo_original": "708-91",
-      "codigo_apos_correcao": "708-91",
+      "codigo_apos_correcao": "708-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -3420,7 +4346,14 @@
       "proposta_codigo_tabela_2022": {
         "old": "708-91",
         "new": "708-00",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "708-91",
+        "atual": "708-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 721,
+        "amparo": "Art. 244, VI."
       }
     },
     {
@@ -3540,14 +4473,21 @@
       "artigo": 245,
       "inciso": null,
       "codigo_original": "706-21",
-      "codigo_apos_correcao": "706-21",
+      "codigo_apos_correcao": "714-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "714-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "706-21",
+        "atual": "714-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 743,
+        "amparo": "Art. 245."
+      }
     },
     {
       "artigo": 246,
@@ -3589,14 +4529,21 @@
       "artigo": 248,
       "inciso": null,
       "codigo_original": "706-81",
-      "codigo_apos_correcao": "706-81",
+      "codigo_apos_correcao": "721-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "721-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "706-81",
+        "atual": "721-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 768,
+        "amparo": "Art. 248."
+      }
     },
     {
       "artigo": 249,
@@ -3671,14 +4618,21 @@
       "artigo": 250,
       "inciso": "III",
       "codigo_original": "708-96",
-      "codigo_apos_correcao": "708-96",
+      "codigo_apos_correcao": "728-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "728-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "708-96",
+        "atual": "728-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 784,
+        "amparo": "Art. 250, III."
+      }
     },
     {
       "artigo": 250,
@@ -3698,33 +4652,47 @@
       "artigo": 251,
       "inciso": "I",
       "codigo_original": "709-00",
-      "codigo_apos_correcao": "709-00",
+      "codigo_apos_correcao": "729-30",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "729-30"
       ],
       "codigo_original_duplicado": true,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "709-00",
+        "atual": "729-30",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 788,
+        "amparo": "Art. 251, I."
+      }
     },
     {
       "artigo": 251,
       "inciso": "II",
       "codigo_original": "709-01",
-      "codigo_apos_correcao": "709-01",
+      "codigo_apos_correcao": "730-70",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "730-70"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "709-01",
+        "atual": "730-70",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 790,
+        "amparo": "Art. 251, II."
+      }
     },
     {
       "artigo": 252,
       "inciso": "I",
       "codigo_original": "705-00",
-      "codigo_apos_correcao": "705-00",
+      "codigo_apos_correcao": "731-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -3735,7 +4703,14 @@
       "proposta_codigo_tabela_2022": {
         "old": "705-00",
         "new": "731-50",
-        "status": "requires current MBFT confirmation before merge"
+        "status": "confirmed by MBFT"
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "705-00",
+        "atual": "731-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 796,
+        "amparo": "Art. 252, I."
       }
     },
     {
@@ -3757,40 +4732,61 @@
       "artigo": 252,
       "inciso": "III",
       "codigo_original": "705-02",
-      "codigo_apos_correcao": "705-02",
+      "codigo_apos_correcao": "733-10",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "733-10"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "705-02",
+        "atual": "733-10",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 801,
+        "amparo": "Art. 252, III."
+      }
     },
     {
       "artigo": 252,
       "inciso": "IV",
       "codigo_original": "705-03",
-      "codigo_apos_correcao": "705-03",
+      "codigo_apos_correcao": "734-00",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "734-00"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "705-03",
+        "atual": "734-00",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 803,
+        "amparo": "Art. 252, IV."
+      }
     },
     {
       "artigo": 252,
       "inciso": "V",
       "codigo_original": "705-04",
-      "codigo_apos_correcao": "705-04",
+      "codigo_apos_correcao": "735-80",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "735-80"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "705-04",
+        "atual": "735-80",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 804,
+        "amparo": "Art. 252, V."
+      }
     },
     {
       "artigo": 252,
@@ -3821,27 +4817,41 @@
       "artigo": 252,
       "inciso": "VII",
       "codigo_original": "705-06",
-      "codigo_apos_correcao": "705-06",
+      "codigo_apos_correcao": "759-50",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "759-50"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "705-06",
+        "atual": "759-50",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 808,
+        "amparo": "Art. 252, VII."
+      }
     },
     {
       "artigo": 253,
       "inciso": null,
       "codigo_original": "706-00",
-      "codigo_apos_correcao": "706-00",
+      "codigo_apos_correcao": "737-40",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
         "737-40"
       ],
       "codigo_original_duplicado": true,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "anterior": "706-00",
+        "atual": "737-40",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 809,
+        "amparo": "Art. 253."
+      }
     },
     {
       "artigo": "253-A",
