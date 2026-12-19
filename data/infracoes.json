@@ -5,14 +5,15 @@
     "incisos": [
       {
         "inciso": "I",
-        "codigo": "516-91",
+        "codigo": "501-00",
         "descricao": "Sem possuir Carteira Nacional de Habilitação, Permissão para Dirigir ou Autorização para Conduzir Ciclomotor",
         "gravidade": "gravíssima",
         "penalidade": "multa (três vezes)",
         "valor_multa": 880.41,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo até a apresentação de condutor habilitado",
-        "base_legal_completa": "CTB - Art. 162, Inciso I"
+        "base_legal_completa": "CTB - Art. 162, Inciso I",
+        "codigo_legado": "516-91"
       },
       {
         "inciso": "II",
@@ -38,14 +39,15 @@
       },
       {
         "inciso": "V",
-        "codigo": "520-50",
+        "codigo": "504-50",
         "descricao": "Com CNH vencida há mais de 30 dias",
         "gravidade": "gravíssima",
         "penalidade": "multa",
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo até a apresentação de condutor habilitado",
-        "base_legal_completa": "CTB - Art. 162, Inciso V"
+        "base_legal_completa": "CTB - Art. 162, Inciso V",
+        "codigo_legado": "520-50"
       },
       {
         "inciso": "VI",
@@ -99,13 +101,13 @@
     "descricao": "Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência.",
     "gravidade": "gravíssima",
     "penalidade": "multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 2934.7,
+    "pontos": 0,
     "medida_administrativa": "recolhimento do documento de habilitação e retenção do veículo, observado o disposto no § 4º do art. 270 do CTB",
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5869.40
+      "valor_multa_reincidencia": 5869.4
     },
     "base_legal_completa": "CTB - Art. 165"
   },
@@ -115,13 +117,13 @@
     "descricao": "Recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa, conforme o art. 277 do CTB.",
     "gravidade": "gravíssima",
     "penalidade": "multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 2934.7,
+    "pontos": 0,
     "medida_administrativa": "recolhimento do documento de habilitação e retenção do veículo, conforme § 4º do art. 270 do CTB",
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5869.40
+      "valor_multa_reincidencia": 5869.4
     },
     "base_legal_completa": "CTB - Art. 165-A"
   },
@@ -137,7 +139,7 @@
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro e suspensão do direito de dirigir",
-      "valor_multa_reincidencia": 2934.70
+      "valor_multa_reincidencia": 2934.7
     },
     "observacao": "A infração configura-se também quando o condutor dirige após 30 dias do vencimento do prazo previsto no § 2º do art. 148-A do CTB.",
     "base_legal_completa": "CTB - Art. 165-B"
@@ -154,7 +156,7 @@
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro e suspensão do direito de dirigir",
-      "valor_multa_reincidencia": 2934.70
+      "valor_multa_reincidencia": 2934.7
     },
     "base_legal_completa": "CTB - Art. 165-C"
   },
@@ -207,7 +209,7 @@
     "base_legal_completa": "CTB - Art. 168"
   },
   {
-    "codigo": "521-70",
+    "codigo": "520-70",
     "artigo": 169,
     "descricao": "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança.",
     "gravidade": "leve",
@@ -216,7 +218,8 @@
     "pontos": 3,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 169"
+    "base_legal_completa": "CTB - Art. 169",
+    "codigo_legado": "521-70"
   },
   {
     "codigo": "518-61",
@@ -224,8 +227,8 @@
     "descricao": "Dirigir ameaçando os pedestres que estejam atravessando a via pública, ou os demais veículos.",
     "gravidade": "gravíssima",
     "penalidade": "multa e suspensão do direito de dirigir",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 293.47,
+    "pontos": 0,
     "medida_administrativa": "retenção do veículo e recolhimento do documento de habilitação",
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 170"
@@ -260,13 +263,13 @@
     "descricao": "Disputar corrida.",
     "gravidade": "gravíssima",
     "penalidade": "multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 2934.7,
+    "pontos": 0,
     "medida_administrativa": "recolhimento do documento de habilitação e remoção do veículo",
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5869.40
+      "valor_multa_reincidencia": 5869.4
     },
     "base_legal_completa": "CTB - Art. 173"
   },
@@ -276,13 +279,13 @@
     "descricao": "Promover, na via, competição, eventos organizados, exibição e demonstração de perícia em manobra de veículo, ou deles participar, como condutor, sem permissão da autoridade de trânsito com circunscrição sobre a via.",
     "gravidade": "gravíssima",
     "penalidade": "multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 2934.7,
+    "pontos": 0,
     "medida_administrativa": "recolhimento do documento de habilitação e remoção do veículo",
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5869.40
+      "valor_multa_reincidencia": 5869.4
     },
     "base_legal_completa": "CTB - Art. 174"
   },
@@ -292,13 +295,13 @@
     "descricao": "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa, mediante arrancada brusca, derrapagem ou frenagem com deslizamento ou arrastamento de pneus.",
     "gravidade": "gravíssima",
     "penalidade": "multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 2934.7,
+    "pontos": 0,
     "medida_administrativa": "recolhimento do documento de habilitação e remoção do veículo",
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5869.40
+      "valor_multa_reincidencia": 5869.4
     },
     "base_legal_completa": "CTB - Art. 175"
   },
@@ -313,7 +316,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa (cinco vezes) e suspensão do direito de dirigir",
         "valor_multa": 1467.35,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
         "base_legal_completa": "CTB - Art. 176, Inciso I"
@@ -325,7 +328,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa (cinco vezes) e suspensão do direito de dirigir",
         "valor_multa": 1467.35,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
         "base_legal_completa": "CTB - Art. 176, Inciso II"
@@ -337,7 +340,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa (cinco vezes) e suspensão do direito de dirigir",
         "valor_multa": 1467.35,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
         "base_legal_completa": "CTB - Art. 176, Inciso III"
@@ -349,7 +352,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa (cinco vezes) e suspensão do direito de dirigir",
         "valor_multa": 1467.35,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
         "base_legal_completa": "CTB - Art. 176, Inciso IV"
@@ -361,7 +364,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa (cinco vezes) e suspensão do direito de dirigir",
         "valor_multa": 1467.35,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
         "base_legal_completa": "CTB - Art. 176, Inciso V"
@@ -369,7 +372,7 @@
     ]
   },
   {
-    "codigo": "518-61",
+    "codigo": "533-90",
     "artigo": 177,
     "descricao": "Deixar o condutor de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes.",
     "gravidade": "grave",
@@ -378,7 +381,8 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 177"
+    "base_legal_completa": "CTB - Art. 177",
+    "codigo_legado": "518-61"
   },
   {
     "codigo": "519-31",
@@ -439,7 +443,7 @@
     "descricao": "Estacionar o veículo:",
     "incisos": [
       {
-        "codigo": "554-91",
+        "codigo": "538-00",
         "inciso": "I",
         "descricao": "nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal",
         "gravidade": "média",
@@ -447,7 +451,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso I"
+        "base_legal_completa": "CTB - Art. 181, Inciso I",
+        "codigo_legado": "554-91"
       },
       {
         "codigo": "555-71",
@@ -948,20 +953,21 @@
     "base_legal_completa": "CTB - Art. 190"
   },
   {
-    "codigo": "581-10",
+    "codigo": "579-70",
     "artigo": 191,
     "descricao": "Forçar passagem entre veículos que, transitando em sentidos opostos, estejam na iminência de passar um pelo outro ao realizar operação de ultrapassagem.",
     "gravidade": "gravíssima",
     "penalidade": "multa (dez vezes) e suspensão do direito de dirigir",
-    "valor_multa": 2934.70,
-    "pontos": 7,
+    "valor_multa": 2934.7,
+    "pontos": 0,
     "medida_administrativa": null,
     "reincidencia": {
       "condicao": "Reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5877.40
+      "valor_multa_reincidencia": 5869.4
     },
-    "base_legal_completa": "CTB - Art. 191"
+    "base_legal_completa": "CTB - Art. 191",
+    "codigo_legado": "581-10"
   },
   {
     "codigo": "581-20",
@@ -1129,7 +1135,7 @@
         "reincidencia": {
           "condicao": "reincidência no período de até 12 meses",
           "multa": "multa aplicada em dobro",
-          "valor_multa_reincidencia": 2934.70
+          "valor_multa_reincidencia": 2934.7
         },
         "base_legal_completa": "CTB - Art. 203, Inciso I"
       },
@@ -1145,7 +1151,7 @@
         "reincidencia": {
           "condicao": "reincidência no período de até 12 meses",
           "multa": "multa aplicada em dobro",
-          "valor_multa_reincidencia": 2934.70
+          "valor_multa_reincidencia": 2934.7
         },
         "base_legal_completa": "CTB - Art. 203, Inciso II"
       },
@@ -1161,7 +1167,7 @@
         "reincidencia": {
           "condicao": "reincidência no período de até 12 meses",
           "multa": "multa aplicada em dobro",
-          "valor_multa_reincidencia": 2934.70
+          "valor_multa_reincidencia": 2934.7
         },
         "base_legal_completa": "CTB - Art. 203, Inciso III"
       },
@@ -1177,7 +1183,7 @@
         "reincidencia": {
           "condicao": "reincidência no período de até 12 meses",
           "multa": "multa aplicada em dobro",
-          "valor_multa_reincidencia": 2934.70
+          "valor_multa_reincidencia": 2934.7
         },
         "base_legal_completa": "CTB - Art. 203, Inciso IV"
       },
@@ -1193,7 +1199,7 @@
         "reincidencia": {
           "condicao": "reincidência no período de até 12 meses",
           "multa": "multa aplicada em dobro",
-          "valor_multa_reincidencia": 2934.70
+          "valor_multa_reincidencia": 2934.7
         },
         "base_legal_completa": "CTB - Art. 203, Inciso V"
       }
@@ -1344,7 +1350,7 @@
     "gravidade": "gravíssima",
     "penalidade": "multa, apreensão do veículo e suspensão do direito de dirigir",
     "valor_multa": 293.47,
-    "pontos": 7,
+    "pontos": 0,
     "medida_administrativa": "remoção do veículo e recolhimento do documento de habilitação",
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 210"
@@ -1540,7 +1546,7 @@
     "descricao": "Transitar em velocidade superior à máxima permitida para o local, medida por instrumento ou equipamento hábil.",
     "incisos": [
       {
-        "codigo": "745-00",
+        "codigo": "745-50",
         "inciso": "I",
         "descricao": "Velocidade superior à máxima em até 20% (vinte por cento)",
         "gravidade": "média",
@@ -1549,10 +1555,11 @@
         "pontos": 4,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 218, Inciso I"
+        "base_legal_completa": "CTB - Art. 218, Inciso I",
+        "codigo_legado": "745-00"
       },
       {
-        "codigo": "746-10",
+        "codigo": "746-30",
         "inciso": "II",
         "descricao": "Velocidade superior à máxima em mais de 20% até 50% (cinqüenta por cento)",
         "gravidade": "grave",
@@ -1561,19 +1568,21 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 218, Inciso II"
+        "base_legal_completa": "CTB - Art. 218, Inciso II",
+        "codigo_legado": "746-10"
       },
       {
-        "codigo": "747-20",
+        "codigo": "747-10",
         "inciso": "III",
         "descricao": "Velocidade superior à máxima em mais de 50% (cinqüenta por cento)",
         "gravidade": "gravíssima",
         "penalidade": "multa (três vezes) e suspensão do direito de dirigir",
         "valor_multa": 880.41,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 218, Inciso III"
+        "base_legal_completa": "CTB - Art. 218, Inciso III",
+        "codigo_legado": "747-20"
       }
     ]
   },
@@ -1608,10 +1617,10 @@
         "codigo": "745-20",
         "inciso": "II",
         "descricao": "nos locais onde o trânsito esteja sendo controlado pelo agente da autoridade de trânsito, mediante sinais sonoros ou gestos",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso II"
       },
@@ -1619,10 +1628,10 @@
         "codigo": "745-30",
         "inciso": "III",
         "descricao": "ao aproximar-se da guia da calçada (meio-fio) ou acostamento",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso III"
       },
@@ -1630,32 +1639,33 @@
         "codigo": "745-40",
         "inciso": "IV",
         "descricao": "ao aproximar-se de ou passar por interseção não sinalizada",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso IV"
       },
       {
-        "codigo": "745-50",
+        "codigo": "630-00",
         "inciso": "V",
         "descricao": "nas vias rurais cuja faixa de domínio não esteja cercada",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso V"
+        "base_legal_completa": "CTB - Art. 220, Inciso V",
+        "codigo_legado": "745-50"
       },
       {
         "codigo": "745-60",
         "inciso": "VI",
         "descricao": "nos trechos em curva de pequeno raio",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso VI"
       },
@@ -1663,10 +1673,10 @@
         "codigo": "745-70",
         "inciso": "VII",
         "descricao": "ao aproximar-se de locais sinalizados com advertência de obras ou trabalhadores na pista",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso VII"
       },
@@ -1674,10 +1684,10 @@
         "codigo": "745-80",
         "inciso": "VIII",
         "descricao": "sob chuva, neblina, cerração ou ventos fortes",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso VIII"
       },
@@ -1685,10 +1695,10 @@
         "codigo": "745-90",
         "inciso": "IX",
         "descricao": "quando houver má visibilidade",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso IX"
       },
@@ -1696,23 +1706,24 @@
         "codigo": "746-00",
         "inciso": "X",
         "descricao": "quando o pavimento se apresentar escorregadio, defeituoso ou avariado",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 220, Inciso X"
       },
       {
-        "codigo": "746-10",
+        "codigo": "636-00",
         "inciso": "XI",
         "descricao": "à aproximação de animais na pista",
-        "gravidade": "gravíssima",
+        "gravidade": "grave",
         "penalidade": "multa",
-        "valor_multa": 293.47,
-        "pontos": 7,
+        "valor_multa": 195.23,
+        "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso XI"
+        "base_legal_completa": "CTB - Art. 220, Inciso XI",
+        "codigo_legado": "746-10"
       },
       {
         "codigo": "746-20",
@@ -1726,7 +1737,7 @@
         "base_legal_completa": "CTB - Art. 220, Inciso XII"
       },
       {
-        "codigo": "746-30",
+        "codigo": "638-60",
         "inciso": "XIII",
         "descricao": "ao ultrapassar ciclista",
         "gravidade": "gravíssima",
@@ -1734,7 +1745,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso XIII"
+        "base_legal_completa": "CTB - Art. 220, Inciso XIII",
+        "codigo_legado": "746-30"
       },
       {
         "codigo": "746-40",
@@ -1750,20 +1762,17 @@
     ]
   },
   {
-    "codigo": "703-91",
+    "codigo": "640-80",
     "artigo": 221,
     "descricao": "Portar no veículo placas de identificação em desacordo com as especificações e modelos estabelecidos pelo CONTRAN.",
     "gravidade": "média",
     "penalidade": "multa",
     "valor_multa": 130.16,
-    "pontos": 4,
+    "pontos": 0,
     "medida_administrativa": "retenção do veículo para regularização e apreensão das placas irregulares",
-    "reincidencia": {
-      "condicao": "Reincidência no período de até 12 meses",
-      "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 5877.40
-    },
-    "base_legal_completa": "CTB - Art. 221"
+    "reincidencia": null,
+    "base_legal_completa": "CTB - Art. 221",
+    "codigo_legado": "703-91"
   },
   {
     "codigo": "704-61",
@@ -1790,7 +1799,7 @@
     "base_legal_completa": "CTB - Art. 223"
   },
   {
-    "codigo": "706-00",
+    "codigo": "644-00",
     "artigo": 224,
     "descricao": "Fazer uso do facho de luz alta dos faróis em vias providas de iluminação pública.",
     "gravidade": "leve",
@@ -1799,7 +1808,8 @@
     "pontos": 3,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 224"
+    "base_legal_completa": "CTB - Art. 224",
+    "codigo_legado": "706-00"
   },
   {
     "artigo": 225,
@@ -1832,7 +1842,7 @@
     ]
   },
   {
-    "codigo": "708-00",
+    "codigo": "647-50",
     "artigo": 226,
     "descricao": "Deixar de retirar todo e qualquer objeto que tenha sido utilizado para sinalização temporária da via.",
     "gravidade": "média",
@@ -1841,14 +1851,15 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 226"
+    "base_legal_completa": "CTB - Art. 226",
+    "codigo_legado": "708-00"
   },
   {
     "artigo": 227,
     "descricao": "Usar buzina:",
     "incisos": [
       {
-        "codigo": "709-00",
+        "codigo": "648-30",
         "inciso": "I",
         "descricao": "em situação que não a de simples toque breve como advertência ao pedestre ou a condutores de outros veículos",
         "gravidade": "leve",
@@ -1857,7 +1868,8 @@
         "pontos": 3,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 227, Inciso I"
+        "base_legal_completa": "CTB - Art. 227, Inciso I",
+        "codigo_legado": "709-00"
       },
       {
         "codigo": "710-00",
@@ -2007,132 +2019,132 @@
         "codigo": "667-60",
         "inciso": "VII",
         "descricao": "com a cor ou característica alterada",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 0,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso VII"
       },
       {
         "codigo": "667-70",
         "inciso": "VIII",
         "descricao": "sem ter sido submetido à inspeção de segurança veicular, quando obrigatória",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso VIII"
       },
       {
         "codigo": "667-80",
         "inciso": "IX",
         "descricao": "sem equipamento obrigatório ou estando este ineficiente ou inoperante",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso IX"
       },
       {
         "codigo": "667-90",
         "inciso": "X",
         "descricao": "com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso X"
       },
       {
         "codigo": "668-00",
         "inciso": "XI",
         "descricao": "com descarga livre ou silenciador de motor de explosão defeituoso, deficiente ou inoperante",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XI"
       },
       {
         "codigo": "668-10",
         "inciso": "XII",
         "descricao": "com equipamento ou acessório proibido",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XII"
       },
       {
         "codigo": "668-20",
         "inciso": "XIII",
         "descricao": "com o equipamento do sistema de iluminação e de sinalização alterados",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XIII"
       },
       {
         "codigo": "668-30",
         "inciso": "XIV",
         "descricao": "com registrador instantâneo inalterável de velocidade e tempo viciado ou defeituoso, quando houver exigência desse aparelho",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XIV"
       },
       {
         "codigo": "668-40",
         "inciso": "XV",
         "descricao": "com inscrições, adesivos, legendas e símbolos de caráter publicitário afixados ou pintados no para-brisa e na parte traseira do veículo, excetuadas as hipóteses previstas",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XV"
       },
       {
         "codigo": "668-50",
         "inciso": "XVI",
         "descricao": "com vidros total ou parcialmente cobertos por películas refletivas ou não, painéis decorativos ou pinturas",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XVI"
       },
       {
         "codigo": "668-60",
         "inciso": "XVII",
         "descricao": "com cortinas ou persianas fechadas, não autorizadas pela legislação",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XVII"
       },
       {
         "codigo": "668-70",
         "inciso": "XVIII",
         "descricao": "em mau estado de conservação, comprometendo a segurança ou reprovado em inspeção",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e apreensão do veículo",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "remoção do veículo",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "retenção do veículo para regularização",
         "base_legal_completa": "CTB - Art. 230, Inciso XVIII"
       },
       {
@@ -2164,7 +2176,7 @@
         "gravidade": "média",
         "penalidade": "multa",
         "valor_multa": 130.16,
-        "pontos": 4,
+        "pontos": 0,
         "medida_administrativa": null,
         "base_legal_completa": "CTB - Art. 230, Inciso XXI"
       },
@@ -2315,7 +2327,7 @@
     "gravidade": "leve",
     "penalidade": "multa",
     "valor_multa": 88.38,
-    "pontos": 3,
+    "pontos": 0,
     "medida_administrativa": "retenção do veículo até a apresentação do documento",
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 232"
@@ -2327,7 +2339,7 @@
     "gravidade": "média",
     "penalidade": "multa",
     "valor_multa": 130.16,
-    "pontos": 4,
+    "pontos": 0,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 233"
@@ -2411,7 +2423,7 @@
     "gravidade": "grave",
     "penalidade": "multa",
     "valor_multa": 195.23,
-    "pontos": 5,
+    "pontos": 0,
     "medida_administrativa": "recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual",
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 240"
@@ -2423,7 +2435,7 @@
     "gravidade": "leve",
     "penalidade": "multa",
     "valor_multa": 88.38,
-    "pontos": 3,
+    "pontos": 0,
     "medida_administrativa": null,
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 241"
@@ -2463,7 +2475,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa e suspensão do direito de dirigir",
         "valor_multa": 293.47,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
         "base_legal_completa": "CTB - Art. 244, Inciso I"
       },
@@ -2474,7 +2486,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa e suspensão do direito de dirigir",
         "valor_multa": 293.47,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
         "base_legal_completa": "CTB - Art. 244, Inciso II"
       },
@@ -2485,7 +2497,7 @@
         "gravidade": "gravíssima",
         "penalidade": "multa e suspensão do direito de dirigir",
         "valor_multa": 293.47,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
         "base_legal_completa": "CTB - Art. 244, Inciso III"
       },
@@ -2496,41 +2508,42 @@
         "gravidade": "gravíssima",
         "penalidade": "multa e suspensão do direito de dirigir",
         "valor_multa": 293.47,
-        "pontos": 7,
+        "pontos": 0,
         "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
         "base_legal_completa": "CTB - Art. 244, Inciso V"
       },
       {
-        "codigo": "708-91",
+        "codigo": "708-00",
         "inciso": "VI",
         "descricao": "Rebocando outro veículo",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e suspensão do direito de dirigir",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
-        "base_legal_completa": "CTB - Art. 244, Inciso VI"
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "apreensão do veículo para regularização",
+        "base_legal_completa": "CTB - Art. 244, Inciso VI",
+        "codigo_legado": "708-91"
       },
       {
         "codigo": "709-91",
         "inciso": "VII",
         "descricao": "Sem segurar o guidom com ambas as mãos, salvo para indicar manobras",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e suspensão do direito de dirigir",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "apreensão do veículo para regularização",
         "base_legal_completa": "CTB - Art. 244, Inciso VII"
       },
       {
         "codigo": "710-91",
         "inciso": "VIII",
         "descricao": "Transportando carga incompatível com especificações ou em desacordo com o art. 139-A",
-        "gravidade": "gravíssima",
-        "penalidade": "multa e suspensão do direito de dirigir",
-        "valor_multa": 293.47,
-        "pontos": 7,
-        "medida_administrativa": "retenção do veículo até regularização e recolhimento do documento de habilitação",
+        "gravidade": "grave",
+        "penalidade": "multa",
+        "valor_multa": 195.23,
+        "pontos": 5,
+        "medida_administrativa": "apreensão do veículo para regularização",
         "base_legal_completa": "CTB - Art. 244, Inciso VIII"
       },
       {
@@ -2755,7 +2768,7 @@
     "descricao": "Dirigir o veículo:",
     "incisos": [
       {
-        "codigo": "705-00",
+        "codigo": "731-50",
         "inciso": "I",
         "descricao": "com o braço do lado de fora",
         "gravidade": "média",
@@ -2763,7 +2776,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso I"
+        "base_legal_completa": "CTB - Art. 252, Inciso I",
+        "codigo_legado": "705-00"
       },
       {
         "codigo": "705-01",
@@ -2862,18 +2876,18 @@
     "descricao": "Usar qualquer veículo para, deliberadamente, interromper, restringir ou perturbar a circulação na via sem autorização do órgão ou entidade de trânsito com circunscrição sobre ela",
     "gravidade": "gravíssima",
     "penalidade": "multa (vinte vezes) e suspensão do direito de dirigir por 12 (doze) meses",
-    "valor_multa": 5869.40,
-    "pontos": 7,
+    "valor_multa": 5869.4,
+    "pontos": 0,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": {
       "condicao": "reincidência no período de até 12 meses",
       "multa": "multa aplicada em dobro",
-      "valor_multa_reincidencia": 11738.80
+      "valor_multa_reincidencia": 11738.8
     },
     "organizadores": {
       "descricao": "Organizadores da conduta prevista no caput",
       "multa": "multa agravada em 60 vezes",
-      "valor_multa_organizadores": 17608.20
+      "valor_multa_organizadores": 17608.2
     },
     "base_legal_completa": "CTB - Art. 253-A"
   },
