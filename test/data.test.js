@@ -45,3 +45,21 @@ test('HTTP list, cached list, article, missing article and rate limit headers', 
     assert.equal((await fetch(base+'/infracoes/999999')).status, 429)
   } finally { server.closeAllConnections(); await new Promise(resolve => server.close(resolve)) }
 })
+
+test('MBFT audit: corrected scalar and split codes are consistent with evidence', () => {
+  const corrections = audit.records.filter(r => r.verificacao_codigo_mbft?.atual)
+  assert.equal(corrections.length, audit.summary.additional_single_code_corrections)
+  for (const r of corrections) {
+    const row = find(r.artigo, r.inciso ?? undefined)
+    assert.equal(row.codigo, r.verificacao_codigo_mbft.atual)
+    assert.ok(row.codigo_legado)
+    assert.match(r.verificacao_codigo_mbft.fonte, /^https:\/\/www\.gov\.br\//)
+    assert.equal(rows.filter(x => x.codigo === row.codigo).length, 1)
+  }
+  for (const [article, codes] of [[165,['516-91','516-92']],['165-A',['757-91','757-92']],['165-B',['779-00','780-30']]]) {
+    const row = find(article)
+    assert.equal(row.codigo_status, 'legado_nao_validado')
+    assert.equal(row.codigo, row.codigo_legado)
+    assert.deepEqual(row.codigos_enquadramento.map(x=>x.codigo), codes)
+  }
+})
