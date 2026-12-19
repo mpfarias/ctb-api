@@ -6,7 +6,8 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
     "https://diario.uberlandia.mg.gov.br/documento/view/55118/edital-de-notificacao-de-autuacao-por-infracao-de-transito-n-071-a2026",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file"
   ],
   "summary": {
     "article_mismatch": 11,
@@ -17,7 +18,9 @@
     "duplicate_codes": 9,
     "records_changed": 55,
     "duplicate_codes_after_proposals": 1,
-    "historical_code_proposals_requiring_confirmation": 11
+    "historical_code_proposals_requiring_confirmation": 11,
+    "articles_with_verified_2026_multi_code_mappings": 2,
+    "verified_2026_codes": 4
   },
   "records": [
     {
@@ -183,7 +186,24 @@
           "old": 7,
           "new": 0
         }
-      }
+      },
+      "enquadramentos_vigentes_confirmados_2026": [
+        {
+          "codigo": "516-91",
+          "descricao": "Álcool",
+          "vigencia_ficha_desde": "2026-10-17",
+          "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+          "pagina_pdf": 12
+        },
+        {
+          "codigo": "516-92",
+          "descricao": "Outra substância psicoativa",
+          "vigencia_ficha_desde": "2026-10-17",
+          "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+          "pagina_pdf": 15
+        }
+      ],
+      "observacao": "O campo escalar legado não corresponde aos códigos oficiais. A proposta aditiva conserva o contrato, mas requer revisão de compatibilidade antes de publicação."
     },
     {
       "artigo": "165-A",
@@ -201,7 +221,24 @@
           "old": 7,
           "new": 0
         }
-      }
+      },
+      "enquadramentos_vigentes_confirmados_2026": [
+        {
+          "codigo": "757-91",
+          "descricao": "Recusa de procedimento para verificar influência de álcool",
+          "vigencia_ficha_desde": "2026-10-17",
+          "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+          "pagina_pdf": 17
+        },
+        {
+          "codigo": "757-92",
+          "descricao": "Recusa de procedimento para verificar influência de outra substância psicoativa",
+          "vigencia_ficha_desde": "2026-10-17",
+          "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
+          "pagina_pdf": 19
+        }
+      ],
+      "observacao": "O campo escalar legado não corresponde aos códigos oficiais. A proposta aditiva conserva o contrato, mas requer revisão de compatibilidade antes de publicação."
     },
     {
       "artigo": "165-B",
