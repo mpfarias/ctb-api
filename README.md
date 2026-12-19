@@ -149,3 +149,8 @@ Software developer focused on applied artificial intelligence, workflow automati
 - [LinkedIn](https://www.linkedin.com/in/mpfarias/)
 - [GitHub](https://github.com/mpfarias)
 - [Professional Website](https://www.marcelofarias.dev.br)
+
+
+### Violation code data quality
+
+The JSON catalog includes a dated, source-linked audit under `docs/auditoria-enquadramentos-2026-12-19.json`. Corrected scalar codes retain the prior value as `codigo_legado`. For articles with several verified enforcement codes, `codigos_enquadramento` provides a list; a scalar marked `codigo_status: legado_nao_validado` is retained only for compatibility and must not be used for enforcement. Unreviewed records and missing statutory subdivisions remain outside the verified scope. Always consult the current official CTB and MBFT before taking legal or enforcement action.
