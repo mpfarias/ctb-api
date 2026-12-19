@@ -45,3 +45,13 @@ test('HTTP list, cached list, article, missing article and rate limit headers', 
     assert.equal((await fetch(base+'/infracoes/999999')).status, 429)
   } finally { server.closeAllConnections(); await new Promise(resolve => server.close(resolve)) }
 })
+
+test('current 2026 alcohol and refusal mappings retain the legacy scalar explicitly', () => {
+  for (const [article, codes] of [[165,['516-91','516-92']],['165-A',['757-91','757-92']]]) {
+    const item = find(article)
+    assert.equal(item.codigo_status, 'legado_nao_validado')
+    assert.equal(item.codigo_legado, item.codigo)
+    assert.deepEqual(item.codigos_enquadramento.map(x => x.codigo), codes)
+    assert.ok(item.codigos_enquadramento.every(x => x.vigencia_ficha_desde === '2026-10-17'))
+  }
+})
