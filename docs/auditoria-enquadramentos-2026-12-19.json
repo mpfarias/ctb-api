@@ -1,0 +1,3983 @@
+{
+  "date": "2026-12-19",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge.",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+    "https://diario.uberlandia.mg.gov.br/documento/view/55118/edital-de-notificacao-de-autuacao-por-infracao-de-transito-n-071-a2026",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran"
+  ],
+  "summary": {
+    "article_mismatch": 11,
+    "not_in_2022_table": 223,
+    "subdivision_mismatch_or_unresolved": 3,
+    "possible_match_requires_current_review": 1,
+    "records": 238,
+    "duplicate_codes": 9,
+    "records_changed": 55,
+    "duplicate_codes_after_proposals": 1,
+    "historical_code_proposals_requiring_confirmation": 11
+  },
+  "records": [
+    {
+      "artigo": 162,
+      "inciso": "I",
+      "codigo_original": "516-91",
+      "codigo_apos_correcao": "501-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "165",
+      "candidatos_2022": [
+        "501-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "516-91",
+          "new": "501-00"
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "516-91"
+        }
+      }
+    },
+    {
+      "artigo": 162,
+      "inciso": "II",
+      "codigo_original": "517-91",
+      "codigo_apos_correcao": "517-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "502-91",
+        "502-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 162,
+      "inciso": "III",
+      "codigo_original": "518-91",
+      "codigo_apos_correcao": "518-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "503-71",
+        "503-72"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 162,
+      "inciso": "V",
+      "codigo_original": "520-50",
+      "codigo_apos_correcao": "504-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "504-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "520-50",
+          "new": "504-50"
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "520-50"
+        }
+      }
+    },
+    {
+      "artigo": 162,
+      "inciso": "VI",
+      "codigo_original": "521-90",
+      "codigo_apos_correcao": "521-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "505-31",
+        "505-32",
+        "505-33",
+        "505-34"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 162,
+      "inciso": "VII",
+      "codigo_original": "522-91",
+      "codigo_apos_correcao": "522-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "774-91",
+        "774-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 163,
+      "inciso": null,
+      "codigo_original": "523-91",
+      "codigo_apos_correcao": "523-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "506-10",
+        "507-01",
+        "507-02",
+        "508-81",
+        "508-82",
+        "509-60",
+        "510-01",
+        "510-02",
+        "510-03",
+        "510-04"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 164,
+      "inciso": null,
+      "codigo_original": "524-91",
+      "codigo_apos_correcao": "524-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "511-80",
+        "512-61",
+        "512-62",
+        "513-41",
+        "513-42",
+        "514-20",
+        "515-01",
+        "515-02",
+        "515-03",
+        "515-04"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 165,
+      "inciso": null,
+      "codigo_original": "516-03",
+      "codigo_apos_correcao": "516-03",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "516-91",
+        "516-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": "165-A",
+      "inciso": null,
+      "codigo_original": "516-04",
+      "codigo_apos_correcao": "516-04",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "757-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": "165-B",
+      "inciso": null,
+      "codigo_original": "516-21",
+      "codigo_apos_correcao": "516-21",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "764-10",
+        "765-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": "165-C",
+      "inciso": null,
+      "codigo_original": "516-22",
+      "codigo_apos_correcao": "516-22",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": "165-D",
+      "inciso": null,
+      "codigo_original": "516-23",
+      "codigo_apos_correcao": "516-23",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 166,
+      "inciso": null,
+      "codigo_original": "517-00",
+      "codigo_apos_correcao": "517-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "517-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 167,
+      "inciso": null,
+      "codigo_original": "518-00",
+      "codigo_apos_correcao": "518-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "518-51",
+        "518-52"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 168,
+      "inciso": null,
+      "codigo_original": "518-10",
+      "codigo_apos_correcao": "518-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "519-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 169,
+      "inciso": null,
+      "codigo_original": "521-70",
+      "codigo_apos_correcao": "520-70",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "520-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "521-70",
+          "new": "520-70"
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "521-70"
+        }
+      }
+    },
+    {
+      "artigo": 170,
+      "inciso": null,
+      "codigo_original": "518-61",
+      "codigo_apos_correcao": "518-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "521-51",
+        "521-52"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {
+        "valor_multa": {
+          "old": 2934.7,
+          "new": 293.47
+        },
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 171,
+      "inciso": null,
+      "codigo_original": "522-51",
+      "codigo_apos_correcao": "522-51",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "522-31",
+        "522-32"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 172,
+      "inciso": null,
+      "codigo_original": "523-31",
+      "codigo_apos_correcao": "523-31",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "523-11",
+        "523-12"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 173,
+      "inciso": null,
+      "codigo_original": "516-40",
+      "codigo_apos_correcao": "516-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "524-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 174,
+      "inciso": null,
+      "codigo_original": "516-50",
+      "codigo_apos_correcao": "516-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "525-81",
+        "525-82",
+        "525-83",
+        "526-61",
+        "526-62",
+        "526-63"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 175,
+      "inciso": null,
+      "codigo_original": "516-60",
+      "codigo_apos_correcao": "516-60",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "527-41",
+        "527-42"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 176,
+      "inciso": "I",
+      "codigo_original": "516-51",
+      "codigo_apos_correcao": "516-51",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "528-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 176,
+      "inciso": "II",
+      "codigo_original": "516-52",
+      "codigo_apos_correcao": "516-52",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "529-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 176,
+      "inciso": "III",
+      "codigo_original": "516-53",
+      "codigo_apos_correcao": "516-53",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "530-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 176,
+      "inciso": "IV",
+      "codigo_original": "516-54",
+      "codigo_apos_correcao": "516-54",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "531-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 176,
+      "inciso": "V",
+      "codigo_original": "516-55",
+      "codigo_apos_correcao": "516-55",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "532-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 177,
+      "inciso": null,
+      "codigo_original": "518-61",
+      "codigo_apos_correcao": "533-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "533-90"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "518-61",
+        "new": "533-90",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 178,
+      "inciso": null,
+      "codigo_original": "519-31",
+      "codigo_apos_correcao": "519-31",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "534-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 179,
+      "inciso": "I",
+      "codigo_original": "518-51",
+      "codigo_apos_correcao": "518-51",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "167",
+      "candidatos_2022": [
+        "535-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 179,
+      "inciso": "II",
+      "codigo_original": "518-52",
+      "codigo_apos_correcao": "518-52",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "167",
+      "candidatos_2022": [
+        "536-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 180,
+      "inciso": null,
+      "codigo_original": "518-60",
+      "codigo_apos_correcao": "518-60",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "537-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "I",
+      "codigo_original": "554-91",
+      "codigo_apos_correcao": "538-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "538-00"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "554-91",
+        "new": "538-00",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 181,
+      "inciso": "II",
+      "codigo_original": "555-71",
+      "codigo_apos_correcao": "555-71",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "539-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "III",
+      "codigo_original": "556-52",
+      "codigo_apos_correcao": "556-52",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "540-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "IV",
+      "codigo_original": "557-32",
+      "codigo_apos_correcao": "557-32",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "541-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "V",
+      "codigo_original": "558-13",
+      "codigo_apos_correcao": "558-13",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "542-81",
+        "542-82",
+        "542-83",
+        "542-84"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "VI",
+      "codigo_original": "559-95",
+      "codigo_apos_correcao": "559-95",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "543-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "VII",
+      "codigo_original": "560-16",
+      "codigo_apos_correcao": "560-16",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "544-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "VIII",
+      "codigo_original": "561-98",
+      "codigo_apos_correcao": "561-98",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "545-21",
+        "545-22",
+        "545-23",
+        "545-24",
+        "545-25",
+        "545-26",
+        "545-27"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "IX",
+      "codigo_original": "562-78",
+      "codigo_apos_correcao": "562-78",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "546-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "X",
+      "codigo_original": "563-59",
+      "codigo_apos_correcao": "563-59",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "547-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XI",
+      "codigo_original": "554-21",
+      "codigo_apos_correcao": "554-21",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "548-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XII",
+      "codigo_original": "555-01",
+      "codigo_apos_correcao": "555-01",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "549-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XIII",
+      "codigo_original": "556-90",
+      "codigo_apos_correcao": "556-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "550-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XIV",
+      "codigo_original": "557-71",
+      "codigo_apos_correcao": "557-71",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "551-71",
+        "551-72",
+        "551-73"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XV",
+      "codigo_original": "558-51",
+      "codigo_apos_correcao": "558-51",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "552-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XVI",
+      "codigo_original": "559-32",
+      "codigo_apos_correcao": "559-32",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "553-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XVII",
+      "codigo_original": "560-08",
+      "codigo_apos_correcao": "560-08",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "554-11",
+        "554-12",
+        "554-13",
+        "554-14",
+        "554-17"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XVIII",
+      "codigo_original": "561-80",
+      "codigo_apos_correcao": "561-80",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "555-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XIX",
+      "codigo_original": "562-61",
+      "codigo_apos_correcao": "562-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "556-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 181,
+      "inciso": "XX",
+      "codigo_original": "554-91",
+      "codigo_apos_correcao": "554-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "762-51",
+        "762-52"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "I",
+      "codigo_original": "563-41",
+      "codigo_apos_correcao": "563-41",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "557-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "II",
+      "codigo_original": "564-21",
+      "codigo_apos_correcao": "564-21",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "558-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "III",
+      "codigo_original": "565-01",
+      "codigo_apos_correcao": "565-01",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "559-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "IV",
+      "codigo_original": "566-90",
+      "codigo_apos_correcao": "566-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "560-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "V",
+      "codigo_original": "567-71",
+      "codigo_apos_correcao": "567-71",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "561-41",
+        "561-42",
+        "561-43",
+        "561-44"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "VI",
+      "codigo_original": "568-51",
+      "codigo_apos_correcao": "568-51",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "562-21",
+        "562-22",
+        "562-23",
+        "562-24",
+        "562-25"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "VII",
+      "codigo_original": "569-32",
+      "codigo_apos_correcao": "569-32",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "563-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "VIII",
+      "codigo_original": "570-08",
+      "codigo_apos_correcao": "570-08",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "564-91",
+        "564-92",
+        "564-93"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "IX",
+      "codigo_original": "571-80",
+      "codigo_apos_correcao": "571-80",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "565-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "X",
+      "codigo_original": "572-61",
+      "codigo_apos_correcao": "572-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "566-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 182,
+      "inciso": "XI",
+      "codigo_original": "570-90",
+      "codigo_apos_correcao": "570-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "767-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 183,
+      "inciso": null,
+      "codigo_original": "573-41",
+      "codigo_apos_correcao": "573-41",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "567-31",
+        "567-32"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 184,
+      "inciso": "I",
+      "codigo_original": "574-11",
+      "codigo_apos_correcao": "574-11",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "568-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 184,
+      "inciso": "II",
+      "codigo_original": "574-21",
+      "codigo_apos_correcao": "574-21",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "569-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 184,
+      "inciso": "III",
+      "codigo_original": "574-31",
+      "codigo_apos_correcao": "574-31",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "758-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 185,
+      "inciso": "I",
+      "codigo_original": "575-00",
+      "codigo_apos_correcao": "575-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "570-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 185,
+      "inciso": "II",
+      "codigo_original": "575-10",
+      "codigo_apos_correcao": "575-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "571-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 186,
+      "inciso": "I",
+      "codigo_original": "576-00",
+      "codigo_apos_correcao": "576-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "572-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 186,
+      "inciso": "II",
+      "codigo_original": "576-10",
+      "codigo_apos_correcao": "576-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "573-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 187,
+      "inciso": "I",
+      "codigo_original": "577-00",
+      "codigo_apos_correcao": "577-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "574-61",
+        "574-62",
+        "574-63"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 188,
+      "inciso": null,
+      "codigo_original": "578-00",
+      "codigo_apos_correcao": "578-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "576-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 189,
+      "inciso": null,
+      "codigo_original": "579-00",
+      "codigo_apos_correcao": "579-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "577-01",
+        "577-02",
+        "577-03",
+        "577-04",
+        "577-05"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 190,
+      "inciso": null,
+      "codigo_original": "580-00",
+      "codigo_apos_correcao": "580-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "192",
+      "candidatos_2022": [
+        "578-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 191,
+      "inciso": null,
+      "codigo_original": "581-10",
+      "codigo_apos_correcao": "579-70",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "579-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "581-10",
+          "new": "579-70"
+        },
+        "pontos": {
+          "old": 7,
+          "new": 0
+        },
+        "reincidencia": {
+          "old": {
+            "condicao": "Reincidência no período de até 12 meses",
+            "multa": "multa aplicada em dobro",
+            "valor_multa_reincidencia": 5877.4
+          },
+          "new": {
+            "condicao": "Reincidência no período de até 12 meses",
+            "multa": "multa aplicada em dobro",
+            "valor_multa_reincidencia": 5869.4
+          }
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "581-10"
+        }
+      }
+    },
+    {
+      "artigo": 192,
+      "inciso": null,
+      "codigo_original": "581-20",
+      "codigo_apos_correcao": "581-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "580-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 193,
+      "inciso": null,
+      "codigo_original": "583-00",
+      "codigo_apos_correcao": "583-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "581-91",
+        "581-92",
+        "581-93",
+        "581-94",
+        "581-95",
+        "581-96",
+        "581-97",
+        "581-98"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 194,
+      "inciso": null,
+      "codigo_original": "545-50",
+      "codigo_apos_correcao": "545-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "582-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 195,
+      "inciso": null,
+      "codigo_original": "545-61",
+      "codigo_apos_correcao": "545-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "583-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 196,
+      "inciso": null,
+      "codigo_original": "545-62",
+      "codigo_apos_correcao": "545-62",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "584-31",
+        "584-32",
+        "584-33",
+        "584-34"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 197,
+      "inciso": null,
+      "codigo_original": "546-39",
+      "codigo_apos_correcao": "546-39",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "585-11",
+        "585-12"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 198,
+      "inciso": null,
+      "codigo_original": "546-40",
+      "codigo_apos_correcao": "546-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "586-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 199,
+      "inciso": null,
+      "codigo_original": "546-51",
+      "codigo_apos_correcao": "546-51",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "587-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 200,
+      "inciso": null,
+      "codigo_original": "546-52",
+      "codigo_apos_correcao": "546-52",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "588-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 201,
+      "inciso": null,
+      "codigo_original": "546-61",
+      "codigo_apos_correcao": "546-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "589-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 202,
+      "inciso": "I",
+      "codigo_original": "546-62",
+      "codigo_apos_correcao": "546-62",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "590-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 202,
+      "inciso": "II",
+      "codigo_original": "546-63",
+      "codigo_apos_correcao": "546-63",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "591-61",
+        "591-62"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 203,
+      "inciso": "I",
+      "codigo_original": "546-64",
+      "codigo_apos_correcao": "546-64",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "592-41",
+        "592-42"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 203,
+      "inciso": "II",
+      "codigo_original": "546-65",
+      "codigo_apos_correcao": "546-65",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "593-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 203,
+      "inciso": "III",
+      "codigo_original": "546-66",
+      "codigo_apos_correcao": "546-66",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "594-01",
+        "594-02",
+        "594-03"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 203,
+      "inciso": "IV",
+      "codigo_original": "546-67",
+      "codigo_apos_correcao": "546-67",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "595-91",
+        "595-92",
+        "595-93",
+        "595-94"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 203,
+      "inciso": "V",
+      "codigo_original": "546-68",
+      "codigo_apos_correcao": "546-68",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "596-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 204,
+      "inciso": null,
+      "codigo_original": "548-81",
+      "codigo_apos_correcao": "548-81",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "597-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 205,
+      "inciso": null,
+      "codigo_original": "549-61",
+      "codigo_apos_correcao": "549-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "598-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 206,
+      "inciso": "I",
+      "codigo_original": "556-11",
+      "codigo_apos_correcao": "556-11",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "599-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 206,
+      "inciso": "II",
+      "codigo_original": "556-21",
+      "codigo_apos_correcao": "556-21",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "600-91",
+        "600-92",
+        "600-93",
+        "600-94",
+        "600-95"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 206,
+      "inciso": "III",
+      "codigo_original": "556-31",
+      "codigo_apos_correcao": "556-31",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "601-71",
+        "601-72",
+        "601-73",
+        "601-74",
+        "601-75",
+        "601-76"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 206,
+      "inciso": "IV",
+      "codigo_original": "556-41",
+      "codigo_apos_correcao": "556-41",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "602-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 206,
+      "inciso": "V",
+      "codigo_original": "556-51",
+      "codigo_apos_correcao": "556-51",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "603-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 207,
+      "inciso": null,
+      "codigo_original": "557-00",
+      "codigo_apos_correcao": "557-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "604-11",
+        "604-12"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 208,
+      "inciso": null,
+      "codigo_original": "559-00",
+      "codigo_apos_correcao": "559-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "605-01",
+        "605-02",
+        "605-03"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 209,
+      "inciso": null,
+      "codigo_original": "561-31",
+      "codigo_apos_correcao": "561-31",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "606-81",
+        "606-82"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": "209-A",
+      "inciso": null,
+      "codigo_original": "561-90",
+      "codigo_apos_correcao": "561-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "773-01",
+        "773-02"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 210,
+      "inciso": null,
+      "codigo_original": "561-40",
+      "codigo_apos_correcao": "561-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "607-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 211,
+      "inciso": null,
+      "codigo_original": "561-50",
+      "codigo_apos_correcao": "561-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "608-41",
+        "608-42",
+        "608-43",
+        "608-44"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 212,
+      "inciso": null,
+      "codigo_original": "562-00",
+      "codigo_apos_correcao": "562-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "609-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 213,
+      "inciso": "I",
+      "codigo_original": "563-00",
+      "codigo_apos_correcao": "563-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "182, VII",
+      "candidatos_2022": [
+        "610-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 213,
+      "inciso": "II",
+      "codigo_original": "564-00",
+      "codigo_apos_correcao": "564-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "611-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 214,
+      "inciso": "I",
+      "codigo_original": "565-00",
+      "codigo_apos_correcao": "565-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "612-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 214,
+      "inciso": "II",
+      "codigo_original": "566-00",
+      "codigo_apos_correcao": "566-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "613-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 214,
+      "inciso": "III",
+      "codigo_original": "567-00",
+      "codigo_apos_correcao": "567-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "614-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 214,
+      "inciso": "IV",
+      "codigo_original": "568-00",
+      "codigo_apos_correcao": "568-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "615-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 214,
+      "inciso": "V",
+      "codigo_original": "569-00",
+      "codigo_apos_correcao": "569-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "184, II",
+      "candidatos_2022": [
+        "616-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 215,
+      "inciso": "I-a",
+      "codigo_original": "570-00",
+      "codigo_apos_correcao": "570-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 215,
+      "inciso": "I-b",
+      "codigo_original": "571-00",
+      "codigo_apos_correcao": "571-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 215,
+      "inciso": "II",
+      "codigo_original": "572-00",
+      "codigo_apos_correcao": "572-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "186, I",
+      "candidatos_2022": [
+        "618-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 216,
+      "inciso": null,
+      "codigo_original": "573-00",
+      "codigo_apos_correcao": "573-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "619-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 217,
+      "inciso": null,
+      "codigo_original": "574-00",
+      "codigo_apos_correcao": "574-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "620-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 218,
+      "inciso": "I",
+      "codigo_original": "745-00",
+      "codigo_apos_correcao": "745-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "745-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "745-00",
+          "new": "745-50"
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "745-00"
+        }
+      }
+    },
+    {
+      "artigo": 218,
+      "inciso": "II",
+      "codigo_original": "746-10",
+      "codigo_apos_correcao": "746-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "746-30"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "746-10",
+          "new": "746-30"
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "746-10"
+        }
+      }
+    },
+    {
+      "artigo": 218,
+      "inciso": "III",
+      "codigo_original": "747-20",
+      "codigo_apos_correcao": "747-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "747-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "codigo": {
+          "old": "747-20",
+          "new": "747-10"
+        },
+        "pontos": {
+          "old": 7,
+          "new": 0
+        },
+        "codigo_legado": {
+          "old": null,
+          "new": "747-20"
+        }
+      }
+    },
+    {
+      "artigo": 219,
+      "inciso": null,
+      "codigo_original": "748-30",
+      "codigo_apos_correcao": "748-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "625-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 220,
+      "inciso": "I",
+      "codigo_original": "745-10",
+      "codigo_apos_correcao": "745-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "626-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 220,
+      "inciso": "II",
+      "codigo_original": "745-20",
+      "codigo_apos_correcao": "745-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "627-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "III",
+      "codigo_original": "745-30",
+      "codigo_apos_correcao": "745-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "628-91",
+        "628-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "IV",
+      "codigo_original": "745-40",
+      "codigo_apos_correcao": "745-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "629-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "V",
+      "codigo_original": "745-50",
+      "codigo_apos_correcao": "630-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "218, I",
+      "candidatos_2022": [
+        "630-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      },
+      "proposta_codigo_tabela_2022": {
+        "old": "745-50",
+        "new": "630-00",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "VI",
+      "codigo_original": "745-60",
+      "codigo_apos_correcao": "745-60",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "631-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "VII",
+      "codigo_original": "745-70",
+      "codigo_apos_correcao": "745-70",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "632-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "VIII",
+      "codigo_original": "745-80",
+      "codigo_apos_correcao": "745-80",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "633-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "IX",
+      "codigo_original": "745-90",
+      "codigo_apos_correcao": "745-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "634-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "X",
+      "codigo_original": "746-00",
+      "codigo_apos_correcao": "746-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "635-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "XI",
+      "codigo_original": "746-10",
+      "codigo_apos_correcao": "636-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "636-00"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        }
+      },
+      "proposta_codigo_tabela_2022": {
+        "old": "746-10",
+        "new": "636-00",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "XII",
+      "codigo_original": "746-20",
+      "codigo_apos_correcao": "746-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "637-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 220,
+      "inciso": "XIII",
+      "codigo_original": "746-30",
+      "codigo_apos_correcao": "638-60",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "218, II",
+      "candidatos_2022": [
+        "638-60"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "746-30",
+        "new": "638-60",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 220,
+      "inciso": "XIV",
+      "codigo_original": "746-40",
+      "codigo_apos_correcao": "746-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "639-41",
+        "639-42",
+        "639-43",
+        "639-44"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 221,
+      "inciso": null,
+      "codigo_original": "703-91",
+      "codigo_apos_correcao": "640-80",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "640-80",
+        "641-60"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 4,
+          "new": 0
+        },
+        "reincidencia": {
+          "old": {
+            "condicao": "Reincidência no período de até 12 meses",
+            "multa": "multa aplicada em dobro",
+            "valor_multa_reincidencia": 5877.4
+          },
+          "new": null
+        }
+      },
+      "proposta_codigo_tabela_2022": {
+        "old": "703-91",
+        "new": "640-80",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 222,
+      "inciso": null,
+      "codigo_original": "704-61",
+      "codigo_apos_correcao": "704-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "642-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 223,
+      "inciso": null,
+      "codigo_original": "705-00",
+      "codigo_apos_correcao": "705-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "643-21",
+        "643-22"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 224,
+      "inciso": null,
+      "codigo_original": "706-00",
+      "codigo_apos_correcao": "644-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "644-00"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "706-00",
+        "new": "644-00",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 225,
+      "inciso": "I",
+      "codigo_original": "707-00",
+      "codigo_apos_correcao": "707-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "645-91",
+        "645-92"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 225,
+      "inciso": "II",
+      "codigo_original": "707-01",
+      "codigo_apos_correcao": "707-01",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "646-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 226,
+      "inciso": null,
+      "codigo_original": "708-00",
+      "codigo_apos_correcao": "647-50",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "244, VI",
+      "candidatos_2022": [
+        "647-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "708-00",
+        "new": "647-50",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 227,
+      "inciso": "I",
+      "codigo_original": "709-00",
+      "codigo_apos_correcao": "648-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "648-30"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "709-00",
+        "new": "648-30",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 227,
+      "inciso": "II",
+      "codigo_original": "710-00",
+      "codigo_apos_correcao": "710-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "649-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 227,
+      "inciso": "III",
+      "codigo_original": "711-00",
+      "codigo_apos_correcao": "711-00",
+      "comparacao_2022": "article_mismatch",
+      "amparo_codigo_2022": "244, § 1º, a",
+      "candidatos_2022": [
+        "650-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 227,
+      "inciso": "IV",
+      "codigo_original": "712-00",
+      "codigo_apos_correcao": "712-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "651-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 227,
+      "inciso": "V",
+      "codigo_original": "713-00",
+      "codigo_apos_correcao": "713-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "652-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 228,
+      "inciso": null,
+      "codigo_original": "714-00",
+      "codigo_apos_correcao": "714-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "653-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 229,
+      "inciso": null,
+      "codigo_original": "715-00",
+      "codigo_apos_correcao": "715-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "654-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "I",
+      "codigo_original": "667-00",
+      "codigo_apos_correcao": "667-00",
+      "comparacao_2022": "subdivision_mismatch_or_unresolved",
+      "amparo_codigo_2022": "230, XIII",
+      "candidatos_2022": [
+        "655-61",
+        "655-62",
+        "655-63",
+        "655-64",
+        "655-65"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "II",
+      "codigo_original": "667-10",
+      "codigo_apos_correcao": "667-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "656-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "III",
+      "codigo_original": "667-20",
+      "codigo_apos_correcao": "667-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "657-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "IV",
+      "codigo_original": "667-30",
+      "codigo_apos_correcao": "667-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "658-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "V",
+      "codigo_original": "667-40",
+      "codigo_apos_correcao": "667-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "659-91",
+        "659-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "VI",
+      "codigo_original": "667-50",
+      "codigo_apos_correcao": "667-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "660-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "VII",
+      "codigo_original": "667-60",
+      "codigo_apos_correcao": "667-60",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "661-01",
+        "661-02"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 0
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "VIII",
+      "codigo_original": "667-70",
+      "codigo_apos_correcao": "667-70",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "662-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "IX",
+      "codigo_original": "667-80",
+      "codigo_apos_correcao": "667-80",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "663-71",
+        "663-72"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "X",
+      "codigo_original": "667-90",
+      "codigo_apos_correcao": "667-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "664-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XI",
+      "codigo_original": "668-00",
+      "codigo_apos_correcao": "668-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "665-31",
+        "665-32"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XII",
+      "codigo_original": "668-10",
+      "codigo_apos_correcao": "668-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "666-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XIII",
+      "codigo_original": "668-20",
+      "codigo_apos_correcao": "668-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "667-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XIV",
+      "codigo_original": "668-30",
+      "codigo_apos_correcao": "668-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "668-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XV",
+      "codigo_original": "668-40",
+      "codigo_apos_correcao": "668-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "669-61",
+        "669-62"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XVI",
+      "codigo_original": "668-50",
+      "codigo_apos_correcao": "668-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "670-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XVII",
+      "codigo_original": "668-60",
+      "codigo_apos_correcao": "668-60",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "671-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XVIII",
+      "codigo_original": "668-70",
+      "codigo_apos_correcao": "668-70",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "672-61",
+        "672-62",
+        "672-63"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e apreensão do veículo",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "remoção do veículo",
+          "new": "retenção do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XIX",
+      "codigo_original": "668-80",
+      "codigo_apos_correcao": "668-80",
+      "comparacao_2022": "subdivision_mismatch_or_unresolved",
+      "amparo_codigo_2022": "230, XIV",
+      "candidatos_2022": [
+        "673-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "XX",
+      "codigo_original": "668-90",
+      "codigo_apos_correcao": "668-90",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "674-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "XXI",
+      "codigo_original": "669-00",
+      "codigo_apos_correcao": "669-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "675-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 4,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 230,
+      "inciso": "XXII",
+      "codigo_original": "669-10",
+      "codigo_apos_correcao": "669-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "676-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 230,
+      "inciso": "XXIII",
+      "codigo_original": "669-20",
+      "codigo_apos_correcao": "669-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "756-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "I",
+      "codigo_original": "673-91",
+      "codigo_apos_correcao": "673-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "677-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "II",
+      "codigo_original": "674-71",
+      "codigo_apos_correcao": "674-71",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "678-51",
+        "678-52",
+        "678-53",
+        "679-30",
+        "680-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "III",
+      "codigo_original": "675-53",
+      "codigo_apos_correcao": "675-53",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "681-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "IV",
+      "codigo_original": "676-35",
+      "codigo_apos_correcao": "676-35",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "682-31",
+        "682-32"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "V",
+      "codigo_original": "677-17",
+      "codigo_apos_correcao": "677-17",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "683-11",
+        "683-12",
+        "683-13"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "VI",
+      "codigo_original": "678-98",
+      "codigo_apos_correcao": "678-98",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "684-01",
+        "684-02"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "VII",
+      "codigo_original": "679-80",
+      "codigo_apos_correcao": "679-80",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "685-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "VIII",
+      "codigo_original": "680-62",
+      "codigo_apos_correcao": "680-62",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "686-61",
+        "686-62"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "IX",
+      "codigo_original": "681-44",
+      "codigo_apos_correcao": "681-44",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "687-41",
+        "687-42"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 231,
+      "inciso": "X",
+      "codigo_original": "682-26",
+      "codigo_apos_correcao": "682-26",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "688-20",
+        "689-00",
+        "690-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 232,
+      "inciso": null,
+      "codigo_original": "525-86",
+      "codigo_apos_correcao": "525-86",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "691-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 3,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 233,
+      "inciso": null,
+      "codigo_original": "526-03",
+      "codigo_apos_correcao": "526-03",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "692-01",
+        "692-02",
+        "692-03",
+        "692-04"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 4,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 234,
+      "inciso": null,
+      "codigo_original": "526-04",
+      "codigo_apos_correcao": "526-04",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "693-91",
+        "693-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 235,
+      "inciso": null,
+      "codigo_original": "526-05",
+      "codigo_apos_correcao": "526-05",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "694-71",
+        "694-72",
+        "694-73"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 236,
+      "inciso": null,
+      "codigo_original": "526-06",
+      "codigo_apos_correcao": "526-06",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "695-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 237,
+      "inciso": null,
+      "codigo_original": "526-07",
+      "codigo_apos_correcao": "526-07",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "696-30"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 238,
+      "inciso": null,
+      "codigo_original": "526-08",
+      "codigo_apos_correcao": "526-08",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "697-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 239,
+      "inciso": null,
+      "codigo_original": "526-09",
+      "codigo_apos_correcao": "526-09",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "698-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 240,
+      "inciso": null,
+      "codigo_original": "526-10",
+      "codigo_apos_correcao": "526-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "699-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 5,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 241,
+      "inciso": null,
+      "codigo_original": "526-11",
+      "codigo_apos_correcao": "526-11",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "700-51",
+        "700-52"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 3,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 242,
+      "inciso": null,
+      "codigo_original": "526-12",
+      "codigo_apos_correcao": "526-12",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "701-31",
+        "701-32"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 243,
+      "inciso": null,
+      "codigo_original": "526-13",
+      "codigo_apos_correcao": "526-13",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "702-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 244,
+      "inciso": "I",
+      "codigo_original": "703-91",
+      "codigo_apos_correcao": "703-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "703-01",
+        "703-03"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "II",
+      "codigo_original": "704-91",
+      "codigo_apos_correcao": "704-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "704-81",
+        "704-83"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "III",
+      "codigo_original": "705-91",
+      "codigo_apos_correcao": "705-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "705-61",
+        "705-62"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "V",
+      "codigo_original": "707-91",
+      "codigo_apos_correcao": "707-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "707-21",
+        "707-22"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "VI",
+      "codigo_original": "708-91",
+      "codigo_apos_correcao": "708-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "708-00"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e suspensão do direito de dirigir",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "retenção do veículo até regularização e recolhimento do documento de habilitação",
+          "new": "apreensão do veículo para regularização"
+        }
+      },
+      "proposta_codigo_tabela_2022": {
+        "old": "708-91",
+        "new": "708-00",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "VII",
+      "codigo_original": "709-91",
+      "codigo_apos_correcao": "709-91",
+      "comparacao_2022": "possible_match_requires_current_review",
+      "amparo_codigo_2022": "244, VII",
+      "candidatos_2022": [
+        "709-91",
+        "709-92"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e suspensão do direito de dirigir",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "retenção do veículo até regularização e recolhimento do documento de habilitação",
+          "new": "apreensão do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "VIII",
+      "codigo_original": "710-91",
+      "codigo_apos_correcao": "710-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "710-21",
+        "710-22",
+        "710-23"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "gravidade": {
+          "old": "gravíssima",
+          "new": "grave"
+        },
+        "penalidade": {
+          "old": "multa e suspensão do direito de dirigir",
+          "new": "multa"
+        },
+        "valor_multa": {
+          "old": 293.47,
+          "new": 195.23
+        },
+        "pontos": {
+          "old": 7,
+          "new": 5
+        },
+        "medida_administrativa": {
+          "old": "retenção do veículo até regularização e recolhimento do documento de habilitação",
+          "new": "apreensão do veículo para regularização"
+        }
+      }
+    },
+    {
+      "artigo": 244,
+      "inciso": "IX",
+      "codigo_original": "711-91",
+      "codigo_apos_correcao": "711-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "755-21",
+        "755-22"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 244,
+      "inciso": "X",
+      "codigo_original": "712-91",
+      "codigo_apos_correcao": "712-91",
+      "comparacao_2022": "subdivision_mismatch_or_unresolved",
+      "amparo_codigo_2022": "244, § 1º, b",
+      "candidatos_2022": [
+        "768-41",
+        "768-42"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 244,
+      "inciso": "XI",
+      "codigo_original": "713-91",
+      "codigo_apos_correcao": "713-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "771-41",
+        "771-42"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 245,
+      "inciso": null,
+      "codigo_original": "706-21",
+      "codigo_apos_correcao": "706-21",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "714-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 246,
+      "inciso": null,
+      "codigo_original": "706-41",
+      "codigo_apos_correcao": "706-41",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "715-31",
+        "715-32",
+        "716-11",
+        "716-12",
+        "717-01",
+        "717-02",
+        "718-81",
+        "718-82",
+        "719-61",
+        "719-62"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 247,
+      "inciso": null,
+      "codigo_original": "706-61",
+      "codigo_apos_correcao": "706-61",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "720-01",
+        "720-02"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 248,
+      "inciso": null,
+      "codigo_original": "706-81",
+      "codigo_apos_correcao": "706-81",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "721-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 249,
+      "inciso": null,
+      "codigo_original": "707-00",
+      "codigo_apos_correcao": "707-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "722-61",
+        "722-62"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "I-a",
+      "codigo_original": "708-91",
+      "codigo_apos_correcao": "708-91",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "I-b",
+      "codigo_original": "708-92",
+      "codigo_apos_correcao": "708-92",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "I-c",
+      "codigo_original": "708-93",
+      "codigo_apos_correcao": "708-93",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "I-d",
+      "codigo_original": "708-94",
+      "codigo_apos_correcao": "708-94",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "I-e",
+      "codigo_original": "708-95",
+      "codigo_apos_correcao": "708-95",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "III",
+      "codigo_original": "708-96",
+      "codigo_apos_correcao": "708-96",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "728-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 250,
+      "inciso": "IV",
+      "codigo_original": "708-97",
+      "codigo_apos_correcao": "708-97",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "775-71",
+        "775-72"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 251,
+      "inciso": "I",
+      "codigo_original": "709-00",
+      "codigo_apos_correcao": "709-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "729-30"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 251,
+      "inciso": "II",
+      "codigo_original": "709-01",
+      "codigo_apos_correcao": "709-01",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "730-70"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "I",
+      "codigo_original": "705-00",
+      "codigo_apos_correcao": "731-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "731-50"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {},
+      "proposta_codigo_tabela_2022": {
+        "old": "705-00",
+        "new": "731-50",
+        "status": "requires current MBFT confirmation before merge"
+      }
+    },
+    {
+      "artigo": 252,
+      "inciso": "II",
+      "codigo_original": "705-01",
+      "codigo_apos_correcao": "705-01",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "732-31",
+        "732-32",
+        "732-33"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "III",
+      "codigo_original": "705-02",
+      "codigo_apos_correcao": "705-02",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "733-10"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "IV",
+      "codigo_original": "705-03",
+      "codigo_apos_correcao": "705-03",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "734-00"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "V",
+      "codigo_original": "705-04",
+      "codigo_apos_correcao": "705-04",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "735-80"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "V (Parágrafo único)",
+      "codigo_original": "705-54",
+      "codigo_apos_correcao": "705-54",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "VI",
+      "codigo_original": "705-05",
+      "codigo_apos_correcao": "705-05",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "736-61",
+        "736-62"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 252,
+      "inciso": "VII",
+      "codigo_original": "705-06",
+      "codigo_apos_correcao": "705-06",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "759-50"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 253,
+      "inciso": null,
+      "codigo_original": "706-00",
+      "codigo_apos_correcao": "706-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "737-40"
+      ],
+      "codigo_original_duplicado": true,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": "253-A",
+      "inciso": null,
+      "codigo_original": "706-20",
+      "codigo_apos_correcao": "706-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "761-71",
+        "761-72",
+        "761-73",
+        "760-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0
+        }
+      }
+    },
+    {
+      "artigo": 254,
+      "inciso": "I",
+      "codigo_original": "701-10",
+      "codigo_apos_correcao": "701-10",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "738-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 254,
+      "inciso": "II",
+      "codigo_original": "701-20",
+      "codigo_apos_correcao": "701-20",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "739-01",
+        "739-02",
+        "739-03"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 254,
+      "inciso": "III",
+      "codigo_original": "701-30",
+      "codigo_apos_correcao": "701-30",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "740-40"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 254,
+      "inciso": "IV",
+      "codigo_original": "701-40",
+      "codigo_apos_correcao": "701-40",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "741-20"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 254,
+      "inciso": "V",
+      "codigo_original": "701-50",
+      "codigo_apos_correcao": "701-50",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "742-01",
+        "742-02",
+        "742-03",
+        "742-04"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 254,
+      "inciso": "VI",
+      "codigo_original": "701-60",
+      "codigo_apos_correcao": "701-60",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "743-90"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    },
+    {
+      "artigo": 255,
+      "inciso": null,
+      "codigo_original": "703-00",
+      "codigo_apos_correcao": "703-00",
+      "comparacao_2022": "not_in_2022_table",
+      "amparo_codigo_2022": null,
+      "candidatos_2022": [
+        "744-71",
+        "744-72"
+      ],
+      "codigo_original_duplicado": false,
+      "alteracoes_verificadas": {}
+    }
+  ]
+}
