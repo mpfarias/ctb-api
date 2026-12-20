@@ -178,10 +178,24 @@
       "valor_multa_reincidencia": 2934.7
     },
     "observacao": "A infração configura-se também quando o condutor dirige após 30 dias do vencimento do prazo previsto no § 2º do art. 148-A do CTB.",
-    "base_legal_completa": "CTB - Art. 165-B"
+    "base_legal_completa": "CTB - Art. 165-B",
+    "codigo_legado": "516-21",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "779-00",
+        "descricao": "Exame toxicológico previsto no caput do art. 148-A",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf"
+      },
+      {
+        "codigo": "780-30",
+        "descricao": "Exame toxicológico previsto no § 2º do art. 148-A",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10092024.pdf"
+      }
+    ]
   },
   {
-    "codigo": "516-22",
+    "codigo": "781-10",
     "artigo": "165-C",
     "descricao": "Dirigir veículo tendo obtido resultado positivo no exame toxicológico previsto no caput do art. 148-A do CTB.",
     "gravidade": "gravíssima",
@@ -194,10 +208,11 @@
       "multa": "multa aplicada em dobro e suspensão do direito de dirigir",
       "valor_multa_reincidencia": 2934.7
     },
-    "base_legal_completa": "CTB - Art. 165-C"
+    "base_legal_completa": "CTB - Art. 165-C",
+    "codigo_legado": "516-22"
   },
   {
-    "codigo": "516-23",
+    "codigo": "782-00",
     "artigo": "165-D",
     "descricao": "Deixar de realizar o exame toxicológico previsto no § 2º do art. 148-A do CTB, após 30 (trinta) dias do vencimento do prazo estabelecido.",
     "gravidade": "gravíssima",
@@ -206,10 +221,11 @@
     "pontos": 7,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 165-D"
+    "base_legal_completa": "CTB - Art. 165-D",
+    "codigo_legado": "516-23"
   },
   {
-    "codigo": "517-00",
+    "codigo": "517-70",
     "artigo": 166,
     "descricao": "Confiar ou entregar a direção de veículo a pessoa que, mesmo habilitada, por seu estado físico ou psíquico, não estiver em condições de dirigi-lo com segurança.",
     "gravidade": "gravíssima",
@@ -218,7 +234,8 @@
     "pontos": 7,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 166"
+    "base_legal_completa": "CTB - Art. 166",
+    "codigo_legado": "517-00"
   },
   {
     "codigo": "518-00",
@@ -233,7 +250,7 @@
     "base_legal_completa": "CTB - Art. 167"
   },
   {
-    "codigo": "518-10",
+    "codigo": "519-30",
     "artigo": 168,
     "descricao": "Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas neste Código.",
     "gravidade": "gravíssima",
@@ -242,7 +259,8 @@
     "pontos": 7,
     "medida_administrativa": "retenção do veículo até que a irregularidade seja sanada",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 168"
+    "base_legal_completa": "CTB - Art. 168",
+    "codigo_legado": "518-10"
   },
   {
     "codigo": "520-70",
@@ -294,7 +312,7 @@
     "base_legal_completa": "CTB - Art. 172"
   },
   {
-    "codigo": "516-40",
+    "codigo": "524-00",
     "artigo": 173,
     "descricao": "Disputar corrida.",
     "gravidade": "gravíssima",
@@ -307,7 +325,8 @@
       "multa": "multa aplicada em dobro",
       "valor_multa_reincidencia": 5869.4
     },
-    "base_legal_completa": "CTB - Art. 173"
+    "base_legal_completa": "CTB - Art. 173",
+    "codigo_legado": "516-40"
   },
   {
     "codigo": "516-50",
@@ -346,7 +365,7 @@
     "descricao": "Deixar o condutor envolvido em sinistro com vítima:",
     "incisos": [
       {
-        "codigo": "516-51",
+        "codigo": "528-20",
         "inciso": "I",
         "descricao": "Deixar de prestar ou providenciar socorro à vítima, podendo fazê-lo.",
         "gravidade": "gravíssima",
@@ -355,10 +374,11 @@
         "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 176, Inciso I"
+        "base_legal_completa": "CTB - Art. 176, Inciso I",
+        "codigo_legado": "516-51"
       },
       {
-        "codigo": "516-52",
+        "codigo": "529-00",
         "inciso": "II",
         "descricao": "Deixar de adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local.",
         "gravidade": "gravíssima",
@@ -367,10 +387,11 @@
         "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 176, Inciso II"
+        "base_legal_completa": "CTB - Art. 176, Inciso II",
+        "codigo_legado": "516-52"
       },
       {
-        "codigo": "516-53",
+        "codigo": "530-40",
         "inciso": "III",
         "descricao": "Deixar de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia.",
         "gravidade": "gravíssima",
@@ -379,10 +400,11 @@
         "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 176, Inciso III"
+        "base_legal_completa": "CTB - Art. 176, Inciso III",
+        "codigo_legado": "516-53"
       },
       {
-        "codigo": "516-54",
+        "codigo": "531-20",
         "inciso": "IV",
         "descricao": "Deixar de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito.",
         "gravidade": "gravíssima",
@@ -391,10 +413,11 @@
         "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 176, Inciso IV"
+        "base_legal_completa": "CTB - Art. 176, Inciso IV",
+        "codigo_legado": "516-54"
       },
       {
-        "codigo": "516-55",
+        "codigo": "532-00",
         "inciso": "V",
         "descricao": "Deixar de identificar-se ao policial e de lhe prestar informações necessárias à confecção do boletim de ocorrência.",
         "gravidade": "gravíssima",
@@ -403,7 +426,8 @@
         "pontos": 0,
         "medida_administrativa": "recolhimento do documento de habilitação",
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 176, Inciso V"
+        "base_legal_completa": "CTB - Art. 176, Inciso V",
+        "codigo_legado": "516-55"
       }
     ]
   },
@@ -421,7 +445,7 @@
     "codigo_legado": "518-61"
   },
   {
-    "codigo": "519-31",
+    "codigo": "534-70",
     "artigo": 178,
     "descricao": "Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito.",
     "gravidade": "média",
@@ -430,14 +454,15 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 178"
+    "base_legal_completa": "CTB - Art. 178",
+    "codigo_legado": "519-31"
   },
   {
     "artigo": 179,
     "descricao": "Fazer ou deixar que se faça reparo em veículo na via pública, salvo nos casos de impedimento absoluto de sua remoção e em que o veículo esteja devidamente sinalizado.",
     "incisos": [
       {
-        "codigo": "518-51",
+        "codigo": "535-50",
         "inciso": "I",
         "descricao": "Em pista de rolamento de rodovias e vias de trânsito rápido",
         "gravidade": "grave",
@@ -446,10 +471,11 @@
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 179, Inciso I"
+        "base_legal_completa": "CTB - Art. 179, Inciso I",
+        "codigo_legado": "518-51"
       },
       {
-        "codigo": "518-52",
+        "codigo": "536-30",
         "inciso": "II",
         "descricao": "Nas demais vias",
         "gravidade": "leve",
@@ -458,12 +484,13 @@
         "pontos": 3,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 179, Inciso II"
+        "base_legal_completa": "CTB - Art. 179, Inciso II",
+        "codigo_legado": "518-52"
       }
     ]
   },
   {
-    "codigo": "518-60",
+    "codigo": "537-10",
     "artigo": 180,
     "descricao": "Ter seu veículo imobilizado na via por falta de combustível.",
     "gravidade": "média",
@@ -472,7 +499,8 @@
     "pontos": 4,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 180"
+    "base_legal_completa": "CTB - Art. 180",
+    "codigo_legado": "518-60"
   },
   {
     "artigo": 181,
@@ -491,7 +519,7 @@
         "codigo_legado": "554-91"
       },
       {
-        "codigo": "555-71",
+        "codigo": "539-80",
         "inciso": "II",
         "descricao": "afastado da guia da calçada (meio-fio) de cinqüenta centímetros a um metro",
         "gravidade": "leve",
@@ -499,10 +527,11 @@
         "valor_multa": 88.38,
         "pontos": 3,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso II"
+        "base_legal_completa": "CTB - Art. 181, Inciso II",
+        "codigo_legado": "555-71"
       },
       {
-        "codigo": "556-52",
+        "codigo": "540-10",
         "inciso": "III",
         "descricao": "afastado da guia da calçada (meio-fio) a mais de um metro",
         "gravidade": "grave",
@@ -510,10 +539,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso III"
+        "base_legal_completa": "CTB - Art. 181, Inciso III",
+        "codigo_legado": "556-52"
       },
       {
-        "codigo": "557-32",
+        "codigo": "541-00",
         "inciso": "IV",
         "descricao": "em desacordo com as posições estabelecidas neste Código",
         "gravidade": "média",
@@ -521,7 +551,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso IV"
+        "base_legal_completa": "CTB - Art. 181, Inciso IV",
+        "codigo_legado": "557-32"
       },
       {
         "codigo": "558-13",
@@ -535,7 +566,7 @@
         "base_legal_completa": "CTB - Art. 181, Inciso V"
       },
       {
-        "codigo": "559-95",
+        "codigo": "543-60",
         "inciso": "VI",
         "descricao": "junto ou sobre hidrantes, registros de água ou tampas de poços de visita de galerias subterrâneas identificados pelo CONTRAN",
         "gravidade": "média",
@@ -543,10 +574,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso VI"
+        "base_legal_completa": "CTB - Art. 181, Inciso VI",
+        "codigo_legado": "559-95"
       },
       {
-        "codigo": "560-16",
+        "codigo": "544-40",
         "inciso": "VII",
         "descricao": "nos acostamentos, salvo motivo de força maior",
         "gravidade": "leve",
@@ -554,7 +586,8 @@
         "valor_multa": 88.38,
         "pontos": 3,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso VII"
+        "base_legal_completa": "CTB - Art. 181, Inciso VII",
+        "codigo_legado": "560-16"
       },
       {
         "codigo": "561-98",
@@ -568,7 +601,7 @@
         "base_legal_completa": "CTB - Art. 181, Inciso VIII"
       },
       {
-        "codigo": "562-78",
+        "codigo": "546-00",
         "inciso": "IX",
         "descricao": "onde houver guia de calçada (meio-fio) rebaixada para entrada ou saída de veículos",
         "gravidade": "média",
@@ -576,10 +609,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso IX"
+        "base_legal_completa": "CTB - Art. 181, Inciso IX",
+        "codigo_legado": "562-78"
       },
       {
-        "codigo": "563-59",
+        "codigo": "547-90",
         "inciso": "X",
         "descricao": "impedindo a movimentação de outro veículo",
         "gravidade": "média",
@@ -587,10 +621,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso X"
+        "base_legal_completa": "CTB - Art. 181, Inciso X",
+        "codigo_legado": "563-59"
       },
       {
-        "codigo": "554-21",
+        "codigo": "548-70",
         "inciso": "XI",
         "descricao": "ao lado de outro veículo em fila dupla",
         "gravidade": "grave",
@@ -598,10 +633,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso XI"
+        "base_legal_completa": "CTB - Art. 181, Inciso XI",
+        "codigo_legado": "554-21"
       },
       {
-        "codigo": "555-01",
+        "codigo": "549-50",
         "inciso": "XII",
         "descricao": "na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres",
         "gravidade": "grave",
@@ -609,10 +645,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso XII"
+        "base_legal_completa": "CTB - Art. 181, Inciso XII",
+        "codigo_legado": "555-01"
       },
       {
-        "codigo": "556-90",
+        "codigo": "550-90",
         "inciso": "XIII",
         "descricao": "em ponto de embarque ou desembarque de transporte coletivo ou em intervalo de 10 metros antes e depois do ponto",
         "gravidade": "média",
@@ -620,7 +657,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso XIII"
+        "base_legal_completa": "CTB - Art. 181, Inciso XIII",
+        "codigo_legado": "556-90"
       },
       {
         "codigo": "557-71",
@@ -634,7 +672,7 @@
         "base_legal_completa": "CTB - Art. 181, Inciso XIV"
       },
       {
-        "codigo": "558-51",
+        "codigo": "552-50",
         "inciso": "XV",
         "descricao": "na contramão de direção",
         "gravidade": "média",
@@ -642,10 +680,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 181, Inciso XV"
+        "base_legal_completa": "CTB - Art. 181, Inciso XV",
+        "codigo_legado": "558-51"
       },
       {
-        "codigo": "559-32",
+        "codigo": "553-30",
         "inciso": "XVI",
         "descricao": "em aclive ou declive, sem freio e sem calço de segurança, quando veículo acima de 3.500 kg",
         "gravidade": "grave",
@@ -653,7 +692,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso XVI"
+        "base_legal_completa": "CTB - Art. 181, Inciso XVI",
+        "codigo_legado": "559-32"
       },
       {
         "codigo": "560-08",
@@ -667,7 +707,7 @@
         "base_legal_completa": "CTB - Art. 181, Inciso XVII"
       },
       {
-        "codigo": "561-80",
+        "codigo": "555-00",
         "inciso": "XVIII",
         "descricao": "em locais e horários proibidos por sinalização (Proibido Estacionar)",
         "gravidade": "média",
@@ -675,10 +715,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso XVIII"
+        "base_legal_completa": "CTB - Art. 181, Inciso XVIII",
+        "codigo_legado": "561-80"
       },
       {
-        "codigo": "562-61",
+        "codigo": "556-80",
         "inciso": "XIX",
         "descricao": "em locais e horários proibidos por sinalização (Proibido Parar e Estacionar)",
         "gravidade": "grave",
@@ -686,7 +727,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso XIX"
+        "base_legal_completa": "CTB - Art. 181, Inciso XIX",
+        "codigo_legado": "562-61"
       },
       {
         "codigo": "554-91",
@@ -706,7 +748,7 @@
     "descricao": "Parar o veículo:",
     "incisos": [
       {
-        "codigo": "563-41",
+        "codigo": "557-60",
         "inciso": "I",
         "descricao": "nas esquinas e a menos de cinco metros do bordo do alinhamento da via transversal",
         "gravidade": "média",
@@ -714,10 +756,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso I"
+        "base_legal_completa": "CTB - Art. 182, Inciso I",
+        "codigo_legado": "563-41"
       },
       {
-        "codigo": "564-21",
+        "codigo": "558-40",
         "inciso": "II",
         "descricao": "afastado da guia da calçada (meio-fio) de cinquenta centímetros a um metro",
         "gravidade": "leve",
@@ -725,10 +768,11 @@
         "valor_multa": 88.38,
         "pontos": 3,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso II"
+        "base_legal_completa": "CTB - Art. 182, Inciso II",
+        "codigo_legado": "564-21"
       },
       {
-        "codigo": "565-01",
+        "codigo": "559-20",
         "inciso": "III",
         "descricao": "afastado da guia da calçada (meio-fio) a mais de um metro",
         "gravidade": "média",
@@ -736,10 +780,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso III"
+        "base_legal_completa": "CTB - Art. 182, Inciso III",
+        "codigo_legado": "565-01"
       },
       {
-        "codigo": "566-90",
+        "codigo": "560-60",
         "inciso": "IV",
         "descricao": "em desacordo com as posições estabelecidas neste Código",
         "gravidade": "leve",
@@ -747,7 +792,8 @@
         "valor_multa": 88.38,
         "pontos": 3,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso IV"
+        "base_legal_completa": "CTB - Art. 182, Inciso IV",
+        "codigo_legado": "566-90"
       },
       {
         "codigo": "567-71",
@@ -772,7 +818,7 @@
         "base_legal_completa": "CTB - Art. 182, Inciso VI"
       },
       {
-        "codigo": "569-32",
+        "codigo": "563-00",
         "inciso": "VII",
         "descricao": "na área de cruzamento de vias, prejudicando a circulação de veículos e pedestres",
         "gravidade": "média",
@@ -780,7 +826,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso VII"
+        "base_legal_completa": "CTB - Art. 182, Inciso VII",
+        "codigo_legado": "569-32"
       },
       {
         "codigo": "570-08",
@@ -794,7 +841,7 @@
         "base_legal_completa": "CTB - Art. 182, Inciso VIII"
       },
       {
-        "codigo": "571-80",
+        "codigo": "565-70",
         "inciso": "IX",
         "descricao": "na contramão de direção",
         "gravidade": "média",
@@ -802,10 +849,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso IX"
+        "base_legal_completa": "CTB - Art. 182, Inciso IX",
+        "codigo_legado": "571-80"
       },
       {
-        "codigo": "572-61",
+        "codigo": "566-50",
         "inciso": "X",
         "descricao": "em local e horário proibidos especificamente pela sinalização (placa - Proibido Parar)",
         "gravidade": "média",
@@ -813,10 +861,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso X"
+        "base_legal_completa": "CTB - Art. 182, Inciso X",
+        "codigo_legado": "572-61"
       },
       {
-        "codigo": "570-90",
+        "codigo": "767-00",
         "inciso": "XI",
         "descricao": "sobre ciclovia ou ciclofaixa",
         "gravidade": "grave",
@@ -824,7 +873,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso XI"
+        "base_legal_completa": "CTB - Art. 182, Inciso XI",
+        "codigo_legado": "570-90"
       }
     ]
   },
@@ -845,7 +895,7 @@
     "descricao": "Transitar com o veículo:",
     "incisos": [
       {
-        "codigo": "574-11",
+        "codigo": "568-10",
         "inciso": "I",
         "descricao": "na faixa ou pista da direita, regulamentada como de circulação exclusiva para determinado tipo de veículo, exceto para acesso a imóveis lindeiros ou conversões à direita",
         "gravidade": "leve",
@@ -853,10 +903,11 @@
         "valor_multa": 88.38,
         "pontos": 3,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 184, Inciso I"
+        "base_legal_completa": "CTB - Art. 184, Inciso I",
+        "codigo_legado": "574-11"
       },
       {
-        "codigo": "574-21",
+        "codigo": "569-00",
         "inciso": "II",
         "descricao": "na faixa ou pista da esquerda regulamentada como de circulação exclusiva para determinado tipo de veículo",
         "gravidade": "grave",
@@ -864,10 +915,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 184, Inciso II"
+        "base_legal_completa": "CTB - Art. 184, Inciso II",
+        "codigo_legado": "574-21"
       },
       {
-        "codigo": "574-31",
+        "codigo": "758-70",
         "inciso": "III",
         "descricao": "na faixa ou via de trânsito exclusivo, regulamentada com circulação destinada aos veículos de transporte público coletivo de passageiros, salvo casos de força maior e com autorização do poder público competente",
         "gravidade": "gravíssima",
@@ -875,7 +927,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 184, Inciso III"
+        "base_legal_completa": "CTB - Art. 184, Inciso III",
+        "codigo_legado": "574-31"
       }
     ]
   },
@@ -884,7 +937,7 @@
     "descricao": "Quando o veículo estiver em movimento, deixar de conservá-lo:",
     "incisos": [
       {
-        "codigo": "575-00",
+        "codigo": "570-30",
         "inciso": "I",
         "descricao": "na faixa a ele destinada pela sinalização de regulamentação, exceto em situações de emergência",
         "gravidade": "média",
@@ -892,10 +945,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 185, Inciso I"
+        "base_legal_completa": "CTB - Art. 185, Inciso I",
+        "codigo_legado": "575-00"
       },
       {
-        "codigo": "575-10",
+        "codigo": "571-10",
         "inciso": "II",
         "descricao": "nas faixas da direita, os veículos lentos e de maior porte",
         "gravidade": "média",
@@ -903,7 +957,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 185, Inciso II"
+        "base_legal_completa": "CTB - Art. 185, Inciso II",
+        "codigo_legado": "575-10"
       }
     ]
   },
@@ -912,7 +967,7 @@
     "descricao": "Transitar pela contramão de direção em:",
     "incisos": [
       {
-        "codigo": "576-00",
+        "codigo": "572-00",
         "inciso": "I",
         "descricao": "vias com duplo sentido de circulação, exceto para ultrapassar outro veículo e apenas pelo tempo necessário, respeitada a preferência do veículo que transitar em sentido contrário",
         "gravidade": "grave",
@@ -920,10 +975,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 186, Inciso I"
+        "base_legal_completa": "CTB - Art. 186, Inciso I",
+        "codigo_legado": "576-00"
       },
       {
-        "codigo": "576-10",
+        "codigo": "573-80",
         "inciso": "II",
         "descricao": "vias com sinalização de regulamentação de sentido único de circulação",
         "gravidade": "gravíssima",
@@ -931,7 +987,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 186, Inciso II"
+        "base_legal_completa": "CTB - Art. 186, Inciso II",
+        "codigo_legado": "576-10"
       }
     ]
   },
@@ -953,7 +1010,7 @@
     ]
   },
   {
-    "codigo": "578-00",
+    "codigo": "576-20",
     "artigo": 188,
     "descricao": "Transitar ao lado de outro veículo, interrompendo ou perturbando o trânsito.",
     "gravidade": "média",
@@ -962,7 +1019,8 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 188"
+    "base_legal_completa": "CTB - Art. 188",
+    "codigo_legado": "578-00"
   },
   {
     "codigo": "579-00",
@@ -977,7 +1035,7 @@
     "base_legal_completa": "CTB - Art. 189"
   },
   {
-    "codigo": "580-00",
+    "codigo": "578-90",
     "artigo": 190,
     "descricao": "Seguir veículo em serviço de urgência, estando este com prioridade de passagem devidamente identificada por dispositivos regulamentares de alarme sonoro e iluminação intermitente.",
     "gravidade": "grave",
@@ -986,7 +1044,8 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 190"
+    "base_legal_completa": "CTB - Art. 190",
+    "codigo_legado": "580-00"
   },
   {
     "codigo": "579-70",
@@ -1006,7 +1065,7 @@
     "codigo_legado": "581-10"
   },
   {
-    "codigo": "581-20",
+    "codigo": "580-00",
     "artigo": 192,
     "descricao": "Deixar de guardar distância de segurança lateral e frontal entre o seu veículo e os demais, bem como em relação ao bordo da pista, considerando-se, no momento, a velocidade, as condições climáticas do local da circulação e do veículo.",
     "gravidade": "grave",
@@ -1015,7 +1074,8 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 192"
+    "base_legal_completa": "CTB - Art. 192",
+    "codigo_legado": "581-20"
   },
   {
     "codigo": "583-00",
@@ -1030,7 +1090,7 @@
     "base_legal_completa": "CTB - Art. 193"
   },
   {
-    "codigo": "545-50",
+    "codigo": "582-70",
     "artigo": 194,
     "descricao": "Transitar em marcha à ré, salvo na distância necessária a pequenas manobras e de forma a não causar riscos à segurança.",
     "gravidade": "grave",
@@ -1039,10 +1099,11 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 194"
+    "base_legal_completa": "CTB - Art. 194",
+    "codigo_legado": "545-50"
   },
   {
-    "codigo": "545-61",
+    "codigo": "583-50",
     "artigo": 195,
     "descricao": "Desobedecer às ordens emanadas da autoridade competente de trânsito ou de seus agentes.",
     "gravidade": "grave",
@@ -1051,7 +1112,8 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 195"
+    "base_legal_completa": "CTB - Art. 195",
+    "codigo_legado": "545-61"
   },
   {
     "codigo": "545-62",
@@ -1078,7 +1140,7 @@
     "base_legal_completa": "CTB - Art. 197"
   },
   {
-    "codigo": "546-40",
+    "codigo": "586-00",
     "artigo": 198,
     "descricao": "Deixar de dar passagem pela esquerda, quando solicitado.",
     "gravidade": "média",
@@ -1087,10 +1149,11 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 198"
+    "base_legal_completa": "CTB - Art. 198",
+    "codigo_legado": "546-40"
   },
   {
-    "codigo": "546-51",
+    "codigo": "587-80",
     "artigo": 199,
     "descricao": "Ultrapassar pela direita, salvo quando o veículo da frente estiver colocado na faixa apropriada e der sinal de que vai entrar à esquerda.",
     "gravidade": "média",
@@ -1099,10 +1162,11 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 199"
+    "base_legal_completa": "CTB - Art. 199",
+    "codigo_legado": "546-51"
   },
   {
-    "codigo": "546-52",
+    "codigo": "588-60",
     "artigo": 200,
     "descricao": "Ultrapassar pela direita veículo de transporte coletivo ou de escolares, parado para embarque ou desembarque de passageiros, salvo quando houver refúgio de segurança para o pedestre.",
     "gravidade": "gravíssima",
@@ -1111,10 +1175,11 @@
     "pontos": 7,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 200"
+    "base_legal_completa": "CTB - Art. 200",
+    "codigo_legado": "546-52"
   },
   {
-    "codigo": "546-61",
+    "codigo": "589-40",
     "artigo": 201,
     "descricao": "Deixar de guardar a distância lateral de um metro e cinqüenta centímetros ao passar ou ultrapassar bicicleta.",
     "gravidade": "média",
@@ -1123,14 +1188,15 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 201"
+    "base_legal_completa": "CTB - Art. 201",
+    "codigo_legado": "546-61"
   },
   {
     "artigo": 202,
     "descricao": "Ultrapassar outro veículo:",
     "incisos": [
       {
-        "codigo": "546-62",
+        "codigo": "590-80",
         "inciso": "I",
         "descricao": "pelo acostamento",
         "gravidade": "gravíssima",
@@ -1139,7 +1205,8 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 202, Inciso I"
+        "base_legal_completa": "CTB - Art. 202, Inciso I",
+        "codigo_legado": "546-62"
       },
       {
         "codigo": "546-63",
@@ -1176,7 +1243,7 @@
         "base_legal_completa": "CTB - Art. 203, Inciso I"
       },
       {
-        "codigo": "546-65",
+        "codigo": "593-20",
         "inciso": "II",
         "descricao": "nas faixas de pedestre",
         "gravidade": "gravíssima",
@@ -1189,7 +1256,8 @@
           "multa": "multa aplicada em dobro",
           "valor_multa_reincidencia": 2934.7
         },
-        "base_legal_completa": "CTB - Art. 203, Inciso II"
+        "base_legal_completa": "CTB - Art. 203, Inciso II",
+        "codigo_legado": "546-65"
       },
       {
         "codigo": "546-66",
@@ -1224,7 +1292,7 @@
         "base_legal_completa": "CTB - Art. 203, Inciso IV"
       },
       {
-        "codigo": "546-68",
+        "codigo": "596-70",
         "inciso": "V",
         "descricao": "onde houver marcação viária longitudinal de divisão de fluxos opostos do tipo linha dupla contínua ou simples contínua amarela",
         "gravidade": "gravíssima",
@@ -1237,12 +1305,13 @@
           "multa": "multa aplicada em dobro",
           "valor_multa_reincidencia": 2934.7
         },
-        "base_legal_completa": "CTB - Art. 203, Inciso V"
+        "base_legal_completa": "CTB - Art. 203, Inciso V",
+        "codigo_legado": "546-68"
       }
     ]
   },
   {
-    "codigo": "548-81",
+    "codigo": "597-50",
     "artigo": 204,
     "descricao": "Deixar de parar o veículo no acostamento à direita, para aguardar a oportunidade de cruzar a pista ou entrar à esquerda, onde não houver local apropriado para operação de retorno",
     "gravidade": "grave",
@@ -1251,10 +1320,11 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 204"
+    "base_legal_completa": "CTB - Art. 204",
+    "codigo_legado": "548-81"
   },
   {
-    "codigo": "549-61",
+    "codigo": "598-30",
     "artigo": 205,
     "descricao": "Ultrapassar veículo em movimento que integre cortejo, préstito, desfile e formações militares, salvo com autorização da autoridade de trânsito ou de seus agentes",
     "gravidade": "leve",
@@ -1263,14 +1333,15 @@
     "pontos": 3,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 205"
+    "base_legal_completa": "CTB - Art. 205",
+    "codigo_legado": "549-61"
   },
   {
     "artigo": 206,
     "descricao": "Executar operação de retorno:",
     "incisos": [
       {
-        "codigo": "556-11",
+        "codigo": "599-10",
         "inciso": "I",
         "descricao": "em locais proibidos pela sinalização",
         "gravidade": "gravíssima",
@@ -1279,7 +1350,8 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 206, Inciso I"
+        "base_legal_completa": "CTB - Art. 206, Inciso I",
+        "codigo_legado": "556-11"
       },
       {
         "codigo": "556-21",
@@ -1306,7 +1378,7 @@
         "base_legal_completa": "CTB - Art. 206, Inciso III"
       },
       {
-        "codigo": "556-41",
+        "codigo": "602-50",
         "inciso": "IV",
         "descricao": "nas interseções, entrando na contramão de direção da via transversal",
         "gravidade": "gravíssima",
@@ -1315,10 +1387,11 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 206, Inciso IV"
+        "base_legal_completa": "CTB - Art. 206, Inciso IV",
+        "codigo_legado": "556-41"
       },
       {
-        "codigo": "556-51",
+        "codigo": "603-30",
         "inciso": "V",
         "descricao": "com prejuízo da livre circulação ou da segurança, ainda que em locais permitidos",
         "gravidade": "gravíssima",
@@ -1327,7 +1400,8 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 206, Inciso V"
+        "base_legal_completa": "CTB - Art. 206, Inciso V",
+        "codigo_legado": "556-51"
       }
     ]
   },
@@ -1380,7 +1454,7 @@
     "base_legal_completa": "CTB - Art. 209-A"
   },
   {
-    "codigo": "561-40",
+    "codigo": "607-60",
     "artigo": 210,
     "descricao": "Transpor, sem autorização, bloqueio viário policial",
     "gravidade": "gravíssima",
@@ -1389,7 +1463,8 @@
     "pontos": 0,
     "medida_administrativa": "remoção do veículo e recolhimento do documento de habilitação",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 210"
+    "base_legal_completa": "CTB - Art. 210",
+    "codigo_legado": "561-40"
   },
   {
     "codigo": "561-50",
@@ -1404,7 +1479,7 @@
     "base_legal_completa": "CTB - Art. 211"
   },
   {
-    "codigo": "562-00",
+    "codigo": "609-20",
     "artigo": 212,
     "descricao": "Deixar de parar o veículo antes de transpor linha férrea",
     "gravidade": "gravíssima",
@@ -1413,14 +1488,15 @@
     "pontos": 7,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 212"
+    "base_legal_completa": "CTB - Art. 212",
+    "codigo_legado": "562-00"
   },
   {
     "artigo": 213,
     "descricao": "Deixar de parar o veículo sempre que a respectiva marcha for interceptada:",
     "incisos": [
       {
-        "codigo": "563-00",
+        "codigo": "610-60",
         "inciso": "I",
         "descricao": "por agrupamento de pessoas, como préstitos, passeatas, desfiles e outros",
         "gravidade": "gravíssima",
@@ -1429,10 +1505,11 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 213, Inciso I"
+        "base_legal_completa": "CTB - Art. 213, Inciso I",
+        "codigo_legado": "563-00"
       },
       {
-        "codigo": "564-00",
+        "codigo": "611-40",
         "inciso": "II",
         "descricao": "por agrupamento de veículos, como cortejos, formações militares e outros",
         "gravidade": "grave",
@@ -1441,7 +1518,8 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 213, Inciso II"
+        "base_legal_completa": "CTB - Art. 213, Inciso II",
+        "codigo_legado": "564-00"
       }
     ]
   },
@@ -1450,7 +1528,7 @@
     "descricao": "Deixar de dar preferência de passagem a pedestre e a veículo não motorizado:",
     "incisos": [
       {
-        "codigo": "565-00",
+        "codigo": "612-20",
         "inciso": "I",
         "descricao": "que se encontre na faixa a ele destinada",
         "gravidade": "gravíssima",
@@ -1459,10 +1537,11 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 214, Inciso I"
+        "base_legal_completa": "CTB - Art. 214, Inciso I",
+        "codigo_legado": "565-00"
       },
       {
-        "codigo": "566-00",
+        "codigo": "613-00",
         "inciso": "II",
         "descricao": "que não haja concluído a travessia mesmo que ocorra sinal verde para o veículo",
         "gravidade": "gravíssima",
@@ -1471,10 +1550,11 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 214, Inciso II"
+        "base_legal_completa": "CTB - Art. 214, Inciso II",
+        "codigo_legado": "566-00"
       },
       {
-        "codigo": "567-00",
+        "codigo": "614-90",
         "inciso": "III",
         "descricao": "portadores de deficiência física, crianças, idosos e gestantes",
         "gravidade": "gravíssima",
@@ -1483,10 +1563,11 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 214, Inciso III"
+        "base_legal_completa": "CTB - Art. 214, Inciso III",
+        "codigo_legado": "567-00"
       },
       {
-        "codigo": "568-00",
+        "codigo": "615-70",
         "inciso": "IV",
         "descricao": "quando houver iniciado a travessia mesmo que não haja sinalização a ele destinada",
         "gravidade": "grave",
@@ -1495,10 +1576,11 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 214, Inciso IV"
+        "base_legal_completa": "CTB - Art. 214, Inciso IV",
+        "codigo_legado": "568-00"
       },
       {
-        "codigo": "569-00",
+        "codigo": "616-50",
         "inciso": "V",
         "descricao": "que esteja atravessando a via transversal para onde se dirige o veículo",
         "gravidade": "grave",
@@ -1507,7 +1589,8 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 214, Inciso V"
+        "base_legal_completa": "CTB - Art. 214, Inciso V",
+        "codigo_legado": "569-00"
       }
     ]
   },
@@ -1540,7 +1623,7 @@
         "base_legal_completa": "CTB - Art. 215, Inciso I, Alínea b"
       },
       {
-        "codigo": "572-00",
+        "codigo": "618-10",
         "inciso": "II",
         "descricao": "nas interseções com sinalização de regulamentação de Dê a Preferência",
         "gravidade": "grave",
@@ -1549,12 +1632,13 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 215, Inciso II"
+        "base_legal_completa": "CTB - Art. 215, Inciso II",
+        "codigo_legado": "572-00"
       }
     ]
   },
   {
-    "codigo": "573-00",
+    "codigo": "619-00",
     "artigo": 216,
     "descricao": "Entrar ou sair de áreas lindeiras sem estar adequadamente posicionado para ingresso na via e sem as precauções com a segurança de pedestres e de outros veículos.",
     "gravidade": "média",
@@ -1563,10 +1647,11 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 216"
+    "base_legal_completa": "CTB - Art. 216",
+    "codigo_legado": "573-00"
   },
   {
-    "codigo": "574-00",
+    "codigo": "620-30",
     "artigo": 217,
     "descricao": "Entrar ou sair de fila de veículos estacionados sem dar preferência de passagem a pedestres e a outros veículos.",
     "gravidade": "média",
@@ -1575,7 +1660,8 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 217"
+    "base_legal_completa": "CTB - Art. 217",
+    "codigo_legado": "574-00"
   },
   {
     "artigo": 218,
@@ -1639,7 +1725,7 @@
     "descricao": "Deixar de reduzir a velocidade do veículo de forma compatível com a segurança do trânsito:",
     "incisos": [
       {
-        "codigo": "745-10",
+        "codigo": "626-20",
         "inciso": "I",
         "descricao": "quando se aproximar de passeatas, aglomerações, cortejos, préstitos e desfiles",
         "gravidade": "gravíssima",
@@ -1647,10 +1733,11 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso I"
+        "base_legal_completa": "CTB - Art. 220, Inciso I",
+        "codigo_legado": "745-10"
       },
       {
-        "codigo": "745-20",
+        "codigo": "627-00",
         "inciso": "II",
         "descricao": "nos locais onde o trânsito esteja sendo controlado pelo agente da autoridade de trânsito, mediante sinais sonoros ou gestos",
         "gravidade": "grave",
@@ -1658,7 +1745,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso II"
+        "base_legal_completa": "CTB - Art. 220, Inciso II",
+        "codigo_legado": "745-20"
       },
       {
         "codigo": "745-30",
@@ -1672,7 +1760,7 @@
         "base_legal_completa": "CTB - Art. 220, Inciso III"
       },
       {
-        "codigo": "745-40",
+        "codigo": "629-70",
         "inciso": "IV",
         "descricao": "ao aproximar-se de ou passar por interseção não sinalizada",
         "gravidade": "grave",
@@ -1680,7 +1768,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso IV"
+        "base_legal_completa": "CTB - Art. 220, Inciso IV",
+        "codigo_legado": "745-40"
       },
       {
         "codigo": "630-00",
@@ -1695,7 +1784,7 @@
         "codigo_legado": "745-50"
       },
       {
-        "codigo": "745-60",
+        "codigo": "631-90",
         "inciso": "VI",
         "descricao": "nos trechos em curva de pequeno raio",
         "gravidade": "grave",
@@ -1703,10 +1792,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso VI"
+        "base_legal_completa": "CTB - Art. 220, Inciso VI",
+        "codigo_legado": "745-60"
       },
       {
-        "codigo": "745-70",
+        "codigo": "632-70",
         "inciso": "VII",
         "descricao": "ao aproximar-se de locais sinalizados com advertência de obras ou trabalhadores na pista",
         "gravidade": "grave",
@@ -1714,10 +1804,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso VII"
+        "base_legal_completa": "CTB - Art. 220, Inciso VII",
+        "codigo_legado": "745-70"
       },
       {
-        "codigo": "745-80",
+        "codigo": "633-50",
         "inciso": "VIII",
         "descricao": "sob chuva, neblina, cerração ou ventos fortes",
         "gravidade": "grave",
@@ -1725,10 +1816,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso VIII"
+        "base_legal_completa": "CTB - Art. 220, Inciso VIII",
+        "codigo_legado": "745-80"
       },
       {
-        "codigo": "745-90",
+        "codigo": "634-30",
         "inciso": "IX",
         "descricao": "quando houver má visibilidade",
         "gravidade": "grave",
@@ -1736,10 +1828,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso IX"
+        "base_legal_completa": "CTB - Art. 220, Inciso IX",
+        "codigo_legado": "745-90"
       },
       {
-        "codigo": "746-00",
+        "codigo": "635-10",
         "inciso": "X",
         "descricao": "quando o pavimento se apresentar escorregadio, defeituoso ou avariado",
         "gravidade": "grave",
@@ -1747,7 +1840,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso X"
+        "base_legal_completa": "CTB - Art. 220, Inciso X",
+        "codigo_legado": "746-00"
       },
       {
         "codigo": "636-00",
@@ -1762,7 +1856,7 @@
         "codigo_legado": "746-10"
       },
       {
-        "codigo": "746-20",
+        "codigo": "637-80",
         "inciso": "XII",
         "descricao": "em declive",
         "gravidade": "grave",
@@ -1770,7 +1864,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso XII"
+        "base_legal_completa": "CTB - Art. 220, Inciso XII",
+        "codigo_legado": "746-20"
       },
       {
         "codigo": "638-60",
@@ -1811,7 +1906,7 @@
     "codigo_legado": "703-91"
   },
   {
-    "codigo": "704-61",
+    "codigo": "642-40",
     "artigo": 222,
     "descricao": "Deixar de manter ligado, nas situações de atendimento de emergência, o sistema de iluminação intermitente dos veículos de polícia, de socorro de incêndio e salvamento, de fiscalização de trânsito e das ambulâncias, ainda que parados.",
     "gravidade": "média",
@@ -1820,7 +1915,8 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 222"
+    "base_legal_completa": "CTB - Art. 222",
+    "codigo_legado": "704-61"
   },
   {
     "codigo": "705-00",
@@ -1864,7 +1960,7 @@
         "base_legal_completa": "CTB - Art. 225, Inciso I"
       },
       {
-        "codigo": "707-01",
+        "codigo": "646-70",
         "inciso": "II",
         "descricao": "a carga for derramada sobre a via e não puder ser retirada imediatamente",
         "gravidade": "grave",
@@ -1873,7 +1969,8 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 225, Inciso II"
+        "base_legal_completa": "CTB - Art. 225, Inciso II",
+        "codigo_legado": "707-01"
       }
     ]
   },
@@ -1908,7 +2005,7 @@
         "codigo_legado": "709-00"
       },
       {
-        "codigo": "710-00",
+        "codigo": "649-10",
         "inciso": "II",
         "descricao": "prolongada e sucessivamente a qualquer pretexto",
         "gravidade": "leve",
@@ -1917,10 +2014,11 @@
         "pontos": 3,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 227, Inciso II"
+        "base_legal_completa": "CTB - Art. 227, Inciso II",
+        "codigo_legado": "710-00"
       },
       {
-        "codigo": "711-00",
+        "codigo": "650-50",
         "inciso": "III",
         "descricao": "entre as vinte e duas e as seis horas",
         "gravidade": "leve",
@@ -1929,10 +2027,11 @@
         "pontos": 3,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 227, Inciso III"
+        "base_legal_completa": "CTB - Art. 227, Inciso III",
+        "codigo_legado": "711-00"
       },
       {
-        "codigo": "712-00",
+        "codigo": "651-30",
         "inciso": "IV",
         "descricao": "em locais e horários proibidos pela sinalização",
         "gravidade": "leve",
@@ -1941,10 +2040,11 @@
         "pontos": 3,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 227, Inciso IV"
+        "base_legal_completa": "CTB - Art. 227, Inciso IV",
+        "codigo_legado": "712-00"
       },
       {
-        "codigo": "713-00",
+        "codigo": "652-10",
         "inciso": "V",
         "descricao": "em desacordo com os padrões e frequências estabelecidas pelo CONTRAN",
         "gravidade": "leve",
@@ -1953,12 +2053,13 @@
         "pontos": 3,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 227, Inciso V"
+        "base_legal_completa": "CTB - Art. 227, Inciso V",
+        "codigo_legado": "713-00"
       }
     ]
   },
   {
-    "codigo": "714-00",
+    "codigo": "653-00",
     "artigo": 228,
     "descricao": "Usar no veículo equipamento com som em volume ou frequência que não sejam autorizados pelo CONTRAN.",
     "gravidade": "grave",
@@ -1967,10 +2068,11 @@
     "pontos": 5,
     "medida_administrativa": "retenção do veículo para regularização",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 228"
+    "base_legal_completa": "CTB - Art. 228",
+    "codigo_legado": "714-00"
   },
   {
-    "codigo": "715-00",
+    "codigo": "654-80",
     "artigo": 229,
     "descricao": "Usar indevidamente no veículo aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com normas fixadas pelo CONTRAN.",
     "gravidade": "média",
@@ -1979,7 +2081,8 @@
     "pontos": 4,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 229"
+    "base_legal_completa": "CTB - Art. 229",
+    "codigo_legado": "715-00"
   },
   {
     "artigo": 230,
@@ -1997,7 +2100,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso I"
       },
       {
-        "codigo": "667-10",
+        "codigo": "656-40",
         "inciso": "II",
         "descricao": "transportando passageiros em compartimento de carga, salvo por motivo de força maior, com permissão da autoridade competente e na forma estabelecida pelo CONTRAN",
         "gravidade": "gravíssima",
@@ -2005,10 +2108,11 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 230, Inciso II"
+        "base_legal_completa": "CTB - Art. 230, Inciso II",
+        "codigo_legado": "667-10"
       },
       {
-        "codigo": "667-20",
+        "codigo": "657-20",
         "inciso": "III",
         "descricao": "com dispositivo anti-radar",
         "gravidade": "gravíssima",
@@ -2016,7 +2120,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 230, Inciso III"
+        "base_legal_completa": "CTB - Art. 230, Inciso III",
+        "codigo_legado": "667-20"
       },
       {
         "codigo": "667-30",
@@ -2041,7 +2146,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso V"
       },
       {
-        "codigo": "667-50",
+        "codigo": "660-20",
         "inciso": "VI",
         "descricao": "com qualquer uma das placas de identificação sem condições de legibilidade e visibilidade",
         "gravidade": "gravíssima",
@@ -2049,7 +2154,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 230, Inciso VI"
+        "base_legal_completa": "CTB - Art. 230, Inciso VI",
+        "codigo_legado": "667-50"
       },
       {
         "codigo": "667-60",
@@ -2063,7 +2169,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso VII"
       },
       {
-        "codigo": "667-70",
+        "codigo": "662-90",
         "inciso": "VIII",
         "descricao": "sem ter sido submetido à inspeção de segurança veicular, quando obrigatória",
         "gravidade": "grave",
@@ -2071,7 +2177,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso VIII"
+        "base_legal_completa": "CTB - Art. 230, Inciso VIII",
+        "codigo_legado": "667-70"
       },
       {
         "codigo": "667-80",
@@ -2085,7 +2192,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso IX"
       },
       {
-        "codigo": "667-90",
+        "codigo": "664-50",
         "inciso": "X",
         "descricao": "com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN",
         "gravidade": "grave",
@@ -2093,7 +2200,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso X"
+        "base_legal_completa": "CTB - Art. 230, Inciso X",
+        "codigo_legado": "667-90"
       },
       {
         "codigo": "668-00",
@@ -2129,7 +2237,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso XIII"
       },
       {
-        "codigo": "668-30",
+        "codigo": "668-80",
         "inciso": "XIV",
         "descricao": "com registrador instantâneo inalterável de velocidade e tempo viciado ou defeituoso, quando houver exigência desse aparelho",
         "gravidade": "grave",
@@ -2137,7 +2245,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XIV"
+        "base_legal_completa": "CTB - Art. 230, Inciso XIV",
+        "codigo_legado": "668-30"
       },
       {
         "codigo": "668-40",
@@ -2151,7 +2260,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso XV"
       },
       {
-        "codigo": "668-50",
+        "codigo": "670-00",
         "inciso": "XVI",
         "descricao": "com vidros total ou parcialmente cobertos por películas refletivas ou não, painéis decorativos ou pinturas",
         "gravidade": "grave",
@@ -2159,10 +2268,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XVI"
+        "base_legal_completa": "CTB - Art. 230, Inciso XVI",
+        "codigo_legado": "668-50"
       },
       {
-        "codigo": "668-60",
+        "codigo": "671-80",
         "inciso": "XVII",
         "descricao": "com cortinas ou persianas fechadas, não autorizadas pela legislação",
         "gravidade": "grave",
@@ -2170,7 +2280,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XVII"
+        "base_legal_completa": "CTB - Art. 230, Inciso XVII",
+        "codigo_legado": "668-60"
       },
       {
         "codigo": "668-70",
@@ -2184,7 +2295,7 @@
         "base_legal_completa": "CTB - Art. 230, Inciso XVIII"
       },
       {
-        "codigo": "668-80",
+        "codigo": "673-40",
         "inciso": "XIX",
         "descricao": "sem acionar o limpador de para-brisa sob chuva",
         "gravidade": "grave",
@@ -2192,10 +2303,11 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XIX"
+        "base_legal_completa": "CTB - Art. 230, Inciso XIX",
+        "codigo_legado": "668-80"
       },
       {
-        "codigo": "668-90",
+        "codigo": "674-20",
         "inciso": "XX",
         "descricao": "sem portar a autorização para condução de escolares, na forma do art. 136",
         "gravidade": "gravíssima",
@@ -2203,10 +2315,11 @@
         "valor_multa": 1467.35,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 230, Inciso XX"
+        "base_legal_completa": "CTB - Art. 230, Inciso XX",
+        "codigo_legado": "668-90"
       },
       {
-        "codigo": "669-00",
+        "codigo": "675-00",
         "inciso": "XXI",
         "descricao": "de carga, com falta de inscrição da tara e demais inscrições previstas neste Código",
         "gravidade": "média",
@@ -2214,10 +2327,11 @@
         "valor_multa": 130.16,
         "pontos": 0,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 230, Inciso XXI"
+        "base_legal_completa": "CTB - Art. 230, Inciso XXI",
+        "codigo_legado": "669-00"
       },
       {
-        "codigo": "669-10",
+        "codigo": "676-90",
         "inciso": "XXII",
         "descricao": "com defeito no sistema de iluminação, de sinalização ou com lâmpadas queimadas",
         "gravidade": "média",
@@ -2225,10 +2339,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 230, Inciso XXII"
+        "base_legal_completa": "CTB - Art. 230, Inciso XXII",
+        "codigo_legado": "669-10"
       },
       {
-        "codigo": "669-20",
+        "codigo": "756-00",
         "inciso": "XXIII",
         "descricao": "em desacordo com as condições estabelecidas no art. 67-C, quanto ao tempo de direção e descanso",
         "gravidade": "média",
@@ -2236,7 +2351,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "retenção do veículo para cumprimento do tempo de descanso",
-        "base_legal_completa": "CTB - Art. 230, Inciso XXIII"
+        "base_legal_completa": "CTB - Art. 230, Inciso XXIII",
+        "codigo_legado": "669-20"
       }
     ]
   },
@@ -2245,7 +2361,7 @@
     "descricao": "Transitar com o veículo:",
     "incisos": [
       {
-        "codigo": "673-91",
+        "codigo": "677-70",
         "inciso": "I",
         "descricao": "danificando a via, suas instalações e equipamentos",
         "gravidade": "gravíssima",
@@ -2253,7 +2369,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 231, Inciso I"
+        "base_legal_completa": "CTB - Art. 231, Inciso I",
+        "codigo_legado": "673-91"
       },
       {
         "codigo": "674-71",
@@ -2267,7 +2384,7 @@
         "base_legal_completa": "CTB - Art. 231, Inciso II"
       },
       {
-        "codigo": "675-53",
+        "codigo": "681-50",
         "inciso": "III",
         "descricao": "produzindo fumaça, gases ou partículas em níveis superiores aos fixados pelo CONTRAN",
         "gravidade": "grave",
@@ -2275,7 +2392,8 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 231, Inciso III"
+        "base_legal_completa": "CTB - Art. 231, Inciso III",
+        "codigo_legado": "675-53"
       },
       {
         "codigo": "676-35",
@@ -2311,7 +2429,7 @@
         "base_legal_completa": "CTB - Art. 231, Inciso VI"
       },
       {
-        "codigo": "679-80",
+        "codigo": "685-80",
         "inciso": "VII",
         "descricao": "com lotação excedente",
         "gravidade": "gravíssima",
@@ -2319,7 +2437,8 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 231, Inciso VII"
+        "base_legal_completa": "CTB - Art. 231, Inciso VII",
+        "codigo_legado": "679-80"
       },
       {
         "codigo": "680-62",
@@ -2405,7 +2524,7 @@
     "base_legal_completa": "CTB - Art. 235"
   },
   {
-    "codigo": "526-06",
+    "codigo": "695-50",
     "artigo": 236,
     "descricao": "Rebocar outro veículo com cabo flexível ou corda, salvo em casos de emergência",
     "gravidade": "média",
@@ -2414,10 +2533,11 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 236"
+    "base_legal_completa": "CTB - Art. 236",
+    "codigo_legado": "526-06"
   },
   {
-    "codigo": "526-07",
+    "codigo": "696-30",
     "artigo": 237,
     "descricao": "Transitar com o veículo em desacordo com as especificações, e com falta de inscrição e simbologia necessárias à sua identificação, quando exigidas pela legislação",
     "gravidade": "grave",
@@ -2426,10 +2546,11 @@
     "pontos": 5,
     "medida_administrativa": "retenção do veículo para regularização",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 237"
+    "base_legal_completa": "CTB - Art. 237",
+    "codigo_legado": "526-07"
   },
   {
-    "codigo": "526-08",
+    "codigo": "697-10",
     "artigo": 238,
     "descricao": "Recusar-se a entregar à autoridade de trânsito ou a seus agentes, mediante recibo, os documentos de habilitação, de registro, de licenciamento de veículo e outros exigidos por lei, para averiguação de sua autenticidade",
     "gravidade": "gravíssima",
@@ -2438,10 +2559,11 @@
     "pontos": 7,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 238"
+    "base_legal_completa": "CTB - Art. 238",
+    "codigo_legado": "526-08"
   },
   {
-    "codigo": "526-09",
+    "codigo": "698-00",
     "artigo": 239,
     "descricao": "Retirar do local veículo legalmente retido para regularização, sem permissão da autoridade competente ou de seus agentes",
     "gravidade": "gravíssima",
@@ -2450,10 +2572,11 @@
     "pontos": 7,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 239"
+    "base_legal_completa": "CTB - Art. 239",
+    "codigo_legado": "526-09"
   },
   {
-    "codigo": "526-10",
+    "codigo": "699-80",
     "artigo": 240,
     "descricao": "Deixar o responsável de promover a baixa do registro de veículo irrecuperável ou definitivamente desmontado",
     "gravidade": "grave",
@@ -2462,7 +2585,8 @@
     "pontos": 0,
     "medida_administrativa": "recolhimento do Certificado de Registro e do Certificado de Licenciamento Anual",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 240"
+    "base_legal_completa": "CTB - Art. 240",
+    "codigo_legado": "526-10"
   },
   {
     "codigo": "526-11",
@@ -2489,7 +2613,7 @@
     "base_legal_completa": "CTB - Art. 242"
   },
   {
-    "codigo": "526-13",
+    "codigo": "702-10",
     "artigo": 243,
     "descricao": "Deixar a empresa seguradora de comunicar ao órgão executivo de trânsito competente a ocorrência de perda total do veículo e de lhe devolver as respectivas placas e documentos",
     "gravidade": "grave",
@@ -2498,7 +2622,8 @@
     "pontos": 5,
     "medida_administrativa": "recolhimento das placas e dos documentos",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 243"
+    "base_legal_completa": "CTB - Art. 243",
+    "codigo_legado": "526-13"
   },
   {
     "artigo": 244,
@@ -2618,7 +2743,7 @@
     ]
   },
   {
-    "codigo": "706-21",
+    "codigo": "714-50",
     "artigo": 245,
     "descricao": "Utilizar a via para depósito de mercadorias, materiais ou equipamentos, sem autorização do órgão ou entidade de trânsito com circunscrição sobre a via",
     "gravidade": "grave",
@@ -2627,7 +2752,8 @@
     "pontos": 5,
     "medida_administrativa": "remoção da mercadoria ou do material",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 245"
+    "base_legal_completa": "CTB - Art. 245",
+    "codigo_legado": "706-21"
   },
   {
     "codigo": "706-41",
@@ -2654,7 +2780,7 @@
     "base_legal_completa": "CTB - Art. 247"
   },
   {
-    "codigo": "706-81",
+    "codigo": "721-80",
     "artigo": 248,
     "descricao": "Transportar em veículo destinado ao transporte de passageiros carga excedente em desacordo com o estabelecido no art. 109",
     "gravidade": "grave",
@@ -2663,7 +2789,8 @@
     "pontos": 5,
     "medida_administrativa": "retenção para o transbordo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 248"
+    "base_legal_completa": "CTB - Art. 248",
+    "codigo_legado": "706-81"
   },
   {
     "codigo": "707-00",
@@ -2737,7 +2864,7 @@
         "base_legal_completa": "CTB - Art. 250, Inciso I, Alínea e"
       },
       {
-        "codigo": "708-96",
+        "codigo": "728-50",
         "inciso": "III",
         "descricao": "Deixar de manter a placa traseira iluminada, à noite",
         "gravidade": "média",
@@ -2745,7 +2872,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 250, Inciso III"
+        "base_legal_completa": "CTB - Art. 250, Inciso III",
+        "codigo_legado": "708-96"
       },
       {
         "codigo": "708-97",
@@ -2765,7 +2893,7 @@
     "descricao": "Utilizar as luzes do veículo:",
     "incisos": [
       {
-        "codigo": "709-00",
+        "codigo": "729-30",
         "inciso": "I",
         "descricao": "Utilizar o pisca-alerta, exceto em imobilizações ou situações de emergência",
         "gravidade": "média",
@@ -2773,10 +2901,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 251, Inciso I"
+        "base_legal_completa": "CTB - Art. 251, Inciso I",
+        "codigo_legado": "709-00"
       },
       {
-        "codigo": "709-01",
+        "codigo": "730-70",
         "inciso": "II",
         "descricao": "Utilizar luz baixa e alta de forma intermitente, exceto nas seguintes situações permitidas:",
         "alíneas": [
@@ -2795,7 +2924,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 251, Inciso II"
+        "base_legal_completa": "CTB - Art. 251, Inciso II",
+        "codigo_legado": "709-01"
       }
     ]
   },
@@ -2827,7 +2957,7 @@
         "base_legal_completa": "CTB - Art. 252, Inciso II"
       },
       {
-        "codigo": "705-02",
+        "codigo": "733-10",
         "inciso": "III",
         "descricao": "com incapacidade física ou mental temporária que comprometa a segurança do trânsito",
         "gravidade": "média",
@@ -2835,10 +2965,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso III"
+        "base_legal_completa": "CTB - Art. 252, Inciso III",
+        "codigo_legado": "705-02"
       },
       {
-        "codigo": "705-03",
+        "codigo": "734-00",
         "inciso": "IV",
         "descricao": "usando calçado que não se firme nos pés ou que comprometa a utilização dos pedais",
         "gravidade": "média",
@@ -2846,10 +2977,11 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso IV"
+        "base_legal_completa": "CTB - Art. 252, Inciso IV",
+        "codigo_legado": "705-03"
       },
       {
-        "codigo": "705-04",
+        "codigo": "735-80",
         "inciso": "V",
         "descricao": "com apenas uma das mãos, exceto quando deva fazer sinais regulamentares de braço, mudar a marcha do veículo, ou acionar equipamentos e acessórios do veículo",
         "gravidade": "média",
@@ -2857,7 +2989,8 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso V"
+        "base_legal_completa": "CTB - Art. 252, Inciso V",
+        "codigo_legado": "705-04"
       },
       {
         "codigo": "705-54",
@@ -2882,7 +3015,7 @@
         "base_legal_completa": "CTB - Art. 252, Inciso VI"
       },
       {
-        "codigo": "705-06",
+        "codigo": "759-50",
         "inciso": "VII",
         "descricao": "realizando a cobrança de tarifa com o veículo em movimento",
         "gravidade": "média",
@@ -2890,12 +3023,13 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso VII"
+        "base_legal_completa": "CTB - Art. 252, Inciso VII",
+        "codigo_legado": "705-06"
       }
     ]
   },
   {
-    "codigo": "706-00",
+    "codigo": "737-40",
     "artigo": 253,
     "descricao": "Bloquear a via com veículo",
     "gravidade": "gravíssima",
@@ -2904,7 +3038,8 @@
     "pontos": 7,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 253"
+    "base_legal_completa": "CTB - Art. 253",
+    "codigo_legado": "706-00"
   },
   {
     "codigo": "706-20",

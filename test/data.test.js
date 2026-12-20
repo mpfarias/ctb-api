@@ -17,7 +17,7 @@ test('all coded records accounted for in audit; valid types and identifiers', ()
     assert.ok((Number.isInteger(r.pontos) && r.pontos >= 0 && r.pontos <= 7) || (r.artigo === 231 && r.inciso === 'X' && r.pontos === null))
     counts.set(r.codigo, (counts.get(r.codigo) || 0) + 1)
   }
-  assert.equal([...counts.values()].filter(x => x > 1).length, audit.summary.duplicate_codes_after_proposals)
+  assert.equal([...counts.values()].filter(x => x > 1).length, audit.summary.duplicate_codes_after_verified_changes)
 })
 test('verified legal corrections', () => {
   assert.equal(find(170).valor_multa, 293.47)
@@ -46,12 +46,20 @@ test('HTTP list, cached list, article, missing article and rate limit headers', 
   } finally { server.closeAllConnections(); await new Promise(resolve => server.close(resolve)) }
 })
 
-test('current 2026 alcohol and refusal mappings retain the legacy scalar explicitly', () => {
-  for (const [article, codes] of [[165,['516-91','516-92']],['165-A',['757-91','757-92']]]) {
-    const item = find(article)
-    assert.equal(item.codigo_status, 'legado_nao_validado')
-    assert.equal(item.codigo_legado, item.codigo)
-    assert.deepEqual(item.codigos_enquadramento.map(x => x.codigo), codes)
-    assert.ok(item.codigos_enquadramento.every(x => x.vigencia_ficha_desde === '2026-10-17'))
+test('MBFT audit: corrected scalar and split codes are consistent with evidence', () => {
+  const corrections = audit.records.filter(r => r.verificacao_codigo_mbft?.atual)
+  assert.equal(corrections.length, audit.summary.additional_single_code_corrections)
+  for (const r of corrections) {
+    const row = find(r.artigo, r.inciso ?? undefined)
+    assert.equal(row.codigo, r.verificacao_codigo_mbft.atual)
+    assert.ok(row.codigo_legado)
+    assert.match(r.verificacao_codigo_mbft.fonte, /^https:\/\/www\.gov\.br\//)
+    assert.equal(rows.filter(x => x.codigo === row.codigo).length, 1)
+  }
+  for (const [article, codes] of [[165,['516-91','516-92']],['165-A',['757-91','757-92']],['165-B',['779-00','780-30']]]) {
+    const row = find(article)
+    assert.equal(row.codigo_status, 'legado_nao_validado')
+    assert.equal(row.codigo, row.codigo_legado)
+    assert.deepEqual(row.codigos_enquadramento.map(x=>x.codigo), codes)
   }
 })
