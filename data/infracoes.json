@@ -24,7 +24,25 @@
         "valor_multa": 880.41,
         "pontos": 7,
         "medida_administrativa": "recolhimento do documento de habilitação e retenção do veículo até a apresentação de condutor habilitado",
-        "base_legal_completa": "CTB - Art. 162, Inciso II"
+        "base_legal_completa": "CTB - Art. 162, Inciso II",
+        "codigo_legado": "517-91",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "502-91",
+            "descricao": "Dirigir veículo com CNH, PPD ou ACC cassada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 43,
+            "amparo": "Art. 162, II."
+          },
+          {
+            "codigo": "502-92",
+            "descricao": "Dirigir veículo com CNH, PPD ou ACC com suspensão do direito de dirigir.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 44,
+            "amparo": "Art. 162, II."
+          }
+        ]
       },
       {
         "inciso": "III",
@@ -58,7 +76,39 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo até o saneamento da irregularidade ou apresentação de condutor habilitado",
-        "base_legal_completa": "CTB - Art. 162, Inciso VI"
+        "base_legal_completa": "CTB - Art. 162, Inciso VI",
+        "codigo_legado": "521-90",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "505-31",
+            "descricao": "Dirigir veículo sem usar lentes corretoras de visão.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 49,
+            "amparo": "Art. 162, VI."
+          },
+          {
+            "codigo": "505-32",
+            "descricao": "Dirigir veículo sem usar aparelho auxiliar de audição.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 52,
+            "amparo": "Art. 162, VI."
+          },
+          {
+            "codigo": "505-33",
+            "descricao": "Dirigir veículo sem usar aparelho auxiliar de prótese física.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 55,
+            "amparo": "Art. 162, VI."
+          },
+          {
+            "codigo": "505-34",
+            "descricao": "Dirigir veículo s/ adaptações impostas na concessão/renovação licença conduzir.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 57,
+            "amparo": "Art. 162, VI."
+          }
+        ]
       },
       {
         "inciso": "VII",
@@ -69,7 +119,25 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo até a apresentação de condutor habilitado",
-        "base_legal_completa": "CTB - Art. 162, Inciso VII"
+        "base_legal_completa": "CTB - Art. 162, Inciso VII",
+        "codigo_legado": "522-91",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "774-91",
+            "descricao": "Dirigir veículo sem possuir cursos especializados obrigatórios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 61,
+            "amparo": "Art. 162, VII."
+          },
+          {
+            "codigo": "774-92",
+            "descricao": "Dirigir veículo sem possuir cursos específicos obrigatórios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 67,
+            "amparo": "Art. 162, VII."
+          }
+        ]
       }
     ]
   },
@@ -285,7 +353,25 @@
     "pontos": 0,
     "medida_administrativa": "retenção do veículo e recolhimento do documento de habilitação",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 170"
+    "base_legal_completa": "CTB - Art. 170",
+    "codigo_legado": "518-61",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "521-51",
+        "descricao": "Dirigir ameaçando os pedestres que estejam atravessando a via pública.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 142,
+        "amparo": "Art. 170."
+      },
+      {
+        "codigo": "521-52",
+        "descricao": "Dirigir ameaçando os demais veículos.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 143,
+        "amparo": "Art. 170."
+      }
+    ]
   },
   {
     "codigo": "522-51",
@@ -297,7 +383,25 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 171"
+    "base_legal_completa": "CTB - Art. 171",
+    "codigo_legado": "522-51",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "522-31",
+        "descricao": "Usar veículo para arremessar sobre os pedestres água ou detritos.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 144,
+        "amparo": "Art. 171."
+      },
+      {
+        "codigo": "522-32",
+        "descricao": "Usar veículo para arremessar sobre os veículos água ou detritos.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 145,
+        "amparo": "Art. 171."
+      }
+    ]
   },
   {
     "codigo": "523-31",
@@ -309,7 +413,25 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 172"
+    "base_legal_completa": "CTB - Art. 172",
+    "codigo_legado": "523-31",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "523-11",
+        "descricao": "Atirar do veículo objetos ou substâncias.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 146,
+        "amparo": "Art. 172."
+      },
+      {
+        "codigo": "523-12",
+        "descricao": "Abandonar na via objetos ou substâncias.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 147,
+        "amparo": "Art. 172."
+      }
+    ]
   },
   {
     "codigo": "524-00",
@@ -342,7 +464,53 @@
       "multa": "multa aplicada em dobro",
       "valor_multa_reincidencia": 5869.4
     },
-    "base_legal_completa": "CTB - Art. 174"
+    "base_legal_completa": "CTB - Art. 174",
+    "codigo_legado": "516-50",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "525-81",
+        "descricao": "Promover na via competição sem permissão.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 149,
+        "amparo": "Art. 174."
+      },
+      {
+        "codigo": "525-82",
+        "descricao": "Promover na via eventos organizados sem permissão.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 150,
+        "amparo": "Art. 174."
+      },
+      {
+        "codigo": "525-83",
+        "descricao": "Promover na via exibição e demonstração de perícia em manobra de veículo s/perm.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 152,
+        "amparo": "Art. 174."
+      },
+      {
+        "codigo": "526-61",
+        "descricao": "Participar na via como condutor em competição sem permissão.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 153,
+        "amparo": "Art. 174."
+      },
+      {
+        "codigo": "526-62",
+        "descricao": "Participar na via como condutor em evento organizado, sem permissão.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 155,
+        "amparo": "Art. 174."
+      },
+      {
+        "codigo": "526-63",
+        "descricao": "Participar como condutor exib/demonst perícia em manobra de veic, s/ permissão.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 157,
+        "amparo": "Art. 174."
+      }
+    ]
   },
   {
     "codigo": "516-60",
@@ -358,7 +526,25 @@
       "multa": "multa aplicada em dobro",
       "valor_multa_reincidencia": 5869.4
     },
-    "base_legal_completa": "CTB - Art. 175"
+    "base_legal_completa": "CTB - Art. 175",
+    "codigo_legado": "516-60",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "527-41",
+        "descricao": "Utiliz veíc demonst/exibir manobra perigosa mediante arrancada brusca.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 159,
+        "amparo": "Art. 175."
+      },
+      {
+        "codigo": "527-42",
+        "descricao": "Utiliz veíc dem/exibir manob perig med derrap/frenag c/ desliz/arrast pneus.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 161,
+        "amparo": "Art. 175."
+      }
+    ]
   },
   {
     "artigo": 176,
@@ -563,7 +749,39 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso V"
+        "base_legal_completa": "CTB - Art. 181, Inciso V",
+        "codigo_legado": "558-13",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "542-81",
+            "descricao": "Estacionar na pista de rolamento das estradas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 192,
+            "amparo": "Art. 181, V."
+          },
+          {
+            "codigo": "542-82",
+            "descricao": "Estacionar na pista de rolamento das rodovias.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 194,
+            "amparo": "Art. 181, V."
+          },
+          {
+            "codigo": "542-83",
+            "descricao": "Estacionar na pista de rolamento das vias de trânsito rápido.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 196,
+            "amparo": "Art. 181, V."
+          },
+          {
+            "codigo": "542-84",
+            "descricao": "Estacionar na pista de rolamento das vias dotadas de acostamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 198,
+            "amparo": "Art. 181, V."
+          }
+        ]
       },
       {
         "codigo": "543-60",
@@ -598,7 +816,60 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 181, Inciso VIII"
+        "base_legal_completa": "CTB - Art. 181, Inciso VIII",
+        "codigo_legado": "561-98",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "545-21",
+            "descricao": "Estacionar no passeio.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 204,
+            "amparo": "Art. 181, VIII."
+          },
+          {
+            "codigo": "545-22",
+            "descricao": "Estacionar sobre faixa destinada a pedestre.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 205,
+            "amparo": "Art. 181, VIII."
+          },
+          {
+            "codigo": "545-23",
+            "descricao": "Estacionar sobre ciclovia ou ciclofaixa.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 206,
+            "amparo": "Art. 181, VIII."
+          },
+          {
+            "codigo": "545-24",
+            "descricao": "Estacionar nas ilhas ou refúgios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 207,
+            "amparo": "Art. 181, VIII."
+          },
+          {
+            "codigo": "545-25",
+            "descricao": "Estacionar ao lado ou sobre canteiro central/divisores de pista de rolamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 208,
+            "amparo": "Art. 181, VIII."
+          },
+          {
+            "codigo": "545-26",
+            "descricao": "Estacionar ao lado ou sobre marcas de canalização.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 210,
+            "amparo": "Art. 181, VIII."
+          },
+          {
+            "codigo": "545-27",
+            "descricao": "Estacionar ao lado ou sobre gramado ou jardim público.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 211,
+            "amparo": "Art. 181, VIII."
+          }
+        ]
       },
       {
         "codigo": "546-00",
@@ -804,7 +1075,39 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso V"
+        "base_legal_completa": "CTB - Art. 182, Inciso V",
+        "codigo_legado": "567-71",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "561-41",
+            "descricao": "Parar na pista de rolamento das estradas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 252,
+            "amparo": "Art. 182, V."
+          },
+          {
+            "codigo": "561-42",
+            "descricao": "Parar na pista de rolamento das rodovias.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 254,
+            "amparo": "Art. 182, V."
+          },
+          {
+            "codigo": "561-43",
+            "descricao": "Parar na pista de rolamento das vias de trânsito rápido.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 256,
+            "amparo": "Art. 182, V."
+          },
+          {
+            "codigo": "561-44",
+            "descricao": "Parar na pista de rolamento das demais vias dotadas de acostamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 257,
+            "amparo": "Art. 182, V."
+          }
+        ]
       },
       {
         "codigo": "568-51",
@@ -815,7 +1118,46 @@
         "valor_multa": 88.38,
         "pontos": 3,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso VI"
+        "base_legal_completa": "CTB - Art. 182, Inciso VI",
+        "codigo_legado": "568-51",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "562-21",
+            "descricao": "Parar no passeio.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 259,
+            "amparo": "Art. 182, VI."
+          },
+          {
+            "codigo": "562-22",
+            "descricao": "Parar sobre faixa destinada a pedestres.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 260,
+            "amparo": "Art. 182, VI."
+          },
+          {
+            "codigo": "562-23",
+            "descricao": "Parar nas ilhas ou refúgios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 262,
+            "amparo": "Art. 182, VI."
+          },
+          {
+            "codigo": "562-24",
+            "descricao": "Parar nos canteiros centrais/divisores de pista de rolamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 264,
+            "amparo": "Art. 182, VI."
+          },
+          {
+            "codigo": "562-25",
+            "descricao": "Parar nas marcas de canalização.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 265,
+            "amparo": "Art. 182, VI."
+          }
+        ]
       },
       {
         "codigo": "563-00",
@@ -838,7 +1180,32 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 182, Inciso VIII"
+        "base_legal_completa": "CTB - Art. 182, Inciso VIII",
+        "codigo_legado": "570-08",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "564-91",
+            "descricao": "Parar nos viadutos.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 268,
+            "amparo": "Art. 182, VIII."
+          },
+          {
+            "codigo": "564-92",
+            "descricao": "Parar nas pontes.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 270,
+            "amparo": "Art. 182, VIII."
+          },
+          {
+            "codigo": "564-93",
+            "descricao": "Parar nos túneis.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 271,
+            "amparo": "Art. 182, VIII."
+          }
+        ]
       },
       {
         "codigo": "565-70",
@@ -1032,7 +1399,46 @@
     "pontos": 7,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 189"
+    "base_legal_completa": "CTB - Art. 189",
+    "codigo_legado": "579-00",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "577-01",
+        "descricao": "Deixar de dar passagem a veíc precedido de batedores devidamente identificados.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 301,
+        "amparo": "Art. 189."
+      },
+      {
+        "codigo": "577-02",
+        "descricao": "Deixar de dar passagem a veíc socorro incêndio/salv serv urgência devid identif.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 302,
+        "amparo": "Art. 189."
+      },
+      {
+        "codigo": "577-03",
+        "descricao": "Deixar de dar passagem a veíc de polícia em serviço de urgência devid identif.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 304,
+        "amparo": "Art. 189."
+      },
+      {
+        "codigo": "577-04",
+        "descricao": "Deixar de dar passagem a veíc de operação e fiscalização de trânsito devid ident.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 306,
+        "amparo": "Art. 189."
+      },
+      {
+        "codigo": "577-05",
+        "descricao": "Deixar de dar passagem a ambulância em serviço de urgência devid identificada.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 308,
+        "amparo": "Art. 189."
+      }
+    ]
   },
   {
     "codigo": "578-90",
@@ -1125,7 +1531,39 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 196"
+    "base_legal_completa": "CTB - Art. 196",
+    "codigo_legado": "545-62",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "584-31",
+        "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, início da marcha.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 329,
+        "amparo": "Art. 196."
+      },
+      {
+        "codigo": "584-32",
+        "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, manobra de parar.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 331,
+        "amparo": "Art. 196."
+      },
+      {
+        "codigo": "584-33",
+        "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, mudança direção.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 333,
+        "amparo": "Art. 196."
+      },
+      {
+        "codigo": "584-34",
+        "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, mudança de faixa.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 335,
+        "amparo": "Art. 196."
+      }
+    ]
   },
   {
     "codigo": "546-39",
@@ -1137,7 +1575,25 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 197"
+    "base_legal_completa": "CTB - Art. 197",
+    "codigo_legado": "546-39",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "585-11",
+        "descricao": "Deixar de deslocar c/antecedência veíc p/faixa mais à esquerda qdo for manobrar.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 337,
+        "amparo": "Art. 197."
+      },
+      {
+        "codigo": "585-12",
+        "descricao": "Deixar de deslocar c/antecedência veíc p/faixa mais à direita qdo for manobrar.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 339,
+        "amparo": "Art. 197."
+      }
+    ]
   },
   {
     "codigo": "586-00",
@@ -1218,7 +1674,25 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 202, Inciso II"
+        "base_legal_completa": "CTB - Art. 202, Inciso II",
+        "codigo_legado": "546-63",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "591-61",
+            "descricao": "Ultrapassar em interseções.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 348,
+            "amparo": "Art. 202, II."
+          },
+          {
+            "codigo": "591-62",
+            "descricao": "Ultrapassar em passagem de nível.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 351,
+            "amparo": "Art. 202, II."
+          }
+        ]
       }
     ]
   },
@@ -1240,7 +1714,25 @@
           "multa": "multa aplicada em dobro",
           "valor_multa_reincidencia": 2934.7
         },
-        "base_legal_completa": "CTB - Art. 203, Inciso I"
+        "base_legal_completa": "CTB - Art. 203, Inciso I",
+        "codigo_legado": "546-64",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "592-41",
+            "descricao": "Ultrapassar pela contramão nas curvas sem visibilidade suficiente.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 354,
+            "amparo": "Art. 203, I."
+          },
+          {
+            "codigo": "592-42",
+            "descricao": "Ultrapassar pela contramão nos aclives ou declives, sem visibilidade suficiente.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 356,
+            "amparo": "Art. 203, I."
+          }
+        ]
       },
       {
         "codigo": "593-20",
@@ -1273,7 +1765,32 @@
           "multa": "multa aplicada em dobro",
           "valor_multa_reincidencia": 2934.7
         },
-        "base_legal_completa": "CTB - Art. 203, Inciso III"
+        "base_legal_completa": "CTB - Art. 203, Inciso III",
+        "codigo_legado": "546-66",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "594-01",
+            "descricao": "Ultrapassar pela contramão nas pontes.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 360,
+            "amparo": "Art. 203, III."
+          },
+          {
+            "codigo": "594-02",
+            "descricao": "Ultrapassar pela contramão nos viadutos.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 362,
+            "amparo": "Art. 203, III."
+          },
+          {
+            "codigo": "594-03",
+            "descricao": "Ultrapassar pela contramão nos túneis.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 364,
+            "amparo": "Art. 203, III."
+          }
+        ]
       },
       {
         "codigo": "546-67",
@@ -1289,7 +1806,39 @@
           "multa": "multa aplicada em dobro",
           "valor_multa_reincidencia": 2934.7
         },
-        "base_legal_completa": "CTB - Art. 203, Inciso IV"
+        "base_legal_completa": "CTB - Art. 203, Inciso IV",
+        "codigo_legado": "546-67",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "595-91",
+            "descricao": "Ultrapassar pela contramão veículo parado em fila junto sinal luminoso.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 366,
+            "amparo": "Art. 203, IV."
+          },
+          {
+            "codigo": "595-92",
+            "descricao": "Ultrapassar pela contramão veículo parado em fila junto a cancela/porteira.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 368,
+            "amparo": "Art. 203, IV."
+          },
+          {
+            "codigo": "595-93",
+            "descricao": "Ultrapassar pela contramão veículo parado em fila junto a cruzamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 370,
+            "amparo": "Art. 203, IV."
+          },
+          {
+            "codigo": "595-94",
+            "descricao": "Ultrapassar pela contramão veíc parado em fila junto qq impedimento à circulação.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 372,
+            "amparo": "Art. 203, IV."
+          }
+        ]
       },
       {
         "codigo": "596-70",
@@ -1363,7 +1912,46 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 206, Inciso II"
+        "base_legal_completa": "CTB - Art. 206, Inciso II",
+        "codigo_legado": "556-21",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "600-91",
+            "descricao": "Executar operação de retorno nas curvas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 382,
+            "amparo": "Art. 206, II."
+          },
+          {
+            "codigo": "600-92",
+            "descricao": "Executar operação de retorno nos aclives ou declives.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 383,
+            "amparo": "Art. 206, II."
+          },
+          {
+            "codigo": "600-93",
+            "descricao": "Executar operação de retorno nas pontes.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 384,
+            "amparo": "Art. 206, II."
+          },
+          {
+            "codigo": "600-94",
+            "descricao": "Executar operação de retorno nos viadutos.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 385,
+            "amparo": "Art. 206, II."
+          },
+          {
+            "codigo": "600-95",
+            "descricao": "Executar operação de retorno nos túneis.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 386,
+            "amparo": "Art. 206, II."
+          }
+        ]
       },
       {
         "codigo": "556-31",
@@ -1375,7 +1963,53 @@
         "pontos": 7,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 206, Inciso III"
+        "base_legal_completa": "CTB - Art. 206, Inciso III",
+        "codigo_legado": "556-31",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "601-71",
+            "descricao": "Executar operação de retorno passando por cima de calçada, passeio.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 388,
+            "amparo": "Art. 206, III."
+          },
+          {
+            "codigo": "601-72",
+            "descricao": "Executar operação de retorno passando por cima de ilha, refúgio.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 390,
+            "amparo": "Art. 206, III."
+          },
+          {
+            "codigo": "601-73",
+            "descricao": "Executar operação de retorno passando por cima de ajardinamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 392,
+            "amparo": "Art. 206, III."
+          },
+          {
+            "codigo": "601-74",
+            "descricao": "Executar operação de retorno passando por cima de canteiro de divisor de pista.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 394,
+            "amparo": "Art. 206, III."
+          },
+          {
+            "codigo": "601-75",
+            "descricao": "Executar operação de retorno passando por cima de faixa de pedestres.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 395,
+            "amparo": "Art. 206, III."
+          },
+          {
+            "codigo": "601-76",
+            "descricao": "Executar operação de retorno passando por cima de faixa de veíc não motorizados.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 397,
+            "amparo": "Art. 206, III."
+          }
+        ]
       },
       {
         "codigo": "602-50",
@@ -1415,7 +2049,25 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 207"
+    "base_legal_completa": "CTB - Art. 207",
+    "codigo_legado": "557-00",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "604-11",
+        "descricao": "Executar operação de conversão à direita em local proibido pela sinalização.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 401,
+        "amparo": "Art. 207."
+      },
+      {
+        "codigo": "604-12",
+        "descricao": "Executar operação de conversão à esquerda em local proibido pela sinalização.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 404,
+        "amparo": "Art. 207."
+      }
+    ]
   },
   {
     "codigo": "559-00",
@@ -1439,7 +2091,25 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 209"
+    "base_legal_completa": "CTB - Art. 209",
+    "codigo_legado": "561-31",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "606-81",
+        "descricao": "Transpor bloqueio viário com ou sem sinalização ou dispositivos auxiliares.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 413,
+        "amparo": "Art. 209."
+      },
+      {
+        "codigo": "606-82",
+        "descricao": "Deixar de adentrar as áreas destinadas à pesagem de veículos.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 414,
+        "amparo": "Art. 209."
+      }
+    ]
   },
   {
     "codigo": "561-90",
@@ -1476,7 +2146,39 @@
     "pontos": 5,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 211"
+    "base_legal_completa": "CTB - Art. 211",
+    "codigo_legado": "561-50",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "608-41",
+        "descricao": "Ultrapassar veículos motorizados em fila, parados em razão de sinal luminoso.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 420,
+        "amparo": "Art. 211."
+      },
+      {
+        "codigo": "608-42",
+        "descricao": "Ultrapassar veículos motorizados em fila, parados em razão de cancela.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 423,
+        "amparo": "Art. 211."
+      },
+      {
+        "codigo": "608-43",
+        "descricao": "Ultrapassar veículos motorizados em fila parado em razão de bloqueio viário parcial.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 425,
+        "amparo": "Art. 211."
+      },
+      {
+        "codigo": "608-44",
+        "descricao": "Ultrapassar veículos motorizados em fila parado em razão de qualquer obstáculo.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 428,
+        "amparo": "Art. 211."
+      }
+    ]
   },
   {
     "codigo": "609-20",
@@ -1757,7 +2459,25 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso III"
+        "base_legal_completa": "CTB - Art. 220, Inciso III",
+        "codigo_legado": "745-30",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "628-91",
+            "descricao": "Deixar de reduzir a velocidade do veículo ao aproximar-se da guia da calçada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 462,
+            "amparo": "Art. 220, III."
+          },
+          {
+            "codigo": "628-92",
+            "descricao": "Deixar de reduzir a velocidade do veículo ao aproximar-se do acostamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 464,
+            "amparo": "Art. 220, III."
+          }
+        ]
       },
       {
         "codigo": "629-70",
@@ -1888,7 +2608,39 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 220, Inciso XIV"
+        "base_legal_completa": "CTB - Art. 220, Inciso XIV",
+        "codigo_legado": "746-40",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "639-41",
+            "descricao": "Deixar de reduzir a velocidade nas proximidades de escolas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 485,
+            "amparo": "Art. 220, XIV."
+          },
+          {
+            "codigo": "639-42",
+            "descricao": "Deixar de reduzir a velocidade nas proximidades de hospitais.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 487,
+            "amparo": "Art. 220, XIV."
+          },
+          {
+            "codigo": "639-43",
+            "descricao": "Deixar de reduzir veloc na proxim estação embarque/desembarque passageiros.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 489,
+            "amparo": "Art. 220, XIV."
+          },
+          {
+            "codigo": "639-44",
+            "descricao": "Deixar de reduzir veloc onde haja intensa movimentação de pedestres.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 491,
+            "amparo": "Art. 220, XIV."
+          }
+        ]
       }
     ]
   },
@@ -1928,7 +2680,25 @@
     "pontos": 5,
     "medida_administrativa": "retenção do veículo para regularização",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 223"
+    "base_legal_completa": "CTB - Art. 223",
+    "codigo_legado": "705-00",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "643-21",
+        "descricao": "Transitar com farol desregulado perturbando visão outro condutor.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 499,
+        "amparo": "Art. 223."
+      },
+      {
+        "codigo": "643-22",
+        "descricao": "Transitar com o facho de luz alta perturbando visão outro condutor.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 501,
+        "amparo": "Art. 223."
+      }
+    ]
   },
   {
     "codigo": "644-00",
@@ -1957,7 +2727,25 @@
         "pontos": 5,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 225, Inciso I"
+        "base_legal_completa": "CTB - Art. 225, Inciso I",
+        "codigo_legado": "707-00",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "645-91",
+            "descricao": "Deixar de sinalizar via p/ tornar visível local qdo tiver remover veíc da pista.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 505,
+            "amparo": "Art. 225, I."
+          },
+          {
+            "codigo": "645-92",
+            "descricao": "Deixar de sinalizar a via p/ tornar visível o local qdo permanecer acostamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 507,
+            "amparo": "Art. 225, I."
+          }
+        ]
       },
       {
         "codigo": "646-70",
@@ -2097,7 +2885,46 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 230, Inciso I"
+        "base_legal_completa": "CTB - Art. 230, Inciso I",
+        "codigo_legado": "667-00",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "655-61",
+            "descricao": "Conduzir o veículo com o lacre de identificação violado/falsificado.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 524,
+            "amparo": "Art. 230, I."
+          },
+          {
+            "codigo": "655-62",
+            "descricao": "Conduzir o veículo com a inscrição do chassi violada/falsificada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 526,
+            "amparo": "Art. 230, I."
+          },
+          {
+            "codigo": "655-63",
+            "descricao": "Conduzir o veículo como selo violado/falsificado.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 528,
+            "amparo": "Art. 230, I."
+          },
+          {
+            "codigo": "655-64",
+            "descricao": "Conduzir o veículo com a placa violada/falsificada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 530,
+            "amparo": "Art. 230, I."
+          },
+          {
+            "codigo": "655-65",
+            "descricao": "Conduzir o veículo com qualquer outro elem de identificação violado/falsificado.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 532,
+            "amparo": "Art. 230, I."
+          }
+        ]
       },
       {
         "codigo": "656-40",
@@ -2166,7 +2993,25 @@
         "valor_multa": 195.23,
         "pontos": 0,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso VII"
+        "base_legal_completa": "CTB - Art. 230, Inciso VII",
+        "codigo_legado": "667-60",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "661-01",
+            "descricao": "Conduzir o veículo com cor alterada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 547,
+            "amparo": "Art. 230, VII."
+          },
+          {
+            "codigo": "661-02",
+            "descricao": "Conduzir o veículo com característica alterada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 549,
+            "amparo": "Art. 230, VII."
+          }
+        ]
       },
       {
         "codigo": "662-90",
@@ -2189,7 +3034,25 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso IX"
+        "base_legal_completa": "CTB - Art. 230, Inciso IX",
+        "codigo_legado": "667-80",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "663-71",
+            "descricao": "Conduzir o veículo sem equipamento obrigatório.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 555,
+            "amparo": "Art. 230, IX."
+          },
+          {
+            "codigo": "663-72",
+            "descricao": "Conduzir o veículo com equipamento obrigatório ineficiente/inoperante.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 560,
+            "amparo": "Art. 230, IX."
+          }
+        ]
       },
       {
         "codigo": "664-50",
@@ -2212,7 +3075,25 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XI"
+        "base_legal_completa": "CTB - Art. 230, Inciso XI",
+        "codigo_legado": "668-00",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "665-31",
+            "descricao": "Conduzir o veículo com descarga livre.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 571,
+            "amparo": "Art. 230, XI."
+          },
+          {
+            "codigo": "665-32",
+            "descricao": "Conduzir o veículo com silenciador de motor de explosão defeituoso, deficiente ou inoperante.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 573,
+            "amparo": "Art. 230, XI."
+          }
+        ]
       },
       {
         "codigo": "668-10",
@@ -2257,7 +3138,25 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XV"
+        "base_legal_completa": "CTB - Art. 230, Inciso XV",
+        "codigo_legado": "668-40",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "669-61",
+            "descricao": "Conduzir c/ inscr/adesivo/legenda/símbolo afixado para-brisa e extensão traseira.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 587,
+            "amparo": "Art. 230, XV."
+          },
+          {
+            "codigo": "669-62",
+            "descricao": "Conduzir c/ inscr/adesivo/legenda/símbolo pintado para-brisa e extensão traseira.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 590,
+            "amparo": "Art. 230, XV."
+          }
+        ]
       },
       {
         "codigo": "670-00",
@@ -2292,7 +3191,32 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 230, Inciso XVIII"
+        "base_legal_completa": "CTB - Art. 230, Inciso XVIII",
+        "codigo_legado": "668-70",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "672-61",
+            "descricao": "Conduzir o veículo em mau estado de conservação, comprometendo a segurança.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 599,
+            "amparo": "Art. 230, XVIII."
+          },
+          {
+            "codigo": "672-62",
+            "descricao": "Conduzir o veículo reprovado na avaliação de inspeção de segurança.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 602,
+            "amparo": "Art. 230, XVIII."
+          },
+          {
+            "codigo": "672-63",
+            "descricao": "Conduzir o veículo reprovado na avaliação de emissão de poluentes e ruído.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 603,
+            "amparo": "Art. 230, XVIII."
+          }
+        ]
       },
       {
         "codigo": "673-40",
@@ -2381,7 +3305,46 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo para regularização",
-        "base_legal_completa": "CTB - Art. 231, Inciso II"
+        "base_legal_completa": "CTB - Art. 231, Inciso II",
+        "codigo_legado": "674-71",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "678-51",
+            "descricao": "Transitar com o veículo derramando a carga que esteja transportando.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 620,
+            "amparo": "Art. 231, II, a."
+          },
+          {
+            "codigo": "678-52",
+            "descricao": "Transitar com veículo lançando a carga que esteja transportando.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 621,
+            "amparo": "Art. 231, II, a."
+          },
+          {
+            "codigo": "678-53",
+            "descricao": "Transitar com veículo arrastando a carga que esteja transportando.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 622,
+            "amparo": "Art. 231, II, a."
+          },
+          {
+            "codigo": "679-30",
+            "descricao": "Transitar com veíc derramando/lançando combustível/lubrif que esteja utilizando.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 623,
+            "amparo": "Art. 231, II, b."
+          },
+          {
+            "codigo": "680-70",
+            "descricao": "Transitar c/ veíc derramando/lançando/arrastando qq objeto com risco de acidente.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 624,
+            "amparo": "Art. 231, II, c."
+          }
+        ]
       },
       {
         "codigo": "681-50",
@@ -2426,7 +3389,25 @@
         "valor_multa": 195.23,
         "pontos": 5,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 231, Inciso VI"
+        "base_legal_completa": "CTB - Art. 231, Inciso VI",
+        "codigo_legado": "678-98",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "684-01",
+            "descricao": "Transitar em desacordo c/ autorização expedida p/veículo c/ dimensões excedentes.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 646,
+            "amparo": "Art. 231, VI."
+          },
+          {
+            "codigo": "684-02",
+            "descricao": "Transitar com autorização vencida, expedida para veículo com dimensões excedentes.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 648,
+            "amparo": "Art. 231, VI."
+          }
+        ]
       },
       {
         "codigo": "685-80",
@@ -2449,7 +3430,25 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "remoção do veículo",
-        "base_legal_completa": "CTB - Art. 231, Inciso VIII"
+        "base_legal_completa": "CTB - Art. 231, Inciso VIII",
+        "codigo_legado": "680-62",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "686-61",
+            "descricao": "Transitar efetuando transporte remunerado de pessoas qdo ñ licenciado p/esse fim.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 651,
+            "amparo": "Art. 231, VIII."
+          },
+          {
+            "codigo": "686-62",
+            "descricao": "Transitar efetuando transporte remunerado de bens qdo não licenciado p/ esse fim.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 653,
+            "amparo": "Art. 231, VIII."
+          }
+        ]
       },
       {
         "codigo": "681-44",
@@ -2460,7 +3459,25 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": "retenção do veículo",
-        "base_legal_completa": "CTB - Art. 231, Inciso IX"
+        "base_legal_completa": "CTB - Art. 231, Inciso IX",
+        "codigo_legado": "681-44",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "687-41",
+            "descricao": "Transitar com veículo desligado em declive.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 655,
+            "amparo": "Art. 231, IX."
+          },
+          {
+            "codigo": "687-42",
+            "descricao": "Transitar com veículo desengrenado em declive.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 656,
+            "amparo": "Art. 231, IX."
+          }
+        ]
       },
       {
         "codigo": "682-26",
@@ -2497,7 +3514,39 @@
     "pontos": 0,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 233"
+    "base_legal_completa": "CTB - Art. 233",
+    "codigo_legado": "526-03",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "692-01",
+        "descricao": "Deixar de efetuar registro do veículo em 30 dias, qdo for transf a propriedade.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 670,
+        "amparo": "Art. 233 c/c 123, I."
+      },
+      {
+        "codigo": "692-02",
+        "descricao": "Deixar de efetuar reg do veíc em 30 dias, qdo mudar o munic de domicílio/resid.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 672,
+        "amparo": "Art. 233 c/c 123, II."
+      },
+      {
+        "codigo": "692-03",
+        "descricao": "Deixar de efetuar reg de veíc em 30 dias, qdo for alterada qquer caract do veíc.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 674,
+        "amparo": "Art. 233 c/c 123, III."
+      },
+      {
+        "codigo": "692-04",
+        "descricao": "Deixar de efetuar registro de veic em 30 dias, qdo houver mudança de categoria.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 676,
+        "amparo": "Art. 233 c/c 123, IV."
+      }
+    ]
   },
   {
     "codigo": "526-04",
@@ -2509,7 +3558,25 @@
     "pontos": 7,
     "medida_administrativa": "remoção do veículo",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 234"
+    "base_legal_completa": "CTB - Art. 234",
+    "codigo_legado": "526-04",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "693-91",
+        "descricao": "Falsificar documento de habilitação.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 678,
+        "amparo": "Art. 234."
+      },
+      {
+        "codigo": "693-92",
+        "descricao": "Falsificar ou adulterar documento de identificação do veículo.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 679,
+        "amparo": "Art. 234."
+      }
+    ]
   },
   {
     "codigo": "526-05",
@@ -2598,7 +3665,25 @@
     "pontos": 0,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 241"
+    "base_legal_completa": "CTB - Art. 241",
+    "codigo_legado": "526-11",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "700-51",
+        "descricao": "Deixar de atualizar o cadastro de registro do veículo.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 699,
+        "amparo": "Art. 241."
+      },
+      {
+        "codigo": "700-52",
+        "descricao": "Deixar de atualizar o cadastro de habilitação do condutor.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 700,
+        "amparo": "Art. 241."
+      }
+    ]
   },
   {
     "codigo": "526-12",
@@ -2610,7 +3695,25 @@
     "pontos": 7,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 242"
+    "base_legal_completa": "CTB - Art. 242",
+    "codigo_legado": "526-12",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "701-31",
+        "descricao": "Fazer falsa declaração de domicílio para fins de registro/licenciamento.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 701,
+        "amparo": "Art. 242."
+      },
+      {
+        "codigo": "701-32",
+        "descricao": "Fazer falsa declaração de domicílio para fins de habilitação.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 702,
+        "amparo": "Art. 242."
+      }
+    ]
   },
   {
     "codigo": "702-10",
@@ -2777,7 +3880,25 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 247"
+    "base_legal_completa": "CTB - Art. 247",
+    "codigo_legado": "706-61",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "720-01",
+        "descricao": "Deixar de conduzir pelo bordo pista em fila única veíc tração/propulsão humana.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 764,
+        "amparo": "Art. 247."
+      },
+      {
+        "codigo": "720-02",
+        "descricao": "Deixar de conduzir pelo bordo da pista em fila única veículo de tração animal.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 766,
+        "amparo": "Art. 247."
+      }
+    ]
   },
   {
     "codigo": "721-80",
@@ -2802,7 +3923,25 @@
     "pontos": 4,
     "medida_administrativa": null,
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 249"
+    "base_legal_completa": "CTB - Art. 249",
+    "codigo_legado": "707-00",
+    "codigo_status": "legado_nao_validado",
+    "codigos_enquadramento": [
+      {
+        "codigo": "722-61",
+        "descricao": "Deixar de manter acesas à noite as luzes posição quando o veículo estiver parado.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 770,
+        "amparo": "Art. 249."
+      },
+      {
+        "codigo": "722-62",
+        "descricao": "Deixar de manter acesas à noite as luzes de posição veic fazendo carga/descarga .",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 772,
+        "amparo": "Art. 249."
+      }
+    ]
   },
   {
     "artigo": 250,
@@ -2884,7 +4023,25 @@
         "valor_multa": 293.47,
         "pontos": 7,
         "medida_administrativa": "retenção do veículo até a regularização",
-        "base_legal_completa": "CTB - Art. 250, Inciso IV"
+        "base_legal_completa": "CTB - Art. 250, Inciso IV",
+        "codigo_legado": "708-97",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "775-71",
+            "descricao": "Em movimento, deixar o veículo de transporte púb. coletivo passageiros de manter a porta fechada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 785,
+            "amparo": "Art. 250, IV."
+          },
+          {
+            "codigo": "775-72",
+            "descricao": "Em movimento, deixar o veículo de escolares de manter a porta fechada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 786,
+            "amparo": "Art. 250, IV."
+          }
+        ]
       }
     ]
   },
@@ -2954,7 +4111,32 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso II"
+        "base_legal_completa": "CTB - Art. 252, Inciso II",
+        "codigo_legado": "705-01",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "732-31",
+            "descricao": "Dirigir o veículo transport pessoas à sua esquerda ou entre os braços e pernas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 798,
+            "amparo": "Art. 252, II."
+          },
+          {
+            "codigo": "732-32",
+            "descricao": "Dirigir o veículo transport animais à sua esquerda ou entre os braços e pernas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 799,
+            "amparo": "Art. 252, II."
+          },
+          {
+            "codigo": "732-33",
+            "descricao": "Dirigir o veículo transport volume à sua esquerda ou entre os braços e pernas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 800,
+            "amparo": "Art. 252, II."
+          }
+        ]
       },
       {
         "codigo": "733-10",
@@ -3012,7 +4194,25 @@
         "valor_multa": 130.16,
         "pontos": 4,
         "medida_administrativa": null,
-        "base_legal_completa": "CTB - Art. 252, Inciso VI"
+        "base_legal_completa": "CTB - Art. 252, Inciso VI",
+        "codigo_legado": "705-05",
+        "codigo_status": "legado_nao_validado",
+        "codigos_enquadramento": [
+          {
+            "codigo": "736-61",
+            "descricao": "Dirigir o veículo utilizando-se de fones nos ouvidos conec a aparelhagem sonora.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 806,
+            "amparo": "Art. 252, VI."
+          },
+          {
+            "codigo": "736-62",
+            "descricao": "Dirigir veículo utilizando-se de telefone celular.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 807,
+            "amparo": "Art. 252, VI."
+          }
+        ]
       },
       {
         "codigo": "759-50",
