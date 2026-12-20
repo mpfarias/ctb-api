@@ -63,3 +63,29 @@ test('MBFT audit: corrected scalar and split codes are consistent with evidence'
     assert.deepEqual(row.codigos_enquadramento.map(x=>x.codigo), codes)
   }
 })
+
+test('additional split groups have unique verified codes and preserve legacy scalars', () => {
+  const mapped = audit.records.filter(r=>r.verificacao_codigo_mbft?.codigos)
+  assert.equal(mapped.length, audit.summary.additional_split_records_second_batch + 3)
+  const codes = new Set()
+  for (const r of audit.records) {
+    const row = find(r.artigo, r.inciso ?? undefined)
+    const evidence = r.verificacao_codigo_mbft
+    if (!evidence) continue
+    if (evidence.atual) {
+      assert.ok(!codes.has(evidence.atual))
+      codes.add(evidence.atual)
+    } else if (evidence.codigos) {
+      assert.equal(row.codigo, row.codigo_legado)
+      assert.equal(row.codigo_status, 'legado_nao_validado')
+      assert.deepEqual(row.codigos_enquadramento, evidence.codigos)
+      for (const c of evidence.codigos) {
+        assert.match(c.codigo, /^\d{3}-\d{2}$/)
+        assert.ok(!codes.has(c.codigo))
+        codes.add(c.codigo)
+      }
+    }
+  }
+  assert.deepEqual(find(225,'I').codigos_enquadramento.map(c=>c.codigo), ['645-91','645-92'])
+  assert.deepEqual(find(249).codigos_enquadramento.map(c=>c.codigo), ['722-61','722-62'])
+})
