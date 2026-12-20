@@ -154,3 +154,5 @@ Software developer focused on applied artificial intelligence, workflow automati
 ### Violation code data quality
 
 The JSON catalog includes a dated, source-linked audit under `docs/auditoria-enquadramentos-2026-12-19.json`. Corrected scalar codes retain the prior value as `codigo_legado`. For articles with several verified enforcement codes, `codigos_enquadramento` provides a list; a scalar marked `codigo_status: legado_nao_validado` is retained only for compatibility and must not be used for enforcement. Unreviewed records and missing statutory subdivisions remain outside the verified scope. Always consult the current official CTB and MBFT before taking legal or enforcement action.
+
+The ongoing audit also adds split-code mappings for further article/inciso groups. Where the legacy scalar is shared by multiple records, do not use it as a unique identifier; consult the source-linked `codigos_enquadramento` list instead. These mappings identify the official ficha, not a complete independent validation of every penalty or administrative measure. The catalog remains incomplete and is not suitable as the sole source for enforcement.
