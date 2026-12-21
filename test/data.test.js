@@ -66,7 +66,7 @@ test('MBFT audit: corrected scalar and split codes are consistent with evidence'
 
 test('additional split groups have unique verified codes and preserve legacy scalars', () => {
   const mapped = audit.records.filter(r=>r.verificacao_codigo_mbft?.codigos)
-  assert.equal(mapped.length, audit.summary.additional_split_records_second_batch + 3)
+  assert.equal(mapped.length, audit.summary.additional_split_records_second_batch + audit.summary.additional_split_records_third_batch + 3)
   const codes = new Set()
   for (const r of audit.records) {
     const row = find(r.artigo, r.inciso ?? undefined)
@@ -88,4 +88,87 @@ test('additional split groups have unique verified codes and preserve legacy sca
   }
   assert.deepEqual(find(225,'I').codigos_enquadramento.map(c=>c.codigo), ['645-91','645-92'])
   assert.deepEqual(find(249).codigos_enquadramento.map(c=>c.codigo), ['722-61','722-62'])
+})
+
+test('third batch: exact legal subdivisions and post-2022 fichas, no legacy ambiguity presented as verified', () => {
+  assert.equal(find(215,'I-b').codigo, '617-33')
+  assert.deepEqual(find(215,'I-a').codigos_enquadramento.map(c=>c.codigo), ['617-31','617-32'])
+  assert.deepEqual(find(250,'I-b').codigos_enquadramento.map(c=>c.codigo), ['724-21','724-22'])
+  assert.equal(find(250,'I-d').codigo, '726-90')
+  assert.equal(find(250,'I-e').codigo, '772-20')
+  assert.deepEqual(find(252,'V (Parágrafo único)').codigos_enquadramento.map(c=>c.codigo), ['763-31','763-32'])
+  assert.equal(find(230,'IV').codigo, '658-00')
+  assert.equal(find(181,'XX').codigos_enquadramento[0].vigencia_ficha_desde,'2024-10-16')
+  assert.equal(find('209-A').codigos_enquadramento[1].vigencia_ficha_desde,'2024-10-16')
+  assert.equal(find(235).codigos_enquadramento[2].vigencia_ficha_desde,'2024-01-02')
+  assert.equal(find(244,'V').codigos_enquadramento[1].vigencia_ficha_desde,'2026-07-01')
+  assert.equal(find(230,'I').codigo,'667-00')
+  assert.equal(find(230,'I').codigo_status,'legado_nao_validado')
+  assert.equal(find(230,'XIII').codigo,'668-20')
+  assert.deepEqual(find(230,'XIII').codigos_enquadramento.map(c=>c.codigo),['667-00'])
+  const codes = new Set()
+  for (const record of audit.records) {
+    const evidence=record.verificacao_codigo_mbft
+    const verified=evidence?.atual?[evidence.atual]:evidence?.codigos?.map(c=>c.codigo)??(record.verificacao_codigo_preexistente_mbft?[record.verificacao_codigo_preexistente_mbft.codigo]:[])
+    for (const c of verified) {
+      assert.ok(!codes.has(c), 'duplicate verified code '+c)
+      codes.add(c)
+    }
+    if(record.verificacao_codigo_preexistente_mbft) assert.equal(find(record.artigo,record.inciso??undefined).codigo,record.verificacao_codigo_preexistente_mbft.codigo)
+  }
+  assert.equal(codes.size,134+6+144+audit.summary.additional_codes_third_batch+audit.summary.preexisting_codes_confirmed_third_batch)
+})
+
+test('article HTTP responses preserve legacy scalar and expose verified codes without changing existing shape', async () => {
+  const {default: isolatedApp} = await import('../app.js?compatibility')
+  const server = isolatedApp.listen(0,'127.0.0.1')
+  await new Promise(resolve=>server.once('listening',resolve))
+  try {
+    const base='http://127.0.0.1:'+server.address().port
+    const result=await fetch(base+'/infracoes/230')
+    assert.equal(result.status,200)
+    const article=await result.json()
+    assert.ok(Array.isArray(article.incisos))
+    const old=article.incisos.find(i=>i.inciso==='I')
+    const actual=article.incisos.find(i=>i.inciso==='XIII')
+    assert.equal(old.codigo,'667-00')
+    assert.equal(old.codigo_status,'legado_nao_validado')
+    assert.equal(actual.codigo,'668-20')
+    assert.equal(actual.codigos_enquadramento[0].codigo,'667-00')
+    const split=await (await fetch(base+'/infracoes/252')).json()
+    assert.deepEqual(split.incisos.find(i=>i.inciso==='V (Parágrafo único)').codigos_enquadramento.map(c=>c.codigo),['763-31','763-32'])
+  } finally { server.closeAllConnections();await new Promise(resolve=>server.close(resolve)) }
+})
+
+test('verified-only code lookup distinguishes legacy conflicts and rejects unknown codes', async () => {
+  const {default: isolatedApp}=await import('../app.js?code-lookup')
+  const server=isolatedApp.listen(0,'127.0.0.1')
+  await new Promise(resolve=>server.once('listening',resolve))
+  try {
+    const base='http://127.0.0.1:'+server.address().port+'/infracoes/codigo/'
+    for (const [code,artigo,inciso] of [['667-00',230,'XIII'],['61733',215,'I-b'],['763-32',252,'V (Parágrafo único)'],['504-50',162,'V'],['773-02','209-A',null]]) {
+      const result=await fetch(base+code)
+      assert.equal(result.status,200)
+      const body=await result.json()
+      assert.equal(body.artigo,artigo)
+      assert.equal(body.inciso,inciso)
+      assert.ok(body.enquadramento.fonte.startsWith('https://www.gov.br/'))
+      assert.equal(body.codigo_enquadramento.replace('-',''),code.replace('-',''))
+    }
+    assert.equal((await fetch(base+'707-00')).status,404)
+    assert.equal((await fetch(base+'999-99')).status,404)
+    assert.equal((await fetch(base+'abc')).status,400)
+  } finally { server.closeAllConnections();await new Promise(resolve=>server.close(resolve)) }
+})
+
+test('verified-only code index refuses inconsistent or duplicate source evidence', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(Object.keys(index).length,330)
+  const duplicate=structuredClone(audit)
+  duplicate.records.push(duplicate.records.find(r=>r.verificacao_codigo_mbft?.atual))
+  assert.throws(()=>buildVerifiedIndex(data,duplicate),/duplicated/)
+  const inconsistent=structuredClone(audit)
+  inconsistent.records.find(r=>r.verificacao_codigo_mbft?.atual).verificacao_codigo_mbft.atual='000-00'
+  assert.throws(()=>buildVerifiedIndex(data,inconsistent),/mismatch/)
 })
