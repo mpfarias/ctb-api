@@ -23,6 +23,7 @@ test('verified legal corrections', () => {
   assert.equal(find(170).valor_multa, 293.47)
   assert.equal(find(170).pontos, 0)
   assert.equal(find(221).pontos, 0)
+  assert.equal(find(246).pontos, 0)
   assert.equal(find(220,'II').valor_multa, 195.23)
   assert.equal(find(230,'VII').pontos, 0)
   assert.equal(find(244,'VI').valor_multa, 195.23)

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. 2026-12-22: Art. 246 points corrected as non-computable in MBFT fichas 715-31 through 719-62, PDF pp. 744–762; CTB art. 246 sole paragraph. No code or fine change.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
@@ -17,7 +17,7 @@
     "possible_match_requires_current_review": 1,
     "records": 238,
     "duplicate_codes": 9,
-    "records_changed": 53,
+    "records_changed": 54,
     "historical_code_proposals_requiring_confirmation": 11,
     "duplicate_codes_after_verified_changes": 1,
     "additional_single_code_corrections": 134,
@@ -4509,7 +4509,14 @@
         "719-62"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0,
+          "fundamento": "MBFT fichas 715-31 a 719-62, art. 246: pontuação não computável; CTB art. 246, parágrafo único."
+        }
+      },
+      "pendencia_revisao": "Valor legado é a multa-base; o art. 246 admite agravamento de 1 a 5 vezes. Consultar o enquadramento específico."
     },
     {
       "artigo": 247,
