@@ -23,6 +23,7 @@ test('verified legal corrections', () => {
   assert.equal(find(170).valor_multa, 293.47)
   assert.equal(find(170).pontos, 0)
   assert.equal(find(221).pontos, 0)
+  assert.equal(find(246).pontos, 0)
   assert.equal(find(220,'II').valor_multa, 195.23)
   assert.equal(find(230,'VII').pontos, 0)
   assert.equal(find(244,'VI').valor_multa, 195.23)
@@ -66,7 +67,7 @@ test('MBFT audit: corrected scalar and split codes are consistent with evidence'
 
 test('additional split groups have unique verified codes and preserve legacy scalars', () => {
   const mapped = audit.records.filter(r=>r.verificacao_codigo_mbft?.codigos)
-  assert.equal(mapped.length, audit.summary.additional_split_records_second_batch + audit.summary.additional_split_records_third_batch + 3)
+  assert.equal(mapped.length, audit.summary.additional_split_records_second_batch + audit.summary.additional_split_records_third_batch + audit.summary.additional_split_records_fourth_batch + 3)
   const codes = new Set()
   for (const r of audit.records) {
     const row = find(r.artigo, r.inciso ?? undefined)
@@ -116,7 +117,7 @@ test('third batch: exact legal subdivisions and post-2022 fichas, no legacy ambi
     }
     if(record.verificacao_codigo_preexistente_mbft) assert.equal(find(record.artigo,record.inciso??undefined).codigo,record.verificacao_codigo_preexistente_mbft.codigo)
   }
-  assert.equal(codes.size,134+6+144+audit.summary.additional_codes_third_batch+audit.summary.preexisting_codes_confirmed_third_batch)
+  assert.equal(codes.size,134+6+144+audit.summary.additional_codes_third_batch+audit.summary.preexisting_codes_confirmed_third_batch+audit.summary.additional_codes_fourth_batch)
 })
 
 test('article HTTP responses preserve legacy scalar and expose verified codes without changing existing shape', async () => {
@@ -146,7 +147,7 @@ test('verified-only code lookup distinguishes legacy conflicts and rejects unkno
   await new Promise(resolve=>server.once('listening',resolve))
   try {
     const base='http://127.0.0.1:'+server.address().port+'/infracoes/codigo/'
-    for (const [code,artigo,inciso] of [['667-00',230,'XIII'],['61733',215,'I-b'],['763-32',252,'V (Parágrafo único)'],['504-50',162,'V'],['773-02','209-A',null]]) {
+    for (const [code,artigo,inciso] of [['667-00',230,'XIII'],['61733',215,'I-b'],['763-32',252,'V (Parágrafo único)'],['504-50',162,'V'],['773-02','209-A',null],['506-10',163,null],['567-32',183,null],['747-10',218,'III'],['683-13',231,'V'],['719-62',246,null]]) {
       const result=await fetch(base+code)
       assert.equal(result.status,200)
       const body=await result.json()
@@ -164,11 +165,24 @@ test('verified-only code lookup distinguishes legacy conflicts and rejects unkno
 test('verified-only code index refuses inconsistent or duplicate source evidence', async () => {
   const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
   const index=buildVerifiedIndex(data,audit)
-  assert.equal(Object.keys(index).length,330)
+  assert.equal(Object.keys(index).length,403)
   const duplicate=structuredClone(audit)
   duplicate.records.push(duplicate.records.find(r=>r.verificacao_codigo_mbft?.atual))
   assert.throws(()=>buildVerifiedIndex(data,duplicate),/duplicated/)
   const inconsistent=structuredClone(audit)
   inconsistent.records.find(r=>r.verificacao_codigo_mbft?.atual).verificacao_codigo_mbft.atual='000-00'
   assert.throws(()=>buildVerifiedIndex(data,inconsistent),/mismatch/)
+})
+
+test('fourth batch: variable fines and scope are not inferred from legacy scalars', () => {
+  assert.equal(audit.summary.verified_codes_total,403)
+  assert.equal(audit.summary.existing_coded_rows_without_verified_mapping,7)
+  assert.equal(find(163).codigos_enquadramento.length,12)
+  assert.equal(find(164).codigos_enquadramento.length,12)
+  assert.equal(find(246).pontos,0)
+  assert.equal(find(246).codigos_enquadramento.length,10)
+  assert.equal(find(231,'V').valor_multa,null)
+  assert.equal(find(231,'X').valor_multa,null)
+  assert.ok(audit.records.find(r=>r.artigo===163).pendencia_revisao.includes('multiplicador'))
+  assert.ok(audit.records.filter(r=>r.artigo===254||r.artigo===255).every(r=>r.pendencia_revisao && !r.verificacao_codigo_mbft))
 })

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
@@ -13,7 +13,10 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10232026c.pdf/@@display-file/file",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10132024.pdf/@@display-file/file",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/RESOLUCAO_CONTRAN_N_1.003__ANEXO.pdf/@@display-file/file",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10222026c.pdf/@@display-file/file",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file#page=221",
+    "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=009561%2F2014&pag=1"
   ],
   "summary": {
     "article_mismatch": 11,
@@ -22,10 +25,10 @@
     "possible_match_requires_current_review": 1,
     "records": 238,
     "duplicate_codes": 9,
-    "records_changed": 53,
+    "records_changed": 54,
     "historical_code_proposals_requiring_confirmation": 11,
     "duplicate_codes_after_verified_changes": 1,
-    "additional_single_code_corrections": 143,
+    "additional_single_code_corrections": 144,
     "additional_articles_with_verified_split_codes": 3,
     "remaining_scalar_duplicate_groups": [
       {
@@ -48,7 +51,13 @@
     "additional_split_records_third_batch": 13,
     "additional_scalar_corrections_third_batch": 9,
     "additional_codes_third_batch": 42,
-    "preexisting_codes_confirmed_third_batch": 4
+    "preexisting_codes_confirmed_third_batch": 4,
+    "additional_split_records_fourth_batch": 17,
+    "additional_scalar_corrections_fourth_batch": 1,
+    "additional_codes_fourth_batch": 73,
+    "preexisting_codes_confirmed_fourth_batch": 2,
+    "verified_codes_total": 403,
+    "existing_coded_rows_without_verified_mapping": 7
   },
   "records": [
     {
@@ -280,7 +289,98 @@
         "510-04"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "506-10",
+            "descricao": "Entregar veículo a pessoa sem CNH, PPD ou ACC.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 68,
+            "amparo": "Art. 163 c/c 162, I."
+          },
+          {
+            "codigo": "507-01",
+            "descricao": "Entregar veículo a pessoa com CNH, PPD ou ACC Cassada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 69,
+            "amparo": "Art. 163 c/c 162, II."
+          },
+          {
+            "codigo": "507-02",
+            "descricao": "Entregar veículo a pessoa com CNH, PPD ou ACC com Suspensão do Direito de Dirigir.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 70,
+            "amparo": "Art. 163 c/c 162, II."
+          },
+          {
+            "codigo": "508-81",
+            "descricao": "Entregar veículo a pessoa com CNH de categoria diferente da do veículo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 71,
+            "amparo": "Art. 163 c/c 162, III"
+          },
+          {
+            "codigo": "508-82",
+            "descricao": "Entregar veículo a pessoa com PPD de categoria diferente da do veículo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 73,
+            "amparo": "Art. 163 c/c 162, III."
+          },
+          {
+            "codigo": "509-60",
+            "descricao": "Entregar veículo a pessoa com CNH vencida há mais de 30 dias.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 75,
+            "amparo": "Art. 163 c/c 162, V."
+          },
+          {
+            "codigo": "510-01",
+            "descricao": "Entregar o veículo a pessoa sem usar lentes corretoras de visão.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 77,
+            "amparo": "Art. 163 c/c 162, VI."
+          },
+          {
+            "codigo": "510-02",
+            "descricao": "Entregar o veículo a pessoa sem usar aparelho auxiliar de audição.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 79,
+            "amparo": "Art. 163 c/c 162, VI."
+          },
+          {
+            "codigo": "510-03",
+            "descricao": "Entregar o veículo a pessoa sem aparelho de prótese física.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 81,
+            "amparo": "Art. 163 c/c 162, VI."
+          },
+          {
+            "codigo": "510-04",
+            "descricao": "Entregar veíc pessoa s/ adaptações impostas concessão/renovação licença conduzir.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 83,
+            "amparo": "Art. 163 c/c 162, VI."
+          },
+          {
+            "codigo": "777-31",
+            "descricao": "Entregar veículo a pessoa sem possuir cursos especializados obrigatórios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 85,
+            "amparo": "Art. 163 c/c 162, VII."
+          },
+          {
+            "codigo": "777-32",
+            "descricao": "Entregar veículo a pessoa sem possuir cursos específicos obrigatórios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 86,
+            "amparo": "Art. 163 c/c 162, VII."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "Art. 162 determina o multiplicador aplicável (3X, 2X ou 1X); o valor legado de R$ 880,41 não se aplica a todos os desdobramentos. Revisar modelo de valor por código."
     },
     {
       "artigo": 164,
@@ -302,7 +402,98 @@
         "515-04"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "511-80",
+            "descricao": "Permitir posse e condução do veículo a pessoa sem CNH, PPD ou ACC.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 87,
+            "amparo": "Art. 164 c/c 162, I."
+          },
+          {
+            "codigo": "512-61",
+            "descricao": "Permitir posse e condução do veículo à pessoa com CNH, PPD ou ACC Cassada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 88,
+            "amparo": "Art. 164 c/c 162, II."
+          },
+          {
+            "codigo": "512-62",
+            "descricao": "Permitir posse/condução do veículo a pessoa com CNH, PPD ou ACC c/ susp. direito de dirigir.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 89,
+            "amparo": "Art. 164 c/c 162, II."
+          },
+          {
+            "codigo": "513-41",
+            "descricao": "Permitir posse e condução do veículo a pessoa com CNH de categoria diferente da do veículo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 90,
+            "amparo": "Art. 164 c/c 162, III."
+          },
+          {
+            "codigo": "513-42",
+            "descricao": "Permitir posse e condução do veículo à pessoa com PPD de categoria diferente da do veículo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 91,
+            "amparo": "Art. 164 c/c 162, III."
+          },
+          {
+            "codigo": "514-20",
+            "descricao": "Permitir posse e condução do veículo à pessoa com CNH vencida há mais de 30 dias.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 92,
+            "amparo": "Art. 164 c/c 162, V."
+          },
+          {
+            "codigo": "515-01",
+            "descricao": "Permitir posse e condução do veículo a pessoa sem usar lentes corretoras de visão.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 94,
+            "amparo": "Art. 164 c/c 162, VI."
+          },
+          {
+            "codigo": "515-02",
+            "descricao": "Permitir posse e condução do veículo a pessoa sem usar aparelho auxiliar de audição.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 96,
+            "amparo": "Art. 164 c/c 162, VI."
+          },
+          {
+            "codigo": "515-03",
+            "descricao": "Permitir posse/condução do veículo à pessoa sem usar aparelho de prótese física.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 98,
+            "amparo": "Art. 164 c/c 162, VI."
+          },
+          {
+            "codigo": "515-04",
+            "descricao": "Permitir posse/cond veíc. s/ adaptações impostas concessão/renovação licença cond.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 100,
+            "amparo": "Art. 164 c/c 162, VI."
+          },
+          {
+            "codigo": "778-11",
+            "descricao": "Permitir posse e condução do veículo à pessoa sem possuir cursos especializados obrigatórios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 102,
+            "amparo": "Art. 164 c/c 162, VII."
+          },
+          {
+            "codigo": "778-12",
+            "descricao": "Permitir posse e condução do veículo à pessoa sem possuir cursos específicos obrigatórios.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 103,
+            "amparo": "Art. 164 c/c 162, VII."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "Art. 162 determina o multiplicador aplicável (3X, 2X ou 1X); o valor legado de R$ 880,41 não se aplica a todos os desdobramentos. Revisar modelo de valor por código."
     },
     {
       "artigo": 165,
@@ -1379,7 +1570,35 @@
         "551-73"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "551-71",
+            "descricao": "Estacionar nos viadutos.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+            "pagina_pdf": 10,
+            "amparo": "Art. 181, XIV.",
+            "fonte_complementar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file#page=221"
+          },
+          {
+            "codigo": "551-72",
+            "descricao": "Estacionar nas pontes.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 221,
+            "amparo": "Art. 181, XIV."
+          },
+          {
+            "codigo": "551-73",
+            "descricao": "Estacionar nos túneis.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 222,
+            "amparo": "Art. 181, XIV."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 181,
@@ -1436,7 +1655,48 @@
         "554-17"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "554-11",
+            "descricao": "Estacionar em desacordo com a regulamentação especificada pela sinalização.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 226,
+            "amparo": "Art. 181, XVII."
+          },
+          {
+            "codigo": "554-12",
+            "descricao": "Estacionar em desacordo com a regulamentação - estacionamento rotativo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 228,
+            "amparo": "Art. 181, XVII."
+          },
+          {
+            "codigo": "554-13",
+            "descricao": "Estacionar em desacordo com a regulamentação - ponto ou vaga de táxi.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 230,
+            "amparo": "Art. 181, XVII."
+          },
+          {
+            "codigo": "554-14",
+            "descricao": "Estacionar em desacordo com a regulamentação - vaga de carga/descarga.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 233,
+            "amparo": "Art. 181, XVII."
+          },
+          {
+            "codigo": "554-17",
+            "descricao": "Estacionar em desacordo com a regulamentação - vaga de curta duração.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 235,
+            "amparo": "Art. 181, XVII."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 181,
@@ -1833,7 +2093,28 @@
         "567-32"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "567-31",
+            "descricao": "Parar sobre faixa de pedestres na mudança de sinal luminoso.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 276,
+            "amparo": "Art. 183."
+          },
+          {
+            "codigo": "567-32",
+            "descricao": "Parar sobre faixa de pedestres na mudança de sinal luminoso (fiscalização eletrônica).",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+            "pagina_pdf": 12,
+            "amparo": "Art. 183.",
+            "fonte_complementar": "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=009561%2F2014&pag=1"
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 184,
@@ -2949,7 +3230,35 @@
         "605-03"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "605-01",
+            "descricao": "Avançar o sinal vermelho do semáforo, exc onde houver sinaliz que perm livre conv à direita.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 408,
+            "amparo": "Art. 208."
+          },
+          {
+            "codigo": "605-02",
+            "descricao": "Avançar o sinal de parada obrigatória.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 410,
+            "amparo": "Art. 208."
+          },
+          {
+            "codigo": "605-03",
+            "descricao": "Avançar o sinal vermelho do semáforo (fiscalização eletrônica), exceto conversão à direita autorizada.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+            "pagina_pdf": 14,
+            "amparo": "Art. 208.",
+            "fonte_complementar": "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=009561%2F2014&pag=1"
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 209,
@@ -3430,7 +3739,16 @@
           "new": "747-20"
         }
       },
-      "pendencia_revisao": "MBFT 2022 PDF p.454: tipificação resumida e amparo indicam mais de 50%, mas a tipificação extensa diz até 50%. CTB art. 218 III e código 747-10 coerentes com mais de 50%; conferir versão oficial corrigida antes de certificar a ficha inteira."
+      "pendencia_revisao": "MBFT 2022 PDF p.454: tipificação resumida e amparo indicam mais de 50%, mas a tipificação extensa diz até 50%. CTB art. 218 III e código 747-10 coerentes com mais de 50%; conferir versão oficial corrigida antes de certificar a ficha inteira.",
+      "verificacao_codigo_preexistente_mbft": {
+        "codigo": "747-10",
+        "descricao": "Transitar em velocidade superior à máxima permitida em mais de 50%.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 454,
+        "amparo": "Art. 218, III.",
+        "revisado_em": "2026-12-22",
+        "observacao": "Somente código e amparo; tipificação extensa da ficha contradiz a tipificação resumida e a lei."
+      }
     },
     {
       "artigo": 219,
@@ -5220,7 +5538,27 @@
         "682-32"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "682-31",
+            "descricao": "Transitar c/ veíc e/ou carga c/ dimensões superiores limite legal s/autorização.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 627,
+            "amparo": "Art. 231, IV."
+          },
+          {
+            "codigo": "682-32",
+            "descricao": "Transitar c/ veíc e/ou carga c/dimensões superiores est p/sinalização s/autoriz.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 630,
+            "amparo": "Art. 231, IV."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 231,
@@ -5235,7 +5573,35 @@
         "683-13"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "683-11",
+            "descricao": "Transitar com o veículo com excesso de peso PBT/PBTC.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 632,
+            "amparo": "Art. 231, V."
+          },
+          {
+            "codigo": "683-12",
+            "descricao": "Transitar com veículo com excesso de peso - por eixo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 638,
+            "amparo": "Art. 231, V."
+          },
+          {
+            "codigo": "683-13",
+            "descricao": "Transitar com o veículo com excesso de peso – PBT/PBTC e Por Eixo.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 642,
+            "amparo": "Art. 231, V."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "Pontuação 4 com condicionantes nas fichas; multa por peso progressiva, não há valor fixo."
     },
     {
       "artigo": 231,
@@ -5369,7 +5735,35 @@
         "690-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "688-20",
+            "descricao": "Transitar com o veículo excedendo a CMT em até 600kg.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 657,
+            "amparo": "Art. 231, X"
+          },
+          {
+            "codigo": "689-00",
+            "descricao": "Transitar com o veículo excedendo a CMT entre 601kg e 1000kg.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 660,
+            "amparo": "Art. 231, X."
+          },
+          {
+            "codigo": "690-40",
+            "descricao": "Transitar com o veículo excedendo a CMT acima de 1000kg.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 663,
+            "amparo": "Art. 231, X."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "Natureza, pontos e multa variam conforme o excesso de CMT."
     },
     {
       "artigo": 232,
@@ -5740,6 +6134,26 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "703-01",
+            "descricao": "Conduzir motocicleta, motoneta e ciclomotor sem capacete de segurança.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 708,
+            "amparo": "Art. 244, I."
+          },
+          {
+            "codigo": "703-03",
+            "descricao": "Conduzir motocicleta, motoneta e ciclomotor sem vestuário aprovado pelo Contran.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 711,
+            "amparo": "Art. 244, I."
+          }
+        ],
+        "revisado_em": "2026-12-22"
       }
     },
     {
@@ -5759,13 +6173,33 @@
           "old": 7,
           "new": 0
         }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "704-81",
+            "descricao": "Conduzir motocicleta, motoneta e ciclomotor transportando passageiro sem capacete.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 714,
+            "amparo": "Art. 244, II."
+          },
+          {
+            "codigo": "704-83",
+            "descricao": "Conduzir motocicleta, motoneta ou ciclomotor transportando passageiro fora do assento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 717,
+            "amparo": "Art. 244, II."
+          }
+        ],
+        "revisado_em": "2026-12-22"
       }
     },
     {
       "artigo": 244,
       "inciso": "III",
       "codigo_original": "705-91",
-      "codigo_apos_correcao": "705-91",
+      "codigo_apos_correcao": "705-61",
       "comparacao_2022": "not_in_2022_table",
       "amparo_codigo_2022": null,
       "candidatos_2022": [
@@ -5778,7 +6212,16 @@
           "old": 7,
           "new": 0
         }
-      }
+      },
+      "verificacao_codigo_mbft": {
+        "anterior": "705-91",
+        "atual": "705-61",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 718,
+        "amparo": "Art. 244, III.",
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "A ficha caput foi conferida; desdobramento c/c §1º exige representação separada por penalidade distinta."
     },
     {
       "artigo": 244,
@@ -5899,7 +6342,16 @@
           "old": "retenção do veículo até regularização e recolhimento do documento de habilitação",
           "new": "apreensão do veículo para regularização"
         }
-      }
+      },
+      "verificacao_codigo_preexistente_mbft": {
+        "codigo": "709-91",
+        "descricao": "Conduzir motocicleta/motoneta/ciclomotor sem segurar o guidom com ambas as mãos.",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 723,
+        "amparo": "Art. 244, VII.",
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "A ficha caput foi conferida; desdobramento c/c §1º exige representação separada por penalidade distinta."
     },
     {
       "artigo": 244,
@@ -5935,7 +6387,28 @@
           "old": "retenção do veículo até regularização e recolhimento do documento de habilitação",
           "new": "apreensão do veículo para regularização"
         }
-      }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "710-21",
+            "descricao": "Conduzir motocicleta, motoneta e ciclomotor transportando carga incompatível.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 724,
+            "amparo": "Art. 244, VIII."
+          },
+          {
+            "codigo": "710-23",
+            "descricao": "Conduzir motoc/moton/ transportando carga em desacordo c/ § 2º do Art 139-A CTB.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 726,
+            "amparo": "Art. 244, VIII."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "A ficha caput foi conferida; desdobramento c/c §1º exige representação separada por penalidade distinta."
     },
     {
       "artigo": 244,
@@ -5949,7 +6422,27 @@
         "755-22"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "755-21",
+            "descricao": "Conduzir motoc/moton/ efetuando transp remun mercadoria desac c/ art 139-A CTB.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 728,
+            "amparo": "Art. 244, IX."
+          },
+          {
+            "codigo": "755-22",
+            "descricao": "Conduzir motoc/moton/ efet transp remun desac normas ativid profic mototaxistas.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 731,
+            "amparo": "Art. 244, IX."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 244,
@@ -5963,7 +6456,27 @@
         "768-42"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "768-41",
+            "descricao": "Conduzir motocicleta, motoneta ou ciclomotor com capacete sem viseira ou óculos de proteção.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 733,
+            "amparo": "Art. 244, X."
+          },
+          {
+            "codigo": "768-42",
+            "descricao": "Conduzir motocicleta, motoneta ou ciclomotor com viseira ou óculos de proteção em desacordo com a regulamentação.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 736,
+            "amparo": "Art. 244, X."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 244,
@@ -5977,7 +6490,27 @@
         "771-42"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "771-41",
+            "descricao": "Conduzir motoc/ moton/ ciclom transp pass c/ capacete de segurança s/ viseira/óculos de proteção.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 738,
+            "amparo": "Art. 244, XI."
+          },
+          {
+            "codigo": "771-42",
+            "descricao": "Transportar passageiro com capacete e viseira ou óculos de proteção em desacordo com a regulamentação.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 741,
+            "amparo": "Art. 244, XI."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      }
     },
     {
       "artigo": 245,
@@ -6019,7 +6552,90 @@
         "719-62"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {
+        "pontos": {
+          "old": 7,
+          "new": 0,
+          "fundamento": "MBFT fichas 715-31 a 719-62, art. 246: pontuação não computável; CTB art. 246, parágrafo único."
+        }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "715-31",
+            "descricao": "Deixar de sinalizar obstáculo à circulação/segurança calçada/pista-s/agravamento",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 744,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "715-32",
+            "descricao": "Obstaculizar a via indevidamente-s/agravamento.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 746,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "716-11",
+            "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 2X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 748,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "716-12",
+            "descricao": "Obstaculizar a via indevidamente-agravamento 2X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 750,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "717-01",
+            "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 3X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 752,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "717-02",
+            "descricao": "Obstaculizar a via indevidamente-agravamento 3X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 754,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "718-81",
+            "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 4X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 756,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "718-82",
+            "descricao": "Obstaculizar a via indevidamente-agravamento 4X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 758,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "719-61",
+            "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 5X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 760,
+            "amparo": "Art. 246."
+          },
+          {
+            "codigo": "719-62",
+            "descricao": "Obstaculizar a via indevidamente-agravamento 5X.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 762,
+            "amparo": "Art. 246."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "Valor legado é a multa-base; o art. 246 admite agravamento de 1 a 5 vezes. Consultar o enquadramento específico."
     },
     {
       "artigo": 247,
@@ -6562,7 +7178,35 @@
           "old": 7,
           "new": 0
         }
-      }
+      },
+      "verificacao_codigo_mbft": {
+        "status": "multiple confirmed codes; scalar retained for compatibility",
+        "codigos": [
+          {
+            "codigo": "761-71",
+            "descricao": "Usar veículo para, deliberadamente, interromper a circulação na via.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 811,
+            "amparo": "Art. 253-A."
+          },
+          {
+            "codigo": "761-72",
+            "descricao": "Usar veículo para, deliberadamente, restringir a circulação na via.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 814,
+            "amparo": "Art. 253-A."
+          },
+          {
+            "codigo": "761-73",
+            "descricao": "Usar veículo para, deliberadamente, perturbar a circulação na via.",
+            "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+            "pagina_pdf": 817,
+            "amparo": "Art. 253-A."
+          }
+        ],
+        "revisado_em": "2026-12-22"
+      },
+      "pendencia_revisao": "O caput não abrange o §1º (760-90, organizadores, multa 60X). Criar subdivisão compatível; revisar reincidência e alcance."
     },
     {
       "artigo": 254,
@@ -6575,7 +7219,8 @@
         "738-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     },
     {
       "artigo": 254,
@@ -6590,7 +7235,8 @@
         "739-03"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     },
     {
       "artigo": 254,
@@ -6603,7 +7249,8 @@
         "740-40"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     },
     {
       "artigo": 254,
@@ -6616,7 +7263,8 @@
         "741-20"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     },
     {
       "artigo": 254,
@@ -6632,7 +7280,8 @@
         "742-04"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     },
     {
       "artigo": 254,
@@ -6645,7 +7294,8 @@
         "743-90"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     },
     {
       "artigo": 255,
@@ -6659,7 +7309,8 @@
         "744-72"
       ],
       "codigo_original_duplicado": false,
-      "alteracoes_verificadas": {}
+      "alteracoes_verificadas": {},
+      "pendencia_revisao": "Códigos constam da Portaria SENATRAN 354/2022, porém não foi localizada ficha vigente correspondente no MBFT; confirmar aplicabilidade e regulamentação antes de indexar."
     }
   ]
 }
