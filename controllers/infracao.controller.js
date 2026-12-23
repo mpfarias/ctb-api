@@ -95,6 +95,35 @@ export function buildVerifiedIndex(infracoes, audit) {
       }
     }
   }
+  // Subdivisions not represented by the legacy article/inciso rows are additive.
+  // Their exact records must match the audit, and never inherit the caput fine.
+  const supplemental = new Map()
+  for (const article of infracoes) {
+    for (const entry of article.enquadramentos_adicionais || []) {
+      if (supplemental.has(entry.codigo)) throw new Error('Duplicate supplemental code')
+      supplemental.set(entry.codigo, { artigo: article.artigo, enquadramento: entry })
+    }
+  }
+  for (const proof of audit.enquadramentos_adicionais || []) {
+    const entry = proof.enquadramento
+    const row = supplemental.get(entry.codigo)
+    if (!row || JSON.stringify(row) !== JSON.stringify(proof) ||
+        !/^\d{3}-\d{2}$/.test(entry.codigo) || !entry.fonte?.startsWith('https://www.gov.br/') ||
+        !entry.subdivisao || !entry.penalidade_verificada || Object.hasOwn(index, entry.codigo)) {
+      throw new Error('Supplemental audit mismatch')
+    }
+    index[entry.codigo] = {
+      codigo_enquadramento: entry.codigo, artigo: proof.artigo, inciso: null,
+      subdivisao: entry.subdivisao, enquadramento: entry,
+      infracao: { artigo: proof.artigo, subdivisao: entry.subdivisao, codigo: entry.codigo,
+        descricao: entry.descricao, gravidade: entry.penalidade_verificada.gravidade,
+        valor_multa: entry.penalidade_verificada.valor_multa,
+        pontos: entry.penalidade_verificada.pontos_ficha, base_legal_completa: entry.amparo },
+      escopo_verificacao: 'Subdivisão adicional, distinta do caput. Código, natureza, valor e pontos nominais da ficha revisados; demais condições não certificadas.'
+    }
+    supplemental.delete(entry.codigo)
+  }
+  if (supplemental.size) throw new Error('Supplemental code without audit')
   return index
 }
 

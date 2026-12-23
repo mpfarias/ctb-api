@@ -165,7 +165,7 @@ test('verified-only code lookup distinguishes legacy conflicts and rejects unkno
 test('verified-only code index refuses inconsistent or duplicate source evidence', async () => {
   const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
   const index=buildVerifiedIndex(data,audit)
-  assert.equal(Object.keys(index).length,403)
+  assert.equal(Object.keys(index).length,406)
   const duplicate=structuredClone(audit)
   duplicate.records.push(duplicate.records.find(r=>r.verificacao_codigo_mbft?.atual))
   assert.throws(()=>buildVerifiedIndex(data,duplicate),/duplicated/)
@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,34)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,46)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -216,4 +216,63 @@ test('code-specific fines and nominal points use the official ficha, not the leg
   assert.equal(index['719-62'].infracao.valor_multa,293.47)
   assert.match(index['510-03'].enquadramento.penalidade_verificada.ressalva,/inaplicabilidade/)
   assert.match(index['515-03'].enquadramento.penalidade_verificada.ressalva,/inaplicabilidade/)
+})
+
+test('supplemental subdivisions do not inherit caput penalties; historical codes are not indexed', async () => {
+  const {buildVerifiedIndex} = await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(Object.keys(index).length,406)
+  assert.equal(index['760-90'].subdivisao,'§1º')
+  assert.equal(index['760-90'].infracao.valor_multa,17608.20)
+  assert.equal(index['760-90'].enquadramento.penalidade_verificada.reincidencia.valor_multa_reincidencia,35216.40)
+  assert.equal(index['761-71'].enquadramento.penalidade_verificada.reincidencia.valor_multa_reincidencia,11738.80)
+  for(const code of ['712-92','712-93']) {
+    assert.equal(index[code].subdivisao,'§2º')
+    assert.equal(index[code].infracao.valor_multa,130.16)
+    assert.equal(index[code].infracao.pontos,4)
+  }
+  for (const row of rows.filter(r=>[254,255].includes(r.artigo))) {
+    assert.equal(row.codigo_status,'legado_nao_validado')
+    assert.equal(row.referencia_historica.status,'referencia_historica_aplicabilidade_nao_confirmada')
+    for (const c of row.referencia_historica.codigos_tabela_2022) assert.ok(!Object.hasOwn(index,c))
+  }
+  const bad=structuredClone(data)
+  bad.find(r=>r.artigo==='253-A').enquadramentos_adicionais[0].penalidade_verificada.valor_multa=1
+  assert.throws(()=>buildVerifiedIndex(bad,audit),/Supplemental audit mismatch/)
+  const missing=structuredClone(audit); missing.enquadramentos_adicionais.pop()
+  assert.throws(()=>buildVerifiedIndex(data,missing),/without audit/)
+  const duplicate=structuredClone(audit);duplicate.enquadramentos_adicionais.push(duplicate.enquadramentos_adicionais[0])
+  assert.throws(()=>buildVerifiedIndex(data,duplicate),/Supplemental audit mismatch/)
+})
+
+test('weight penalty metadata distinguishes fixed CMT fines from conditional excess-weight fines', async()=>{
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  for(const [code,value,points] of [['688-20',130.16,4],['689-00',195.23,5],['690-40',293.47,7]]) {
+    const p=index[code].enquadramento.penalidade_verificada
+    assert.equal(p.valor_multa,value);assert.equal(p.pontos_ficha,points)
+    assert.equal(index[code].infracao.valor_multa,null)
+  }
+  for(const code of ['683-11','683-12','683-13']){
+    const p=index[code].enquadramento.penalidade_verificada
+    assert.equal(p.valor_multa,null);assert.equal(p.valor_base_multa,130.16)
+    assert.equal(p.pontuacao_condicional,true);assert.equal(p.unidade_acrescimo_kg,200)
+    assert.deepEqual(p.faixas_acrescimo.map(f=>f.valor_por_unidade),[5.32,10.64,21.28,31.92,42.56,53.20])
+    assert.match(p.ressalva,/5001 kg/)
+  }
+})
+
+test('HTTP supplemental query preserves article route legacy shapes', async () => {
+  const {default: isolatedApp}=await import('../app.js?supplemental')
+  const server=isolatedApp.listen(0,'127.0.0.1')
+  await new Promise(resolve=>server.once('listening',resolve))
+  try {
+    const base='http://127.0.0.1:'+server.address().port+'/infracoes/'
+    const extra=await fetch(base+'codigo/76090')
+    assert.equal(extra.status,200);assert.equal((await extra.json()).infracao.valor_multa,17608.20)
+    const article=await (await fetch(base+'253-A')).json()
+    assert.equal(article.codigo,'706-20');assert.equal(article.valor_multa,5869.4)
+    assert.equal(article.enquadramentos_adicionais[0].codigo,'760-90')
+    assert.equal((await fetch(base+'codigo/738-20')).status,404)
+  } finally {server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}
 })

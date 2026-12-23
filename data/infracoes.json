@@ -4122,21 +4122,138 @@
             "descricao": "Transitar com o veículo com excesso de peso PBT/PBTC.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 632,
-            "amparo": "Art. 231, V."
+            "amparo": "Art. 231, V.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "valor_multa": null,
+              "valor_base_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_condicional": true,
+              "condicao_pontuacao": "Somente transportador pessoa física quando exclusiva ou solidariamente responsável, nos termos do art. 257 e da regulamentação.",
+              "unidade_acrescimo_kg": 200,
+              "faixas_acrescimo": [
+                {
+                  "faixa_kg": "até 600",
+                  "valor_por_unidade": 5.32
+                },
+                {
+                  "faixa_kg": "601 a 800",
+                  "valor_por_unidade": 10.64
+                },
+                {
+                  "faixa_kg": "801 a 1000",
+                  "valor_por_unidade": 21.28
+                },
+                {
+                  "faixa_kg": "1001 a 3000",
+                  "valor_por_unidade": 31.92
+                },
+                {
+                  "faixa_kg": "3001 a 5000",
+                  "valor_por_unidade": 42.56
+                },
+                {
+                  "faixa_kg": "acima de 5001",
+                  "valor_por_unidade": 53.2
+                }
+              ],
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, arts. 231, V, 257 e 258",
+              "pagina_pdf_tabela": 637,
+              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+            }
           },
           {
             "codigo": "683-12",
             "descricao": "Transitar com veículo com excesso de peso - por eixo.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 638,
-            "amparo": "Art. 231, V."
+            "amparo": "Art. 231, V.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "valor_multa": null,
+              "valor_base_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_condicional": true,
+              "condicao_pontuacao": "Somente transportador pessoa física quando exclusiva ou solidariamente responsável, nos termos do art. 257 e da regulamentação.",
+              "unidade_acrescimo_kg": 200,
+              "faixas_acrescimo": [
+                {
+                  "faixa_kg": "até 600",
+                  "valor_por_unidade": 5.32
+                },
+                {
+                  "faixa_kg": "601 a 800",
+                  "valor_por_unidade": 10.64
+                },
+                {
+                  "faixa_kg": "801 a 1000",
+                  "valor_por_unidade": 21.28
+                },
+                {
+                  "faixa_kg": "1001 a 3000",
+                  "valor_por_unidade": 31.92
+                },
+                {
+                  "faixa_kg": "3001 a 5000",
+                  "valor_por_unidade": 42.56
+                },
+                {
+                  "faixa_kg": "acima de 5001",
+                  "valor_por_unidade": 53.2
+                }
+              ],
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, arts. 231, V, 257 e 258",
+              "pagina_pdf_tabela": 641,
+              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+            }
           },
           {
             "codigo": "683-13",
             "descricao": "Transitar com o veículo com excesso de peso – PBT/PBTC e Por Eixo.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 642,
-            "amparo": "Art. 231, V."
+            "amparo": "Art. 231, V.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "valor_multa": null,
+              "valor_base_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_condicional": true,
+              "condicao_pontuacao": "Somente transportador pessoa física quando exclusiva ou solidariamente responsável, nos termos do art. 257 e da regulamentação.",
+              "unidade_acrescimo_kg": 200,
+              "faixas_acrescimo": [
+                {
+                  "faixa_kg": "até 600",
+                  "valor_por_unidade": 5.32
+                },
+                {
+                  "faixa_kg": "601 a 800",
+                  "valor_por_unidade": 10.64
+                },
+                {
+                  "faixa_kg": "801 a 1000",
+                  "valor_por_unidade": 21.28
+                },
+                {
+                  "faixa_kg": "1001 a 3000",
+                  "valor_por_unidade": 31.92
+                },
+                {
+                  "faixa_kg": "3001 a 5000",
+                  "valor_por_unidade": 42.56
+                },
+                {
+                  "faixa_kg": "acima de 5001",
+                  "valor_por_unidade": 53.2
+                }
+              ],
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, arts. 231, V, 257 e 258",
+              "pagina_pdf_tabela": 645,
+              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+            }
           }
         ]
       },
@@ -4257,21 +4374,54 @@
             "descricao": "Transitar com o veículo excedendo a CMT em até 600kg.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 657,
-            "amparo": "Art. 231, X"
+            "amparo": "Art. 231, X",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "multiplicador_multa": 1,
+              "valor_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, arts. 231, X, 258 e 259",
+              "faixa_excesso_cmt": "até 600 kg",
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+            }
           },
           {
             "codigo": "689-00",
             "descricao": "Transitar com o veículo excedendo a CMT entre 601kg e 1000kg.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 660,
-            "amparo": "Art. 231, X."
+            "amparo": "Art. 231, X.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, arts. 231, X, 258 e 259",
+              "faixa_excesso_cmt": "601 a 1.000 kg",
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+            }
           },
           {
             "codigo": "690-40",
             "descricao": "Transitar com o veículo excedendo a CMT acima de 1000kg.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 663,
-            "amparo": "Art. 231, X."
+            "amparo": "Art. 231, X.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, arts. 231, X, 258 e 259",
+              "faixa_excesso_cmt": "acima de 1.000 kg",
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+            }
           }
         ]
       }
@@ -4782,6 +4932,42 @@
             "amparo": "Art. 244, XI."
           }
         ]
+      }
+    ],
+    "enquadramentos_adicionais": [
+      {
+        "codigo": "712-92",
+        "subdivisao": "§2º",
+        "descricao": "Condução de ciclomotor em via de trânsito rápido nas condições proibidas",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 705,
+        "amparo": "Art. 244, §2º.",
+        "penalidade_verificada": {
+          "gravidade": "média",
+          "multiplicador_multa": 1,
+          "valor_multa": 130.16,
+          "pontos_ficha": 4,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 244, §2º; arts. 258 e 259"
+        }
+      },
+      {
+        "codigo": "712-93",
+        "subdivisao": "§2º",
+        "descricao": "Condução de ciclomotor em rodovia sem acostamento ou faixa própria",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 706,
+        "amparo": "Art. 244, §2º.",
+        "penalidade_verificada": {
+          "gravidade": "média",
+          "multiplicador_multa": 1,
+          "valor_multa": 130.16,
+          "pontos_ficha": 4,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 244, §2º; arts. 258 e 259"
+        }
       }
     ]
   },
@@ -5413,21 +5599,95 @@
         "descricao": "Usar veículo para, deliberadamente, interromper a circulação na via.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 811,
-        "amparo": "Art. 253-A."
+        "amparo": "Art. 253-A.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 20,
+          "valor_multa": 5869.4,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 253-A, caput e §2º; art. 258, I",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 11738.8,
+            "amparo": "CTB, art. 253-A, §2º"
+          },
+          "suspensao_meses": 12
+        }
       },
       {
         "codigo": "761-72",
         "descricao": "Usar veículo para, deliberadamente, restringir a circulação na via.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 814,
-        "amparo": "Art. 253-A."
+        "amparo": "Art. 253-A.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 20,
+          "valor_multa": 5869.4,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 253-A, caput e §2º; art. 258, I",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 11738.8,
+            "amparo": "CTB, art. 253-A, §2º"
+          },
+          "suspensao_meses": 12
+        }
       },
       {
         "codigo": "761-73",
         "descricao": "Usar veículo para, deliberadamente, perturbar a circulação na via.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 817,
-        "amparo": "Art. 253-A."
+        "amparo": "Art. 253-A.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 20,
+          "valor_multa": 5869.4,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 253-A, caput e §2º; art. 258, I",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 11738.8,
+            "amparo": "CTB, art. 253-A, §2º"
+          },
+          "suspensao_meses": 12
+        }
+      }
+    ],
+    "enquadramentos_adicionais": [
+      {
+        "codigo": "760-90",
+        "subdivisao": "§1º",
+        "descricao": "Organização da conduta prevista no art. 253-A, caput",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 820,
+        "amparo": "Art. 253-A, §1º.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 60,
+          "valor_multa": 17608.2,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 253-A, §§1º e 2º; art. 258, I",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 35216.4,
+            "amparo": "CTB, art. 253-A, §2º"
+          },
+          "ressalva": "Ficha indica multa ao organizador e medida administrativa não aplicável; não atribuir automaticamente suspensão do caput."
+        }
       }
     ]
   },
@@ -5445,7 +5705,19 @@
         "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 254, Inciso I"
+        "base_legal_completa": "CTB - Art. 254, Inciso I",
+        "codigo_status": "legado_nao_validado",
+        "codigo_legado": "701-10",
+        "referencia_historica": {
+          "status": "referencia_historica_aplicabilidade_nao_confirmada",
+          "codigos_tabela_2022": [
+            "738-20"
+          ],
+          "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+          "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+          "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+        }
       },
       {
         "codigo": "701-20",
@@ -5457,7 +5729,21 @@
         "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 254, Inciso II"
+        "base_legal_completa": "CTB - Art. 254, Inciso II",
+        "codigo_status": "legado_nao_validado",
+        "codigo_legado": "701-20",
+        "referencia_historica": {
+          "status": "referencia_historica_aplicabilidade_nao_confirmada",
+          "codigos_tabela_2022": [
+            "739-01",
+            "739-02",
+            "739-03"
+          ],
+          "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+          "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+          "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+        }
       },
       {
         "codigo": "701-30",
@@ -5469,7 +5755,19 @@
         "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 254, Inciso III"
+        "base_legal_completa": "CTB - Art. 254, Inciso III",
+        "codigo_status": "legado_nao_validado",
+        "codigo_legado": "701-30",
+        "referencia_historica": {
+          "status": "referencia_historica_aplicabilidade_nao_confirmada",
+          "codigos_tabela_2022": [
+            "740-40"
+          ],
+          "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+          "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+          "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+        }
       },
       {
         "codigo": "701-40",
@@ -5481,7 +5779,19 @@
         "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 254, Inciso IV"
+        "base_legal_completa": "CTB - Art. 254, Inciso IV",
+        "codigo_status": "legado_nao_validado",
+        "codigo_legado": "701-40",
+        "referencia_historica": {
+          "status": "referencia_historica_aplicabilidade_nao_confirmada",
+          "codigos_tabela_2022": [
+            "741-20"
+          ],
+          "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+          "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+          "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+        }
       },
       {
         "codigo": "701-50",
@@ -5493,7 +5803,22 @@
         "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 254, Inciso V"
+        "base_legal_completa": "CTB - Art. 254, Inciso V",
+        "codigo_status": "legado_nao_validado",
+        "codigo_legado": "701-50",
+        "referencia_historica": {
+          "status": "referencia_historica_aplicabilidade_nao_confirmada",
+          "codigos_tabela_2022": [
+            "742-01",
+            "742-02",
+            "742-03",
+            "742-04"
+          ],
+          "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+          "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+          "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+        }
       },
       {
         "codigo": "701-60",
@@ -5505,7 +5830,19 @@
         "pontos": 0,
         "medida_administrativa": null,
         "reincidencia": null,
-        "base_legal_completa": "CTB - Art. 254, Inciso VI"
+        "base_legal_completa": "CTB - Art. 254, Inciso VI",
+        "codigo_status": "legado_nao_validado",
+        "codigo_legado": "701-60",
+        "referencia_historica": {
+          "status": "referencia_historica_aplicabilidade_nao_confirmada",
+          "codigos_tabela_2022": [
+            "743-90"
+          ],
+          "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+          "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+          "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+        }
       }
     ]
   },
@@ -5519,6 +5856,19 @@
     "pontos": 4,
     "medida_administrativa": "remoção da bicicleta, mediante recibo para o pagamento da multa",
     "reincidencia": null,
-    "base_legal_completa": "CTB - Art. 255"
+    "base_legal_completa": "CTB - Art. 255",
+    "codigo_status": "legado_nao_validado",
+    "codigo_legado": "703-00",
+    "referencia_historica": {
+      "status": "referencia_historica_aplicabilidade_nao_confirmada",
+      "codigos_tabela_2022": [
+        "744-71",
+        "744-72"
+      ],
+      "fonte_tabela": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
+      "fonte_legal": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "fonte_revogacao": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+      "observacao": "Código legado não corresponde à tabela de 2022. A previsão legal permanece, mas a Resolução 772/2019 revogou o procedimento específico da Resolução 706/2017; não foi localizada ficha operacional atual. Não utilizar como código confirmado de autuação."
+    }
   }
 ]
