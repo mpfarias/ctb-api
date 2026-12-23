@@ -177,84 +177,193 @@
         "descricao": "Entregar veículo a pessoa sem CNH, PPD ou ACC.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 68,
-        "amparo": "Art. 163 c/c 162, I."
+        "amparo": "Art. 163 c/c 162, I.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "507-01",
         "descricao": "Entregar veículo a pessoa com CNH, PPD ou ACC Cassada.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 69,
-        "amparo": "Art. 163 c/c 162, II."
+        "amparo": "Art. 163 c/c 162, II.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "507-02",
         "descricao": "Entregar veículo a pessoa com CNH, PPD ou ACC com Suspensão do Direito de Dirigir.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 70,
-        "amparo": "Art. 163 c/c 162, II."
+        "amparo": "Art. 163 c/c 162, II.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "508-81",
         "descricao": "Entregar veículo a pessoa com CNH de categoria diferente da do veículo.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 71,
-        "amparo": "Art. 163 c/c 162, III"
+        "amparo": "Art. 163 c/c 162, III",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 2,
+          "valor_multa": 586.94,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "508-82",
         "descricao": "Entregar veículo a pessoa com PPD de categoria diferente da do veículo.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 73,
-        "amparo": "Art. 163 c/c 162, III."
+        "amparo": "Art. 163 c/c 162, III.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 2,
+          "valor_multa": 586.94,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "509-60",
         "descricao": "Entregar veículo a pessoa com CNH vencida há mais de 30 dias.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 75,
-        "amparo": "Art. 163 c/c 162, V."
+        "amparo": "Art. 163 c/c 162, V.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "510-01",
         "descricao": "Entregar o veículo a pessoa sem usar lentes corretoras de visão.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 77,
-        "amparo": "Art. 163 c/c 162, VI."
+        "amparo": "Art. 163 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "510-02",
         "descricao": "Entregar o veículo a pessoa sem usar aparelho auxiliar de audição.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 79,
-        "amparo": "Art. 163 c/c 162, VI."
+        "amparo": "Art. 163 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "510-03",
         "descricao": "Entregar o veículo a pessoa sem aparelho de prótese física.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 81,
-        "amparo": "Art. 163 c/c 162, VI."
+        "amparo": "Art. 163 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163",
+          "ressalva": "A ficha informa inaplicabilidade por ausência de codificação da prótese física no documento de habilitação; não certifica possibilidade de autuação."
+        }
       },
       {
         "codigo": "510-04",
         "descricao": "Entregar veíc pessoa s/ adaptações impostas concessão/renovação licença conduzir.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 83,
-        "amparo": "Art. 163 c/c 162, VI."
+        "amparo": "Art. 163 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "777-31",
         "descricao": "Entregar veículo a pessoa sem possuir cursos especializados obrigatórios.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 85,
-        "amparo": "Art. 163 c/c 162, VII."
+        "amparo": "Art. 163 c/c 162, VII.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       },
       {
         "codigo": "777-32",
         "descricao": "Entregar veículo a pessoa sem possuir cursos específicos obrigatórios.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 86,
-        "amparo": "Art. 163 c/c 162, VII."
+        "amparo": "Art. 163 c/c 162, VII.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 163"
+        }
       }
     ]
   },
@@ -276,84 +385,193 @@
         "descricao": "Permitir posse e condução do veículo a pessoa sem CNH, PPD ou ACC.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 87,
-        "amparo": "Art. 164 c/c 162, I."
+        "amparo": "Art. 164 c/c 162, I.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "512-61",
         "descricao": "Permitir posse e condução do veículo à pessoa com CNH, PPD ou ACC Cassada.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 88,
-        "amparo": "Art. 164 c/c 162, II."
+        "amparo": "Art. 164 c/c 162, II.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "512-62",
         "descricao": "Permitir posse/condução do veículo a pessoa com CNH, PPD ou ACC c/ susp. direito de dirigir.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 89,
-        "amparo": "Art. 164 c/c 162, II."
+        "amparo": "Art. 164 c/c 162, II.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "513-41",
         "descricao": "Permitir posse e condução do veículo a pessoa com CNH de categoria diferente da do veículo.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 90,
-        "amparo": "Art. 164 c/c 162, III."
+        "amparo": "Art. 164 c/c 162, III.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 2,
+          "valor_multa": 586.94,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "513-42",
         "descricao": "Permitir posse e condução do veículo à pessoa com PPD de categoria diferente da do veículo.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 91,
-        "amparo": "Art. 164 c/c 162, III."
+        "amparo": "Art. 164 c/c 162, III.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 2,
+          "valor_multa": 586.94,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "514-20",
         "descricao": "Permitir posse e condução do veículo à pessoa com CNH vencida há mais de 30 dias.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 92,
-        "amparo": "Art. 164 c/c 162, V."
+        "amparo": "Art. 164 c/c 162, V.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "515-01",
         "descricao": "Permitir posse e condução do veículo a pessoa sem usar lentes corretoras de visão.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 94,
-        "amparo": "Art. 164 c/c 162, VI."
+        "amparo": "Art. 164 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "515-02",
         "descricao": "Permitir posse e condução do veículo a pessoa sem usar aparelho auxiliar de audição.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 96,
-        "amparo": "Art. 164 c/c 162, VI."
+        "amparo": "Art. 164 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "515-03",
         "descricao": "Permitir posse/condução do veículo à pessoa sem usar aparelho de prótese física.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 98,
-        "amparo": "Art. 164 c/c 162, VI."
+        "amparo": "Art. 164 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164",
+          "ressalva": "A ficha informa inaplicabilidade por ausência de codificação da prótese física no documento de habilitação; não certifica possibilidade de autuação."
+        }
       },
       {
         "codigo": "515-04",
         "descricao": "Permitir posse/cond veíc. s/ adaptações impostas concessão/renovação licença cond.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 100,
-        "amparo": "Art. 164 c/c 162, VI."
+        "amparo": "Art. 164 c/c 162, VI.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "778-11",
         "descricao": "Permitir posse e condução do veículo à pessoa sem possuir cursos especializados obrigatórios.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 102,
-        "amparo": "Art. 164 c/c 162, VII."
+        "amparo": "Art. 164 c/c 162, VII.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       },
       {
         "codigo": "778-12",
         "descricao": "Permitir posse e condução do veículo à pessoa sem possuir cursos específicos obrigatórios.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 103,
-        "amparo": "Art. 164 c/c 162, VII."
+        "amparo": "Art. 164 c/c 162, VII.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 7,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; arts. 162 e 164"
+        }
       }
     ]
   },
@@ -4599,70 +4817,160 @@
         "descricao": "Deixar de sinalizar obstáculo à circulação/segurança calçada/pista-s/agravamento",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 744,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "715-32",
         "descricao": "Obstaculizar a via indevidamente-s/agravamento.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 746,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 1,
+          "valor_multa": 293.47,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "716-11",
         "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 2X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 748,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 2,
+          "valor_multa": 586.94,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "716-12",
         "descricao": "Obstaculizar a via indevidamente-agravamento 2X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 750,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 2,
+          "valor_multa": 586.94,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "717-01",
         "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 3X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 752,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "717-02",
         "descricao": "Obstaculizar a via indevidamente-agravamento 3X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 754,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 3,
+          "valor_multa": 880.41,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "718-81",
         "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 4X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 756,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 4,
+          "valor_multa": 1173.88,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "718-82",
         "descricao": "Obstaculizar a via indevidamente-agravamento 4X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 758,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 4,
+          "valor_multa": 1173.88,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "719-61",
         "descricao": "Deixar de sinalizar obstáculo circulação/segurança calçada/pista-agravamento 5X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 760,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 5,
+          "valor_multa": 1467.35,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       },
       {
         "codigo": "719-62",
         "descricao": "Obstaculizar a via indevidamente-agravamento 5X.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 762,
-        "amparo": "Art. 246."
+        "amparo": "Art. 246.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 5,
+          "valor_multa": 1467.35,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 258, I; art. 246"
+        }
       }
     ]
   },

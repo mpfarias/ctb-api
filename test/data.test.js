@@ -183,6 +183,37 @@ test('fourth batch: variable fines and scope are not inferred from legacy scalar
   assert.equal(find(246).codigos_enquadramento.length,10)
   assert.equal(find(231,'V').valor_multa,null)
   assert.equal(find(231,'X').valor_multa,null)
-  assert.ok(audit.records.find(r=>r.artigo===163).pendencia_revisao.includes('multiplicador'))
+  assert.ok(audit.records.find(r=>r.artigo===163).pendencia_revisao.includes('Multiplicadores'))
   assert.ok(audit.records.filter(r=>r.artigo===254||r.artigo===255).every(r=>r.pendencia_revisao && !r.verificacao_codigo_mbft))
+})
+
+test('code-specific fines and nominal points use the official ficha, not the legacy aggregate', async () => {
+  const {buildVerifiedIndex} = await import('../controllers/infracao.controller.js')
+  const index = buildVerifiedIndex(data, audit)
+  const groups = [
+    [['506-10','507-01','507-02','511-80','512-61','512-62'],3,7],
+    [['508-81','508-82','513-41','513-42'],2,7],
+    [['509-60','510-01','510-02','510-03','510-04','777-31','777-32','514-20','515-01','515-02','515-03','515-04','778-11','778-12'],1,7],
+    [['715-31','715-32'],1,0],
+    [['716-11','716-12'],2,0],
+    [['717-01','717-02'],3,0],
+    [['718-81','718-82'],4,0],
+    [['719-61','719-62'],5,0]
+  ]
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,34)
+  for (const [codes,multiplier,points] of groups) for (const code of codes) {
+    const body=index[code], p=body.enquadramento.penalidade_verificada
+    assert.equal(p.gravidade,'gravíssima')
+    assert.equal(p.multiplicador_multa,multiplier)
+    assert.equal(p.valor_multa,Math.round(29347*multiplier)/100)
+    assert.equal(p.pontos_ficha,points)
+    assert.equal(p.pontuacao_computavel,points!==0)
+    assert.match(body.escopo_verificacao,/valores legados/)
+  }
+  assert.equal(index['509-60'].infracao.valor_multa,880.41)
+  assert.equal(index['509-60'].enquadramento.penalidade_verificada.valor_multa,293.47)
+  assert.equal(index['719-62'].infracao.valor_multa,293.47)
+  assert.match(index['510-03'].enquadramento.penalidade_verificada.ressalva,/inaplicabilidade/)
+  assert.match(index['515-03'].enquadramento.penalidade_verificada.ressalva,/inaplicabilidade/)
 })

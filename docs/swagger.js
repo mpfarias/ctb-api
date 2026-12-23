@@ -25,7 +25,7 @@ export const swaggerSpec = {
     "/infracoes/codigo/{codigo}": {
       "get": {
         "summary": "Consulta somente códigos de enquadramento verificados no MBFT",
-        "description": "O resultado diferencia o código confirmado do registro legado. O catálogo auditado ainda é parcial.",
+        "description": "O resultado diferencia o código confirmado do registro legado. Quando presente, enquadramento.penalidade_verificada contém multa e pontos nominais da ficha; infracao mantém valores legados. O catálogo auditado ainda é parcial.",
         "parameters": [{"in":"path","name":"codigo","required":true,"schema":{"type":"string"},"example":"617-33"}],
         "responses": {
           "200": {"description":"Enquadramento verificado com fonte e registro relacionado"},

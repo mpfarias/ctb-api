@@ -89,7 +89,9 @@ export function buildVerifiedIndex(infracoes, audit) {
         inciso: row.inciso ?? null,
         enquadramento: entry,
         infracao: row,
-        escopo_verificacao: 'Mapeamento do enquadramento revisado; não certifica integralmente penalidades ou medidas administrativas.'
+        escopo_verificacao: entry.penalidade_verificada
+          ? 'Código, natureza, multa e pontos nominais da ficha revisados. Use enquadramento.penalidade_verificada para esses campos; infracao contém valores legados agregados. Aplicabilidade, medidas administrativas e demais condições não certificadas.'
+          : 'Mapeamento do enquadramento revisado; não certifica integralmente penalidades ou medidas administrativas.'
       }
     }
   }
