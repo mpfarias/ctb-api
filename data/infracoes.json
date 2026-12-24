@@ -4160,7 +4160,10 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, V, 257 e 258",
               "pagina_pdf_tabela": 637,
-              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+              "ressalva": "Valor final depende da aferição e das tolerâncias aplicáveis. A redação literal da última faixa não explicita 5001 kg. A API fornece parâmetros e não calcula o total.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 57, §§ 1º a 3º",
+              "metodologia": "Aplicar a multa-base uma vez. Enquadrar cada excesso aplicável na faixa correspondente ao seu total, dividir por 200 kg e arredondar para cima. Multiplicar as frações pelo acréscimo da faixa. Somar os acréscimos de eixo ou conjunto de eixos e de PBT/PBTC calculados separadamente quando simultâneos."
             }
           },
           {
@@ -4206,7 +4209,10 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, V, 257 e 258",
               "pagina_pdf_tabela": 641,
-              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+              "ressalva": "Valor final depende da aferição e das tolerâncias aplicáveis. A redação literal da última faixa não explicita 5001 kg. A API fornece parâmetros e não calcula o total.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 57, §§ 1º a 3º",
+              "metodologia": "Aplicar a multa-base uma vez. Enquadrar cada excesso aplicável na faixa correspondente ao seu total, dividir por 200 kg e arredondar para cima. Multiplicar as frações pelo acréscimo da faixa. Somar os acréscimos de eixo ou conjunto de eixos e de PBT/PBTC calculados separadamente quando simultâneos."
             }
           },
           {
@@ -4252,7 +4258,10 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, V, 257 e 258",
               "pagina_pdf_tabela": 645,
-              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+              "ressalva": "Valor final depende da aferição e das tolerâncias aplicáveis. A redação literal da última faixa não explicita 5001 kg. A API fornece parâmetros e não calcula o total.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 57, §§ 1º a 3º",
+              "metodologia": "Aplicar a multa-base uma vez. Enquadrar cada excesso aplicável na faixa correspondente ao seu total, dividir por 200 kg e arredondar para cima. Multiplicar as frações pelo acréscimo da faixa. Somar os acréscimos de eixo ou conjunto de eixos e de PBT/PBTC calculados separadamente quando simultâneos."
             }
           }
         ]
@@ -4384,7 +4393,9 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, X, 258 e 259",
               "faixa_excesso_cmt": "até 600 kg",
-              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 58"
             }
           },
           {
@@ -4402,7 +4413,9 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, X, 258 e 259",
               "faixa_excesso_cmt": "601 a 1.000 kg",
-              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 58"
             }
           },
           {
@@ -4413,14 +4426,17 @@
             "amparo": "Art. 231, X.",
             "penalidade_verificada": {
               "gravidade": "gravíssima",
-              "multiplicador_multa": 1,
-              "valor_multa": 293.47,
+              "valor_multa": null,
               "pontos_ficha": 7,
               "pontuacao_computavel": true,
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, X, 258 e 259",
               "faixa_excesso_cmt": "acima de 1.000 kg",
-              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+              "ressalva": "R$ 293,47 por 500 kg ou fração do excesso total apurado acima do limiar de 1000 kg. O valor final depende da aferição do caso concreto.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 58",
+              "valor_por_fracao": 293.47,
+              "unidade_fracao_kg": 500
             }
           }
         ]

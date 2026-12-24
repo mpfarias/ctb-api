@@ -248,17 +248,25 @@ test('supplemental subdivisions do not inherit caput penalties; historical codes
 test('weight penalty metadata distinguishes fixed CMT fines from conditional excess-weight fines', async()=>{
   const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
   const index=buildVerifiedIndex(data,audit)
-  for(const [code,value,points] of [['688-20',130.16,4],['689-00',195.23,5],['690-40',293.47,7]]) {
+  for(const [code,value,points] of [['688-20',130.16,4],['689-00',195.23,5]]) {
     const p=index[code].enquadramento.penalidade_verificada
     assert.equal(p.valor_multa,value);assert.equal(p.pontos_ficha,points)
     assert.equal(index[code].infracao.valor_multa,null)
   }
+  const cmt=index['690-40'].enquadramento.penalidade_verificada
+  assert.equal(cmt.valor_multa,null)
+  assert.equal(cmt.valor_por_fracao,293.47)
+  assert.equal(cmt.unidade_fracao_kg,500)
+  assert.equal(cmt.pontos_ficha,7)
+  assert.equal(index['690-40'].infracao.valor_multa,null)
   for(const code of ['683-11','683-12','683-13']){
     const p=index[code].enquadramento.penalidade_verificada
     assert.equal(p.valor_multa,null);assert.equal(p.valor_base_multa,130.16)
     assert.equal(p.pontuacao_condicional,true);assert.equal(p.unidade_acrescimo_kg,200)
     assert.deepEqual(p.faixas_acrescimo.map(f=>f.valor_por_unidade),[5.32,10.64,21.28,31.92,42.56,53.20])
     assert.match(p.ressalva,/5001 kg/)
+    assert.match(p.amparo_regulamentar,/art\. 57/)
+    assert.match(p.metodologia,/multa-base uma vez/)
   }
 })
 

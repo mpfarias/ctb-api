@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
@@ -17,7 +17,8 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN2.pdf",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file#page=221",
     "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=009561%2F2014&pag=1",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file"
   ],
   "summary": {
     "article_mismatch": 11,
@@ -5844,7 +5845,10 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, V, 257 e 258",
               "pagina_pdf_tabela": 637,
-              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+              "ressalva": "Valor final depende da aferição e das tolerâncias aplicáveis. A redação literal da última faixa não explicita 5001 kg. A API fornece parâmetros e não calcula o total.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 57, §§ 1º a 3º",
+              "metodologia": "Aplicar a multa-base uma vez. Enquadrar cada excesso aplicável na faixa correspondente ao seu total, dividir por 200 kg e arredondar para cima. Multiplicar as frações pelo acréscimo da faixa. Somar os acréscimos de eixo ou conjunto de eixos e de PBT/PBTC calculados separadamente quando simultâneos."
             }
           },
           {
@@ -5890,7 +5894,10 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, V, 257 e 258",
               "pagina_pdf_tabela": 641,
-              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+              "ressalva": "Valor final depende da aferição e das tolerâncias aplicáveis. A redação literal da última faixa não explicita 5001 kg. A API fornece parâmetros e não calcula o total.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 57, §§ 1º a 3º",
+              "metodologia": "Aplicar a multa-base uma vez. Enquadrar cada excesso aplicável na faixa correspondente ao seu total, dividir por 200 kg e arredondar para cima. Multiplicar as frações pelo acréscimo da faixa. Somar os acréscimos de eixo ou conjunto de eixos e de PBT/PBTC calculados separadamente quando simultâneos."
             }
           },
           {
@@ -5936,13 +5943,16 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, V, 257 e 258",
               "pagina_pdf_tabela": 645,
-              "ressalva": "Valor final variável. A faixa final reproduz o limite literal da lei, que não explicita 5001 kg. Não calcular automaticamente nem inferir tolerância, acumulação ou arredondamento sem validação complementar."
+              "ressalva": "Valor final depende da aferição e das tolerâncias aplicáveis. A redação literal da última faixa não explicita 5001 kg. A API fornece parâmetros e não calcula o total.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 57, §§ 1º a 3º",
+              "metodologia": "Aplicar a multa-base uma vez. Enquadrar cada excesso aplicável na faixa correspondente ao seu total, dividir por 200 kg e arredondar para cima. Multiplicar as frações pelo acréscimo da faixa. Somar os acréscimos de eixo ou conjunto de eixos e de PBT/PBTC calculados separadamente quando simultâneos."
             }
           }
         ],
         "revisado_em": "2026-12-22"
       },
-      "pendencia_revisao": "Tabela legal, multa-base e pontos condicionais conferidos. Valor final requer peso apurado, modalidade de aferição, tolerância e interpretação das faixas (lacuna literal em 5001 kg); sem cálculo automático."
+      "pendencia_revisao": "Multa-base e agregação de acréscimos conferidas no art. 57 da Resolução 882/2021. Pendente validação de tolerâncias por cenário e tratamento de 5001 kg na redação literal do CTB."
     },
     {
       "artigo": 231,
@@ -6095,7 +6105,9 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, X, 258 e 259",
               "faixa_excesso_cmt": "até 600 kg",
-              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 58"
             }
           },
           {
@@ -6113,7 +6125,9 @@
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, X, 258 e 259",
               "faixa_excesso_cmt": "601 a 1.000 kg",
-              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 58"
             }
           },
           {
@@ -6124,20 +6138,23 @@
             "amparo": "Art. 231, X.",
             "penalidade_verificada": {
               "gravidade": "gravíssima",
-              "multiplicador_multa": 1,
-              "valor_multa": 293.47,
+              "valor_multa": null,
               "pontos_ficha": 7,
               "pontuacao_computavel": true,
               "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
               "amparo_valor": "CTB, arts. 231, X, 258 e 259",
               "faixa_excesso_cmt": "acima de 1.000 kg",
-              "ressalva": "Faixa nominal da ficha; cálculo do excesso e condições de fiscalização não automatizados."
+              "ressalva": "R$ 293,47 por 500 kg ou fração do excesso total apurado acima do limiar de 1000 kg. O valor final depende da aferição do caso concreto.",
+              "fonte_regulamentar": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+              "amparo_regulamentar": "Resolução CONTRAN nº 882/2021, art. 58",
+              "valor_por_fracao": 293.47,
+              "unidade_fracao_kg": 500
             }
           }
         ],
         "revisado_em": "2026-12-22"
       },
-      "pendencia_revisao": "Valores, gravidade e pontos nominais específicos por código validados; a aferição do excesso e condições de aplicação ainda exigem revisão."
+      "pendencia_revisao": "Arts. 258 do CTB e 58 da Resolução 882/2021 conferidos. 690-40 tem multa variável de R$ 293,47 por 500 kg ou fração. Aferição e aplicação a casos concretos fora do escopo dos dados."
     },
     {
       "artigo": 232,
