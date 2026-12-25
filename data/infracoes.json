@@ -2755,6 +2755,27 @@
         "pagina_pdf": 414,
         "amparo": "Art. 209."
       }
+    ],
+    "enquadramentos_adicionais": [
+      {
+        "codigo": "606-85",
+        "subdivisao": "Lei 13.103/2015, art. 17, §5º",
+        "descricao": "Circular com eixo indevidamente suspenso em veículo de transporte de cargas",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 416,
+        "amparo": "CTB, art. 209, c/c Lei 13.103/2015, art. 17, §5º, na redação da Lei 13.711/2018",
+        "penalidade_verificada": {
+          "gravidade": "grave",
+          "multiplicador_multa": 1,
+          "valor_multa": 195.23,
+          "pontos_ficha": 5,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, arts. 258 e 259",
+          "ressalva": "A ficha remete ao art. 1º da Lei 13.711/2018, dispositivo que deu redação ao art. 17, §5º, da Lei 13.103/2015."
+        },
+        "fonte_legal_complementar": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13711.htm"
+      }
     ]
   },
   {
@@ -3340,7 +3361,27 @@
     "medida_administrativa": "retenção do veículo para regularização e apreensão das placas irregulares",
     "reincidencia": null,
     "base_legal_completa": "CTB - Art. 221",
-    "codigo_legado": "703-91"
+    "codigo_legado": "703-91",
+    "enquadramentos_adicionais": [
+      {
+        "codigo": "641-60",
+        "subdivisao": "Parágrafo único",
+        "descricao": "Fabricar, distribuir ou instalar placas de identificação sem autorização regulamentar",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 495,
+        "amparo": "CTB, art. 221, parágrafo único",
+        "penalidade_verificada": {
+          "gravidade": "média",
+          "multiplicador_multa": 1,
+          "valor_multa": 130.16,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, arts. 258 e 259",
+          "ressalva": "Pontuação não aplicável conforme a ficha."
+        }
+      }
+    ]
   },
   {
     "codigo": "642-40",

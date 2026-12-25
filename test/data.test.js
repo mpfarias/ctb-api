@@ -165,7 +165,7 @@ test('verified-only code lookup distinguishes legacy conflicts and rejects unkno
 test('verified-only code index refuses inconsistent or duplicate source evidence', async () => {
   const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
   const index=buildVerifiedIndex(data,audit)
-  assert.equal(Object.keys(index).length,406)
+  assert.equal(Object.keys(index).length,408)
   const duplicate=structuredClone(audit)
   duplicate.records.push(duplicate.records.find(r=>r.verificacao_codigo_mbft?.atual))
   assert.throws(()=>buildVerifiedIndex(data,duplicate),/duplicated/)
@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,46)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,48)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -221,11 +221,17 @@ test('code-specific fines and nominal points use the official ficha, not the leg
 test('supplemental subdivisions do not inherit caput penalties; historical codes are not indexed', async () => {
   const {buildVerifiedIndex} = await import('../controllers/infracao.controller.js')
   const index=buildVerifiedIndex(data,audit)
-  assert.equal(Object.keys(index).length,406)
+  assert.equal(Object.keys(index).length,408)
   assert.equal(index['760-90'].subdivisao,'§1º')
   assert.equal(index['760-90'].infracao.valor_multa,17608.20)
   assert.equal(index['760-90'].enquadramento.penalidade_verificada.reincidencia.valor_multa_reincidencia,35216.40)
   assert.equal(index['761-71'].enquadramento.penalidade_verificada.reincidencia.valor_multa_reincidencia,11738.80)
+  assert.equal(index['606-85'].infracao.valor_multa,195.23)
+  assert.equal(index['606-85'].infracao.pontos,5)
+  assert.match(index['606-85'].subdivisao,/13\.103/)
+  assert.equal(index['641-60'].infracao.valor_multa,130.16)
+  assert.equal(index['641-60'].enquadramento.penalidade_verificada.pontuacao_computavel,false)
+  assert.equal(index['640-80'].infracao.codigo,'640-80')
   for(const code of ['712-92','712-93']) {
     assert.equal(index[code].subdivisao,'§2º')
     assert.equal(index[code].infracao.valor_multa,130.16)
@@ -276,6 +282,9 @@ test('HTTP supplemental query preserves article route legacy shapes', async () =
   await new Promise(resolve=>server.once('listening',resolve))
   try {
     const base='http://127.0.0.1:'+server.address().port+'/infracoes/'
+    const placas=await fetch(base+'codigo/64160')
+    assert.equal(placas.status,200)
+    assert.equal((await placas.json()).subdivisao,'Parágrafo único')
     const extra=await fetch(base+'codigo/76090')
     assert.equal(extra.status,200);assert.equal((await extra.json()).infracao.valor_multa,17608.20)
     const article=await (await fetch(base+'253-A')).json()

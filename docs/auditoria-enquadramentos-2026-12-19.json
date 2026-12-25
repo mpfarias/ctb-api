@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged. On 2026-12-25, cross-checked MBFT codes 606-85 and 641-60 against the current CTB and the legislation referenced by the sheets. Both are added as separate source-backed mappings under existing articles.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
@@ -18,7 +18,8 @@
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file#page=221",
     "https://registro.inmetro.gov.br/consulta/detalhe.aspx?NumeroRegistro=009561%2F2014&pag=1",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucao-contran-no-772-de-28-de-fevereiro-de-2019",
-    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file"
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8822021.pdf/@@display-file/file",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13711.htm"
   ],
   "summary": {
     "article_mismatch": 11,
@@ -64,7 +65,8 @@
     "additional_verified_subdivision_codes_2026_12_23": 3,
     "code_specific_penalties_verified_followup_2026_12_23": 12,
     "historical_records_explicitly_classified_2026_12_23": 7,
-    "verified_codes_including_supplemental": 406
+    "verified_codes_including_supplemental": 408,
+    "additional_verified_subdivision_codes_2026_12_25": 2
   },
   "records": [
     {
@@ -7983,6 +7985,49 @@
           "pontuacao_computavel": true,
           "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
           "amparo_valor": "CTB, art. 244, §2º; arts. 258 e 259"
+        }
+      }
+    },
+    {
+      "artigo": 209,
+      "enquadramento": {
+        "codigo": "606-85",
+        "subdivisao": "Lei 13.103/2015, art. 17, §5º",
+        "descricao": "Circular com eixo indevidamente suspenso em veículo de transporte de cargas",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 416,
+        "amparo": "CTB, art. 209, c/c Lei 13.103/2015, art. 17, §5º, na redação da Lei 13.711/2018",
+        "penalidade_verificada": {
+          "gravidade": "grave",
+          "multiplicador_multa": 1,
+          "valor_multa": 195.23,
+          "pontos_ficha": 5,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, arts. 258 e 259",
+          "ressalva": "A ficha remete ao art. 1º da Lei 13.711/2018, dispositivo que deu redação ao art. 17, §5º, da Lei 13.103/2015."
+        },
+        "fonte_legal_complementar": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13711.htm"
+      }
+    },
+    {
+      "artigo": 221,
+      "enquadramento": {
+        "codigo": "641-60",
+        "subdivisao": "Parágrafo único",
+        "descricao": "Fabricar, distribuir ou instalar placas de identificação sem autorização regulamentar",
+        "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
+        "pagina_pdf": 495,
+        "amparo": "CTB, art. 221, parágrafo único",
+        "penalidade_verificada": {
+          "gravidade": "média",
+          "multiplicador_multa": 1,
+          "valor_multa": 130.16,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, arts. 258 e 259",
+          "ressalva": "Pontuação não aplicável conforme a ficha."
         }
       }
     }
