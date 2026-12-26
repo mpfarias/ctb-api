@@ -1,5 +1,5 @@
 import express from 'express'
-import { getInfracoes, getInfracaoPorArtigo } from '../controllers/infracao.controller.js'
+import { getInfracoes, getInfracaoPorArtigo, getInfracaoPorCodigo } from '../controllers/infracao.controller.js'
 
 const router = express.Router()
 
@@ -32,6 +32,7 @@ router.get('/', getInfracoes)
  *       404:
  *         description: Infração não encontrada
  */
+router.get('/codigo/:codigo', getInfracaoPorCodigo)
 router.get('/:artigo', getInfracaoPorArtigo)
 
 export default router
