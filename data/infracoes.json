@@ -598,14 +598,48 @@
         "descricao": "Álcool",
         "vigencia_ficha_desde": "2026-10-17",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-        "pagina_pdf": 12
+        "pagina_pdf": 12,
+        "amparo": "Art. 165.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 10,
+          "valor_multa": 2934.7,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 165, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 5869.4,
+            "amparo": "CTB, art. 165, parágrafo único"
+          },
+          "suspensao_meses": 12
+        }
       },
       {
         "codigo": "516-92",
         "descricao": "Outra substância psicoativa",
         "vigencia_ficha_desde": "2026-10-17",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-        "pagina_pdf": 15
+        "pagina_pdf": 15,
+        "amparo": "Art. 165.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 10,
+          "valor_multa": 2934.7,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 165, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 5869.4,
+            "amparo": "CTB, art. 165, parágrafo único"
+          },
+          "suspensao_meses": 12
+        }
       }
     ]
   },
@@ -632,14 +666,48 @@
         "descricao": "Recusa de procedimento para verificar influência de álcool",
         "vigencia_ficha_desde": "2026-10-17",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-        "pagina_pdf": 17
+        "pagina_pdf": 17,
+        "amparo": "Art. 165-A.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 10,
+          "valor_multa": 2934.7,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 165-A, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 5869.4,
+            "amparo": "CTB, art. 165-A, parágrafo único"
+          },
+          "suspensao_meses": 12
+        }
       },
       {
         "codigo": "757-92",
         "descricao": "Recusa de procedimento para verificar influência de outra substância psicoativa",
         "vigencia_ficha_desde": "2026-10-17",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-        "pagina_pdf": 19
+        "pagina_pdf": 19,
+        "amparo": "Art. 165-A.",
+        "penalidade_verificada": {
+          "gravidade": "gravíssima",
+          "multiplicador_multa": 10,
+          "valor_multa": 2934.7,
+          "pontos_ficha": 0,
+          "pontuacao_computavel": false,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 165-A, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+          "reincidencia": {
+            "periodo_meses": 12,
+            "multiplicador": 2,
+            "valor_multa_reincidencia": 5869.4,
+            "amparo": "CTB, art. 165-A, parágrafo único"
+          },
+          "suspensao_meses": 12
+        }
       }
     ]
   },

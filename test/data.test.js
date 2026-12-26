@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,48)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,52)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -292,4 +292,29 @@ test('HTTP supplemental query preserves article route legacy shapes', async () =
     assert.equal(article.enquadramentos_adicionais[0].codigo,'760-90')
     assert.equal((await fetch(base+'codigo/738-20')).status,404)
   } finally {server.closeAllConnections();await new Promise(resolve=>server.close(resolve))}
+})
+
+test('amended 2026 alcohol and refusal fichas expose verified fine, recurrence and non-computable points', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_26,4)
+  for(const [code,article,page] of [['516-91',165,12],['516-92',165,15],['757-91','165-A',17],['757-92','165-A',19]]) {
+    const row=index[code], entry=row.enquadramento, p=entry.penalidade_verificada
+    assert.equal(row.artigo,article)
+    assert.equal(entry.pagina_pdf,page)
+    assert.equal(entry.vigencia_ficha_desde,'2026-10-17')
+    assert.equal(p.gravidade,'gravíssima')
+    assert.equal(p.multiplicador_multa,10)
+    assert.equal(p.valor_multa,2934.7)
+    assert.equal(p.pontos_ficha,0)
+    assert.equal(p.pontuacao_computavel,false)
+    assert.equal(p.suspensao_meses,12)
+    assert.equal(p.reincidencia.periodo_meses,12)
+    assert.equal(p.reincidencia.multiplicador,2)
+    assert.equal(p.reincidencia.valor_multa_reincidencia,5869.4)
+    assert.equal(row.infracao.valor_multa,2934.7)
+  }
+  assert.equal(find(165).codigo,'516-03')
+  assert.equal(find('165-A').codigo,'516-04')
+  assert.equal(index['757-90'],undefined)
 })

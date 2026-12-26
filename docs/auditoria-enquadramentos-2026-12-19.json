@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged. On 2026-12-25, cross-checked MBFT codes 606-85 and 641-60 against the current CTB and the legislation referenced by the sheets. Both are added as separate source-backed mappings under existing articles.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged. On 2026-12-25, cross-checked MBFT codes 606-85 and 641-60 against the current CTB and the legislation referenced by the sheets. Both are added as separate source-backed mappings under existing articles. On 2026-12-26, reconfirmed the four Arts. 165/165-A code-specific penalties and non-computable points against the exact amended MBFT sheets (Resolution 1031/2026, PDF pp. 12, 15, 17, 19; sheets effective 2026-10-17) and CTB Arts. 165, 165-A, 258(I), 259(§4 III); recorded double fine on recurrence within 12 months. Legacy fields unchanged.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
@@ -66,7 +66,8 @@
     "code_specific_penalties_verified_followup_2026_12_23": 12,
     "historical_records_explicitly_classified_2026_12_23": 7,
     "verified_codes_including_supplemental": 408,
-    "additional_verified_subdivision_codes_2026_12_25": 2
+    "additional_verified_subdivision_codes_2026_12_25": 2,
+    "code_specific_penalties_verified_2026_12_26": 4
   },
   "records": [
     {
@@ -748,14 +749,48 @@
             "descricao": "Álcool",
             "vigencia_ficha_desde": "2026-10-17",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-            "pagina_pdf": 12
+            "pagina_pdf": 12,
+            "amparo": "Art. 165.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 10,
+              "valor_multa": 2934.7,
+              "pontos_ficha": 0,
+              "pontuacao_computavel": false,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 165, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 5869.4,
+                "amparo": "CTB, art. 165, parágrafo único"
+              },
+              "suspensao_meses": 12
+            }
           },
           {
             "codigo": "516-92",
             "descricao": "Outra substância psicoativa",
             "vigencia_ficha_desde": "2026-10-17",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-            "pagina_pdf": 15
+            "pagina_pdf": 15,
+            "amparo": "Art. 165.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 10,
+              "valor_multa": 2934.7,
+              "pontos_ficha": 0,
+              "pontuacao_computavel": false,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 165, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 5869.4,
+                "amparo": "CTB, art. 165, parágrafo único"
+              },
+              "suspensao_meses": 12
+            }
           }
         ]
       }
@@ -785,14 +820,48 @@
             "descricao": "Recusa de procedimento para verificar influência de álcool",
             "vigencia_ficha_desde": "2026-10-17",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-            "pagina_pdf": 17
+            "pagina_pdf": 17,
+            "amparo": "Art. 165-A.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 10,
+              "valor_multa": 2934.7,
+              "pontos_ficha": 0,
+              "pontuacao_computavel": false,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 165-A, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 5869.4,
+                "amparo": "CTB, art. 165-A, parágrafo único"
+              },
+              "suspensao_meses": 12
+            }
           },
           {
             "codigo": "757-92",
             "descricao": "Recusa de procedimento para verificar influência de outra substância psicoativa",
             "vigencia_ficha_desde": "2026-10-17",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file",
-            "pagina_pdf": 19
+            "pagina_pdf": 19,
+            "amparo": "Art. 165-A.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 10,
+              "valor_multa": 2934.7,
+              "pontos_ficha": 0,
+              "pontuacao_computavel": false,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 165-A, caput e parágrafo único; art. 258, I; art. 259, §4º, III",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 5869.4,
+                "amparo": "CTB, art. 165-A, parágrafo único"
+              },
+              "suspensao_meses": 12
+            }
           }
         ]
       }
