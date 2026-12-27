@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,52)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,60)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -317,4 +317,31 @@ test('amended 2026 alcohol and refusal fichas expose verified fine, recurrence a
   assert.equal(find(165).codigo,'516-03')
   assert.equal(find('165-A').codigo,'516-04')
   assert.equal(index['757-90'],undefined)
+})
+
+test('event organizers and drivers retain separate verified ficha penalties; art. 170 conflict is explicit', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_27,8)
+  for(const code of ['525-81','525-82','525-83','526-61','526-62','526-63','527-41','527-42']) {
+    const row=index[code], p=row.enquadramento.penalidade_verificada
+    const promoter=code.startsWith('525-')
+    assert.equal(p.valor_multa,2934.7)
+    assert.equal(p.multiplicador_multa,10)
+    assert.equal(p.pontos_ficha,0)
+    assert.equal(p.pontuacao_computavel,false)
+    assert.equal(p.reincidencia.valor_multa_reincidencia,5869.4)
+    assert.equal(p.reincidencia.periodo_meses,12)
+    assert.equal(p.suspensao_prevista_na_ficha,!promoter)
+    assert.equal(p.suspensao_meses,undefined)
+  }
+  for(const code of ['521-51','521-52']) {
+    const row=index[code], c=row.enquadramento.divergencia_pontuacao
+    assert.equal(c.pontos_ficha,7)
+    assert.equal(c.pontuacao_computavel_pelo_ctb,false)
+    assert.equal(row.infracao.pontos,0)
+    assert.equal(row.enquadramento.penalidade_verificada,undefined)
+  }
+  assert.equal(find(174).codigo,'516-50')
+  assert.equal(find(175).codigo,'516-60')
 })
