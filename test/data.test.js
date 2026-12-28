@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,60)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,79)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -344,4 +344,29 @@ test('event organizers and drivers retain separate verified ficha penalties; art
   }
   assert.equal(find(174).codigo,'516-50')
   assert.equal(find(175).codigo,'516-60')
+})
+
+test('ordinary split-code penalties are verified independently of legacy scalar identifiers', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_28,19)
+  const groups=[
+    [167,['518-51','518-52'],'grave',1,195.23,5],
+    [171,['522-31','522-32'],'média',1,130.16,4],
+    [172,['523-11','523-12'],'média',1,130.16,4],
+    [189,['577-01','577-02','577-03','577-04','577-05'],'gravíssima',1,293.47,7],
+    [193,['581-91','581-92','581-93','581-94','581-95','581-96','581-97','581-98'],'gravíssima',3,880.41,7],
+  ]
+  for(const [article,codes,gravity,multiplier,value,points] of groups) for(const code of codes) {
+    const row=index[code], p=row.enquadramento.penalidade_verificada
+    assert.equal(row.artigo,article)
+    assert.equal(p.gravidade,gravity)
+    assert.equal(p.multiplicador_multa,multiplier)
+    assert.equal(p.valor_multa,value)
+    assert.equal(p.pontos_ficha,points)
+    assert.equal(p.pontuacao_computavel,true)
+    assert.equal(p.reincidencia,undefined)
+  }
+  assert.equal(find(167).codigo,'518-00')
+  assert.equal(find(193).codigo,'583-00')
 })
