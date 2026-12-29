@@ -2713,14 +2713,34 @@
             "descricao": "Ultrapassar em interseções.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 348,
-            "amparo": "Art. 202, II."
+            "amparo": "Art. 202, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 202; art. 258, I e §2º; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "591-62",
             "descricao": "Ultrapassar em passagem de nível.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 351,
-            "amparo": "Art. 202, II."
+            "amparo": "Art. 202, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 202; art. 258, I e §2º; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       }
@@ -2753,14 +2773,46 @@
             "descricao": "Ultrapassar pela contramão nas curvas sem visibilidade suficiente.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 354,
-            "amparo": "Art. 203, I."
+            "amparo": "Art. 203, I.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "592-42",
             "descricao": "Ultrapassar pela contramão nos aclives ou declives, sem visibilidade suficiente.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 356,
-            "amparo": "Art. 203, I."
+            "amparo": "Art. 203, I.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -2804,21 +2856,69 @@
             "descricao": "Ultrapassar pela contramão nas pontes.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 360,
-            "amparo": "Art. 203, III."
+            "amparo": "Art. 203, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "594-02",
             "descricao": "Ultrapassar pela contramão nos viadutos.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 362,
-            "amparo": "Art. 203, III."
+            "amparo": "Art. 203, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "594-03",
             "descricao": "Ultrapassar pela contramão nos túneis.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 364,
-            "amparo": "Art. 203, III."
+            "amparo": "Art. 203, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -2845,28 +2945,92 @@
             "descricao": "Ultrapassar pela contramão veículo parado em fila junto sinal luminoso.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 366,
-            "amparo": "Art. 203, IV."
+            "amparo": "Art. 203, IV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "595-92",
             "descricao": "Ultrapassar pela contramão veículo parado em fila junto a cancela/porteira.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 368,
-            "amparo": "Art. 203, IV."
+            "amparo": "Art. 203, IV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "595-93",
             "descricao": "Ultrapassar pela contramão veículo parado em fila junto a cruzamento.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 370,
-            "amparo": "Art. 203, IV."
+            "amparo": "Art. 203, IV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "595-94",
             "descricao": "Ultrapassar pela contramão veíc parado em fila junto qq impedimento à circulação.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 372,
-            "amparo": "Art. 203, IV."
+            "amparo": "Art. 203, IV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 5,
+              "valor_multa": 1467.35,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 203; art. 258, I e §2º; art. 259, I",
+              "reincidencia": {
+                "periodo_meses": 12,
+                "multiplicador": 2,
+                "valor_multa_reincidencia": 2934.7,
+                "amparo": "CTB, art. 203, parágrafo único"
+              },
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },

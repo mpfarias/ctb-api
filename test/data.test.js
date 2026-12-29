@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,79)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,90)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -369,4 +369,29 @@ test('ordinary split-code penalties are verified independently of legacy scalar 
   }
   assert.equal(find(167).codigo,'518-00')
   assert.equal(find(193).codigo,'583-00')
+})
+
+test('split overtaking codes distinguish Article 203 recurrence from Article 202', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_29,11)
+  for(const [article,codes] of [[202,['591-61','591-62']],[203,['592-41','592-42','594-01','594-02','594-03','595-91','595-92','595-93','595-94']]]) {
+    for(const code of codes) {
+      const row=index[code], p=row.enquadramento.penalidade_verificada
+      assert.equal(row.artigo,article)
+      assert.equal(p.gravidade,'gravíssima')
+      assert.equal(p.multiplicador_multa,5)
+      assert.equal(p.valor_multa,1467.35)
+      assert.equal(p.pontos_ficha,7)
+      assert.equal(p.pontuacao_computavel,true)
+      if(article===203) {
+        assert.equal(p.reincidencia.periodo_meses,12)
+        assert.equal(p.reincidencia.multiplicador,2)
+        assert.equal(p.reincidencia.valor_multa_reincidencia,2934.70)
+      } else assert.equal(p.reincidencia,undefined)
+      assert.equal(row.infracao.valor_multa,1467.35)
+    }
+  }
+  assert.equal(find(202,'II').codigo,'546-63')
+  assert.equal(find(203,'I').codigo,'546-64')
 })
