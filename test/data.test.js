@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,90)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,102)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -394,4 +394,29 @@ test('split overtaking codes distinguish Article 203 recurrence from Article 202
   }
   assert.equal(find(202,'II').codigo,'546-63')
   assert.equal(find(203,'I').codigo,'546-64')
+})
+
+test('ordinary signaling, lane positioning, turning and queue overtaking penalties preserve legacy records', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_30,12)
+  for(const [article,codes,gravity,value,points] of [
+    [196,['584-31','584-32','584-33','584-34'],'grave',195.23,5],
+    [197,['585-11','585-12'],'média',130.16,4],
+    [207,['604-11','604-12'],'grave',195.23,5],
+    [211,['608-41','608-42','608-43','608-44'],'grave',195.23,5]
+  ]) for(const code of codes) {
+    const row=index[code], p=row.enquadramento.penalidade_verificada
+    assert.equal(row.artigo,article)
+    assert.equal(p.gravidade,gravity)
+    assert.equal(p.multiplicador_multa,1)
+    assert.equal(p.valor_multa,value)
+    assert.equal(p.pontos_ficha,points)
+    assert.equal(p.pontuacao_computavel,true)
+    assert.equal(p.reincidencia,undefined)
+    assert.equal(row.infracao.valor_multa,value)
+    assert.equal(row.infracao.pontos,points)
+    assert.equal(row.infracao.codigo,find(article).codigo)
+  }
+  assert.equal(find(196).codigo,'545-62')
 })

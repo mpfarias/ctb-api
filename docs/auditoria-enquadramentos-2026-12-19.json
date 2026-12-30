@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged. On 2026-12-25, cross-checked MBFT codes 606-85 and 641-60 against the current CTB and the legislation referenced by the sheets. Both are added as separate source-backed mappings under existing articles. On 2026-12-26, reconfirmed the four Arts. 165/165-A code-specific penalties and non-computable points against the exact amended MBFT sheets (Resolution 1031/2026, PDF pp. 12, 15, 17, 19; sheets effective 2026-10-17) and CTB Arts. 165, 165-A, 258(I), 259(§4 III); recorded double fine on recurrence within 12 months. Legacy fields unchanged. On 2026-12-27, checked the MBFT pages 149, 150, 152, 153, 155, 157, 159, 161 and current CTB arts. 174, 175, 258(I), 259 §4 III; recorded eight individual fine and recurrence records (Law 12.971/2014 effective 2014-11-01), distinguishing promoter-only fichas from conductor fichas. Documented the conflict between nominal seven points in pages 142/143 (art. 170) and statutory non-computation without treating this conflict as resolved. Reviewed available post-2022 amendments; no affected code found. No previous data fields overwritten. Twelfth pass (2026-12-28): manually checked MBFT pp. 118,126,144–147,301,302,304,306,308,315,317,320–325 for nineteen codes under arts. 167,171,172,189,193. Res. 985/2022 effective 2023-01-02; compared available subsequent amendment text and current CTB arts. 258–259. Added exact nominal fine and points metadata only; individual application and scanned amendment coverage not certified. Follow-up 2026-12-29: confirmed 11 split-code penalty records under Arts. 202 II and 203 I/III/IV, exact MBFT pages 348, 351, 354, 356, 360, 362, 364, 366, 368, 370, 372. Art. 203 statutory recurrence within 12 months doubles the fine; Art. 202 has no equivalent recurrence provision. No legacy fields changed.",
+  "method": "Every existing coded record compared against 433 code rows extracted from the 2022 SENATRAN Annex IV. Historical reference only; subsequent amendments and MBFT sheets must be checked before accepting candidates. No automated bulk reassignment. Verified data corrections use current CTB Articles 170, 191, 220, 221, 230, 244, 258 and 259 and official MBFT codes plus 2026 official notices where available. Additional historical-table corrections are explicitly marked as proposals requiring current MBFT confirmation before merge. This branch applies only verified corrections that do not introduce new duplicate codes; historical code proposals remain in the audit report only. Second pass: exact legal subdivision and matching description checked against MBFT 985/2022 fichas and amendments through 1031/2026. Single-code corrections only where no new scalar collision; multi-code fields added for confirmed 165/165-A/165-B. Remaining records and missing legal subdivisions are not certified as current. Third pass: reviewed additional multiple-code groups with all candidate MBFT fichas available, excluding modified or uncertain groups and variable penalty cases. Codes remain additive; original scalar is explicitly legacy. Individual classification does not imply independent penalty verification. Fourth pass (2026-12-21): manually checked the exact alinea/paragraph pages omitted by historical matching, and post-2022 amended fichas (1003/2023, 1012/2024, 1013/2024, 1022/2026, 1023/2026). Where one verified code conflicts with another legacy scalar, retain the scalar and expose the verified code additively. Record only code evidence; no claim of full legal penalty audit. Four already corrected scalars independently confirmed; record the Art. 218 III text discrepancy. Fifth pass (2026-12-22): verify remaining MBFT caput groups, table-only electronic variants cross-checked against public Inmetro register, and annotate unresolved conditional penalties and scope; correction of art. 246 points (non-computable). Table-listed pedestrian/cyclist codes not considered verified without current operational authority. Fifth pass (2026-12-23): verified gravity, fine multipliers and nominal sheet points for 34 mapped codes in articles 163, 164 and 246 using exact MBFT sheets and CTB art. 258(I), preserving legacy scalar amounts and marking known limitations; this does not certify operational applicability. Follow-up 2026-12-23: separated supplemental subdivisions §§1/2 of Arts. 253-A/244, reviewed per-code CMT and weight penalty parameters, statutory recurrence, and explicitly classified seven historical pedestrian/cyclist records without confirming operational applicability. No automated weight penalty calculator or blanket validation. On 2026-12-24, checked the statutory weight surcharges against CONTRAN Resolution 882/2021 arts. 57 and 58. Corrected draft code 690-40 to a variable fine, and documented the surcharge process. Historical coverage is unchanged. On 2026-12-25, cross-checked MBFT codes 606-85 and 641-60 against the current CTB and the legislation referenced by the sheets. Both are added as separate source-backed mappings under existing articles. On 2026-12-26, reconfirmed the four Arts. 165/165-A code-specific penalties and non-computable points against the exact amended MBFT sheets (Resolution 1031/2026, PDF pp. 12, 15, 17, 19; sheets effective 2026-10-17) and CTB Arts. 165, 165-A, 258(I), 259(§4 III); recorded double fine on recurrence within 12 months. Legacy fields unchanged. On 2026-12-27, checked the MBFT pages 149, 150, 152, 153, 155, 157, 159, 161 and current CTB arts. 174, 175, 258(I), 259 §4 III; recorded eight individual fine and recurrence records (Law 12.971/2014 effective 2014-11-01), distinguishing promoter-only fichas from conductor fichas. Documented the conflict between nominal seven points in pages 142/143 (art. 170) and statutory non-computation without treating this conflict as resolved. Reviewed available post-2022 amendments; no affected code found. No previous data fields overwritten. Twelfth pass (2026-12-28): manually checked MBFT pp. 118,126,144–147,301,302,304,306,308,315,317,320–325 for nineteen codes under arts. 167,171,172,189,193. Res. 985/2022 effective 2023-01-02; compared available subsequent amendment text and current CTB arts. 258–259. Added exact nominal fine and points metadata only; individual application and scanned amendment coverage not certified. Follow-up 2026-12-29: confirmed 11 split-code penalty records under Arts. 202 II and 203 I/III/IV, exact MBFT pages 348, 351, 354, 356, 360, 362, 364, 366, 368, 370, 372. Art. 203 statutory recurrence within 12 months doubles the fine; Art. 202 has no equivalent recurrence provision. No legacy fields changed. Follow-up 2026-12-30: exact MBFT pages 329,331,333,335,337,339,401,404,420,423,425,428 and SENATRAN Annex IV corroborate twelve split codes under Arts. 196,197,207,211. Checked CTB Arts. 258–259 for ordinary fines and nominal points; compared the official CONTRAN amendment index and available text of the post-2022 acts through 1031/2026. No matching amended code found in extractable text; scanned annex coverage and individual applicability remain uncertified. No legacy fields changed.",
   "sources": [
     "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
     "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/portarias/2022/Portaria3542022AnexoN.pdf/@@display-file/file",
@@ -72,7 +72,8 @@
     "code_specific_penalties_verified_2026_12_27": 8,
     "point_ficha_statute_conflicts_2026_12_27": 2,
     "code_specific_penalties_verified_2026_12_28": 19,
-    "code_specific_penalties_verified_2026_12_29": 11
+    "code_specific_penalties_verified_2026_12_29": 11,
+    "code_specific_penalties_verified_2026_12_30": 12
   },
   "records": [
     {
@@ -3256,30 +3257,71 @@
             "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, início da marcha.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 329,
-            "amparo": "Art. 196."
+            "amparo": "Art. 196.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 196; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "584-32",
             "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, manobra de parar.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 331,
-            "amparo": "Art. 196."
+            "amparo": "Art. 196.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 196; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "584-33",
             "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, mudança direção.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 333,
-            "amparo": "Art. 196."
+            "amparo": "Art. 196.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 196; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "584-34",
             "descricao": "Deixar de indicar c/antec, med gesto de braço/luz indicadora, mudança de faixa.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 335,
-            "amparo": "Art. 196."
+            "amparo": "Art. 196.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 196; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
-        ]
+        ],
+        "revisao_penalidades_em": "2026-12-30"
       }
     },
     {
@@ -3303,16 +3345,37 @@
             "descricao": "Deixar de deslocar c/antecedência veíc p/faixa mais à esquerda qdo for manobrar.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 337,
-            "amparo": "Art. 197."
+            "amparo": "Art. 197.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "multiplicador_multa": 1,
+              "valor_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 197; art. 258, III; art. 259, III",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "585-12",
             "descricao": "Deixar de deslocar c/antecedência veíc p/faixa mais à direita qdo for manobrar.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 339,
-            "amparo": "Art. 197."
+            "amparo": "Art. 197.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "multiplicador_multa": 1,
+              "valor_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 197; art. 258, III; art. 259, III",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
-        ]
+        ],
+        "revisao_penalidades_em": "2026-12-30"
       }
     },
     {
@@ -4022,16 +4085,37 @@
             "descricao": "Executar operação de conversão à direita em local proibido pela sinalização.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 401,
-            "amparo": "Art. 207."
+            "amparo": "Art. 207.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 207; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "604-12",
             "descricao": "Executar operação de conversão à esquerda em local proibido pela sinalização.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 404,
-            "amparo": "Art. 207."
+            "amparo": "Art. 207.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 207; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
-        ]
+        ],
+        "revisao_penalidades_em": "2026-12-30"
       }
     },
     {
@@ -4193,30 +4277,71 @@
             "descricao": "Ultrapassar veículos motorizados em fila, parados em razão de sinal luminoso.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 420,
-            "amparo": "Art. 211."
+            "amparo": "Art. 211.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 211; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "608-42",
             "descricao": "Ultrapassar veículos motorizados em fila, parados em razão de cancela.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 423,
-            "amparo": "Art. 211."
+            "amparo": "Art. 211.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 211; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "608-43",
             "descricao": "Ultrapassar veículos motorizados em fila parado em razão de bloqueio viário parcial.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 425,
-            "amparo": "Art. 211."
+            "amparo": "Art. 211.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 211; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "608-44",
             "descricao": "Ultrapassar veículos motorizados em fila parado em razão de qualquer obstáculo.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 428,
-            "amparo": "Art. 211."
+            "amparo": "Art. 211.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 211; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
-        ]
+        ],
+        "revisao_penalidades_em": "2026-12-30"
       }
     },
     {
