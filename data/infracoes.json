@@ -3175,35 +3175,85 @@
             "descricao": "Executar operação de retorno nas curvas.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 382,
-            "amparo": "Art. 206, II."
+            "amparo": "Art. 206, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, II; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "600-92",
             "descricao": "Executar operação de retorno nos aclives ou declives.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 383,
-            "amparo": "Art. 206, II."
+            "amparo": "Art. 206, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, II; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "600-93",
             "descricao": "Executar operação de retorno nas pontes.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 384,
-            "amparo": "Art. 206, II."
+            "amparo": "Art. 206, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, II; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "600-94",
             "descricao": "Executar operação de retorno nos viadutos.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 385,
-            "amparo": "Art. 206, II."
+            "amparo": "Art. 206, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, II; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "600-95",
             "descricao": "Executar operação de retorno nos túneis.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 386,
-            "amparo": "Art. 206, II."
+            "amparo": "Art. 206, II.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, II; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -3226,42 +3276,102 @@
             "descricao": "Executar operação de retorno passando por cima de calçada, passeio.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 388,
-            "amparo": "Art. 206, III."
+            "amparo": "Art. 206, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, III; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "601-72",
             "descricao": "Executar operação de retorno passando por cima de ilha, refúgio.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 390,
-            "amparo": "Art. 206, III."
+            "amparo": "Art. 206, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, III; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "601-73",
             "descricao": "Executar operação de retorno passando por cima de ajardinamento.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 392,
-            "amparo": "Art. 206, III."
+            "amparo": "Art. 206, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, III; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "601-74",
             "descricao": "Executar operação de retorno passando por cima de canteiro de divisor de pista.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 394,
-            "amparo": "Art. 206, III."
+            "amparo": "Art. 206, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, III; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "601-75",
             "descricao": "Executar operação de retorno passando por cima de faixa de pedestres.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 395,
-            "amparo": "Art. 206, III."
+            "amparo": "Art. 206, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, III; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "601-76",
             "descricao": "Executar operação de retorno passando por cima de faixa de veíc não motorizados.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 397,
-            "amparo": "Art. 206, III."
+            "amparo": "Art. 206, III.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 206, III; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -3699,14 +3809,34 @@
             "descricao": "Deixar de dar preferência em interseção ñ sinaliz, a veíc circulando por rodovia.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 444,
-            "amparo": "Art. 215, I, a."
+            "amparo": "Art. 215, I, a.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 215, I, a; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "617-32",
             "descricao": "Deixar de dar preferência em interseção ñ sinaliz, a veíc circulando por rotatória.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 445,
-            "amparo": "Art. 215, I, a."
+            "amparo": "Art. 215, I, a.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 215, I, a; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },

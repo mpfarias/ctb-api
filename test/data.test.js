@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,102)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,115)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -419,4 +419,28 @@ test('ordinary signaling, lane positioning, turning and queue overtaking penalti
     assert.equal(row.infracao.codigo,find(article).codigo)
   }
   assert.equal(find(196).codigo,'545-62')
+})
+
+test('return maneuver and right-of-way split penalties preserve legacy identifiers', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2026_12_31,13)
+  for(const [article,inciso,codes,legacy,gravity,value,points] of [
+    [206,'II',['600-91','600-92','600-93','600-94','600-95'],'556-21','gravíssima',293.47,7],
+    [206,'III',['601-71','601-72','601-73','601-74','601-75','601-76'],'556-31','gravíssima',293.47,7],
+    [215,'I-a',['617-31','617-32'],'570-00','grave',195.23,5]
+  ]) for(const code of codes) {
+    const row=index[code], p=row.enquadramento.penalidade_verificada
+    assert.equal(row.artigo,article)
+    assert.equal(row.infracao.inciso,inciso)
+    assert.equal(row.infracao.codigo,legacy)
+    assert.equal(p.gravidade,gravity)
+    assert.equal(p.multiplicador_multa,1)
+    assert.equal(p.valor_multa,value)
+    assert.equal(p.pontos_ficha,points)
+    assert.equal(p.pontuacao_computavel,true)
+    assert.equal(p.reincidencia,undefined)
+    assert.equal(row.infracao.valor_multa,value)
+    assert.equal(row.infracao.pontos,points)
+  }
 })
