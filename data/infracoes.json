@@ -3998,14 +3998,34 @@
             "descricao": "Deixar de reduzir a velocidade do veículo ao aproximar-se da guia da calçada.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 462,
-            "amparo": "Art. 220, III."
+            "amparo": "Art. 220, III.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 220, III; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "628-92",
             "descricao": "Deixar de reduzir a velocidade do veículo ao aproximar-se do acostamento.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 464,
-            "amparo": "Art. 220, III."
+            "amparo": "Art. 220, III.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 220, III; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -4147,28 +4167,68 @@
             "descricao": "Deixar de reduzir a velocidade nas proximidades de escolas.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 485,
-            "amparo": "Art. 220, XIV."
+            "amparo": "Art. 220, XIV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 220, XIV; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "639-42",
             "descricao": "Deixar de reduzir a velocidade nas proximidades de hospitais.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 487,
-            "amparo": "Art. 220, XIV."
+            "amparo": "Art. 220, XIV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 220, XIV; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "639-43",
             "descricao": "Deixar de reduzir veloc na proxim estação embarque/desembarque passageiros.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 489,
-            "amparo": "Art. 220, XIV."
+            "amparo": "Art. 220, XIV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 220, XIV; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "639-44",
             "descricao": "Deixar de reduzir veloc onde haja intensa movimentação de pedestres.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 491,
-            "amparo": "Art. 220, XIV."
+            "amparo": "Art. 220, XIV.",
+            "penalidade_verificada": {
+              "gravidade": "gravíssima",
+              "multiplicador_multa": 1,
+              "valor_multa": 293.47,
+              "pontos_ficha": 7,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 220, XIV; art. 258, I; art. 259, I",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       }
@@ -4239,14 +4299,34 @@
         "descricao": "Transitar com farol desregulado perturbando visão outro condutor.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 499,
-        "amparo": "Art. 223."
+        "amparo": "Art. 223.",
+        "penalidade_verificada": {
+          "gravidade": "grave",
+          "multiplicador_multa": 1,
+          "valor_multa": 195.23,
+          "pontos_ficha": 5,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 223; art. 258, II; art. 259, II",
+          "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+        }
       },
       {
         "codigo": "643-22",
         "descricao": "Transitar com o facho de luz alta perturbando visão outro condutor.",
         "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
         "pagina_pdf": 501,
-        "amparo": "Art. 223."
+        "amparo": "Art. 223.",
+        "penalidade_verificada": {
+          "gravidade": "grave",
+          "multiplicador_multa": 1,
+          "valor_multa": 195.23,
+          "pontos_ficha": 5,
+          "pontuacao_computavel": true,
+          "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+          "amparo_valor": "CTB, art. 223; art. 258, II; art. 259, II",
+          "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+        }
       }
     ]
   },
@@ -4286,14 +4366,34 @@
             "descricao": "Deixar de sinalizar via p/ tornar visível local qdo tiver remover veíc da pista.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 505,
-            "amparo": "Art. 225, I."
+            "amparo": "Art. 225, I.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 225, I; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "645-92",
             "descricao": "Deixar de sinalizar a via p/ tornar visível o local qdo permanecer acostamento.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 507,
-            "amparo": "Art. 225, I."
+            "amparo": "Art. 225, I.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 225, I; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
