@@ -1879,28 +1879,68 @@
             "descricao": "Parar na pista de rolamento das estradas.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 252,
-            "amparo": "Art. 182, V."
+            "amparo": "Art. 182, V.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, V; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "561-42",
             "descricao": "Parar na pista de rolamento das rodovias.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 254,
-            "amparo": "Art. 182, V."
+            "amparo": "Art. 182, V.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, V; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "561-43",
             "descricao": "Parar na pista de rolamento das vias de trânsito rápido.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 256,
-            "amparo": "Art. 182, V."
+            "amparo": "Art. 182, V.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, V; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "561-44",
             "descricao": "Parar na pista de rolamento das demais vias dotadas de acostamento.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 257,
-            "amparo": "Art. 182, V."
+            "amparo": "Art. 182, V.",
+            "penalidade_verificada": {
+              "gravidade": "grave",
+              "multiplicador_multa": 1,
+              "valor_multa": 195.23,
+              "pontos_ficha": 5,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, V; art. 258, II; art. 259, II",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -1922,35 +1962,85 @@
             "descricao": "Parar no passeio.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 259,
-            "amparo": "Art. 182, VI."
+            "amparo": "Art. 182, VI.",
+            "penalidade_verificada": {
+              "gravidade": "leve",
+              "multiplicador_multa": 1,
+              "valor_multa": 88.38,
+              "pontos_ficha": 3,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VI; art. 258, IV; art. 259, IV",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "562-22",
             "descricao": "Parar sobre faixa destinada a pedestres.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 260,
-            "amparo": "Art. 182, VI."
+            "amparo": "Art. 182, VI.",
+            "penalidade_verificada": {
+              "gravidade": "leve",
+              "multiplicador_multa": 1,
+              "valor_multa": 88.38,
+              "pontos_ficha": 3,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VI; art. 258, IV; art. 259, IV",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "562-23",
             "descricao": "Parar nas ilhas ou refúgios.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 262,
-            "amparo": "Art. 182, VI."
+            "amparo": "Art. 182, VI.",
+            "penalidade_verificada": {
+              "gravidade": "leve",
+              "multiplicador_multa": 1,
+              "valor_multa": 88.38,
+              "pontos_ficha": 3,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VI; art. 258, IV; art. 259, IV",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "562-24",
             "descricao": "Parar nos canteiros centrais/divisores de pista de rolamento.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 264,
-            "amparo": "Art. 182, VI."
+            "amparo": "Art. 182, VI.",
+            "penalidade_verificada": {
+              "gravidade": "leve",
+              "multiplicador_multa": 1,
+              "valor_multa": 88.38,
+              "pontos_ficha": 3,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VI; art. 258, IV; art. 259, IV",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "562-25",
             "descricao": "Parar nas marcas de canalização.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 265,
-            "amparo": "Art. 182, VI."
+            "amparo": "Art. 182, VI.",
+            "penalidade_verificada": {
+              "gravidade": "leve",
+              "multiplicador_multa": 1,
+              "valor_multa": 88.38,
+              "pontos_ficha": 3,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VI; art. 258, IV; art. 259, IV",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },
@@ -1984,21 +2074,51 @@
             "descricao": "Parar nos viadutos.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 268,
-            "amparo": "Art. 182, VIII."
+            "amparo": "Art. 182, VIII.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "multiplicador_multa": 1,
+              "valor_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VIII; art. 258, III; art. 259, III",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "564-92",
             "descricao": "Parar nas pontes.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 270,
-            "amparo": "Art. 182, VIII."
+            "amparo": "Art. 182, VIII.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "multiplicador_multa": 1,
+              "valor_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VIII; art. 258, III; art. 259, III",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           },
           {
             "codigo": "564-93",
             "descricao": "Parar nos túneis.",
             "fonte": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file",
             "pagina_pdf": 271,
-            "amparo": "Art. 182, VIII."
+            "amparo": "Art. 182, VIII.",
+            "penalidade_verificada": {
+              "gravidade": "média",
+              "multiplicador_multa": 1,
+              "valor_multa": 130.16,
+              "pontos_ficha": 4,
+              "pontuacao_computavel": true,
+              "fonte_valor": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+              "amparo_valor": "CTB, art. 182, VIII; art. 258, III; art. 259, III",
+              "ressalva": "Pontuação nominal da ficha, sujeita às regras legais de atribuição e às condições do caso concreto; não certifica a aplicação individual."
+            }
           }
         ]
       },

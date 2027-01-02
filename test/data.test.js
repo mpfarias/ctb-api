@@ -201,7 +201,7 @@ test('code-specific fines and nominal points use the official ficha, not the leg
     [['719-61','719-62'],5,0]
   ]
   assert.equal(audit.summary.code_specific_penalties_verified_2026_12_23,34)
-  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,125)
+  assert.equal(Object.values(index).filter(x=>x.enquadramento.penalidade_verificada).length,137)
   for (const [codes,multiplier,points] of groups) for (const code of codes) {
     const body=index[code], p=body.enquadramento.penalidade_verificada
     assert.equal(p.gravidade,'gravíssima')
@@ -473,4 +473,29 @@ test('speed reduction, lighting and roadside signaling split penalties preserve 
   assert.equal(index['722-61'].artigo,249)
   assert.equal(index['645-91'].infracao.codigo,index['722-61'].infracao.codigo)
   assert.equal(index['707-00'],undefined)
+})
+
+test('stopping violation split penalties preserve legacy identifiers and no administrative measure', async () => {
+  const {buildVerifiedIndex}=await import('../controllers/infracao.controller.js')
+  const index=buildVerifiedIndex(data,audit)
+  assert.equal(audit.summary.code_specific_penalties_verified_2027_01_02,12)
+  for(const [inciso,codes,legacy,gravity,value,points] of [
+    ['V',['561-41','561-42','561-43','561-44'],'567-71','grave',195.23,5],
+    ['VI',['562-21','562-22','562-23','562-24','562-25'],'568-51','leve',88.38,3],
+    ['VIII',['564-91','564-92','564-93'],'570-08','média',130.16,4]
+  ]) for(const code of codes) {
+    const row=index[code], p=row.enquadramento.penalidade_verificada
+    assert.equal(row.artigo,182)
+    assert.equal(row.infracao.inciso,inciso)
+    assert.equal(row.infracao.codigo,legacy)
+    assert.equal(p.gravidade,gravity)
+    assert.equal(p.multiplicador_multa,1)
+    assert.equal(p.valor_multa,value)
+    assert.equal(p.pontos_ficha,points)
+    assert.equal(p.pontuacao_computavel,true)
+    assert.equal(p.reincidencia,undefined)
+    assert.equal(row.infracao.valor_multa,value)
+    assert.equal(row.infracao.pontos,points)
+    assert.equal(row.infracao.medida_administrativa,null)
+  }
 })
